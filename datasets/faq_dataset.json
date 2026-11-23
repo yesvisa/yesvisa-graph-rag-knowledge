@@ -10,9 +10,19 @@
   "high_risk_answer_rules": {
     "urgent_cutoff": "1天與2天急件原則上於平日上午11:00前到店即可，不必在11:00前完成收件流程；仍依文件完整度、案件資格、當日名額、物流及門市受理狀況確認。",
     "one_day_24h": "1天件就是24H隔日件；符合條件且完成收件確認時，11:00前到店，原則次日上午11:00取件。",
-    "cross_region_pickup": "跨區取件僅適用符合條件的3天以下案件，且須在送件時確認指定取件門市。",
+    "cross_region_pickup": "僅符合條件的 3 天以下急件可評估跨區取件。送件前確認兩間門市、物流、預計可領時間、是否另收取件費及應付總額。領件以完成通知為準。",
     "no_guarantee": "急件不保證核發或固定取件時間；最終以案件資格、實際收件、審理結果及當日作業狀況為準。",
-    "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/"
+    "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+    "quotation": {
+      "reviewed_on": "2026-11-23",
+      "source_urls": [
+        "https://yesvisa.org/taiwan-compatriot-permit/price/",
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/"
+      ],
+      "instructions_zh": "依出生地、證件狀態、方案資格與所需時效查官網現價。符合首來族方案的一般件所收為代辦服務費，符合資格者免證件費。符合門市辦證方案可免費拍照一次，同一方案週末與平日同價。跨店取件另詢辦理與領件門市。只有已確認免費的項目可以報 NT$0，待確認費用不可視為零或計入確定總額。需要加快時，先列可選方案和價差，由旅客選擇。",
+      "pending_reply_zh": "請告訴我們您要在哪間門市辦理、在哪間領件，以及最晚何時需要拿到。我們會在送件前確認取件安排、是否另收費及應付總額。",
+      "confirmed_quote_template_zh": "您選的是{方案}，應付總額 NT${總額}，包含{已確認包含項目}。取件門市為{門市}，預計{預計可領時間}，請在收到完成通知後前往領件。"
+    }
   },
   "question_set": {
     "id": "https://yesvisa.org/ai/#question-set",
