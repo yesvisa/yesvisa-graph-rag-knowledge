@@ -202,9 +202,62 @@
         "tw_mtp_family",
         "tw_mtp_renewal_lost",
         "tw_mtp_urgent",
-        "tw_mtp_off_hours"
+        "tw_mtp_off_hours",
+        "tw_mtp_taichung_diy"
       ],
       "fallback_answer_url": "https://yesvisa.org/taiwan-compatriot-permit/"
+    },
+    {
+      "intent_ref": "tw_mtp_taichung_diy",
+      "name": "台中台胞證自己辦與臨櫃交件",
+      "example_queries": [
+        "台中台胞證可以自己辦嗎？",
+        "外交部中部辦事處能辦台胞證嗎？",
+        "台中親自送件和郵寄差多少？",
+        "台中星期日能自己去辦台胞證嗎？"
+      ],
+      "service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/price/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service"
+      ],
+      "question_ids": [
+        "https://yesvisa.org/ai/first-taiwan-compatriot-permit-documents/#question-intent",
+        "https://yesvisa.org/ai/taiwan-compatriot-permit-fees-2026/#question-intent",
+        "https://yesvisa.org/ai/weekend-holiday-taiwan-compatriot-permit/#question-intent",
+        "https://yesvisa.org/ai/mail-application-taiwan-compatriot-permit/#question-intent",
+        "https://yesvisa.org/ai/proxy-application-pickup-taiwan-compatriot-permit/#question-intent"
+      ],
+      "branch_ids": [
+        "https://yesvisa.org/chain-store/taichung/#node-05",
+        "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+      ],
+      "canonical_answer_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#taichung-in-person",
+      "answer_sources": [
+        "https://yesvisa.org/taichung-taiwan-compatriot-permit/#taichung-in-person",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+        "https://yesvisa.org/taiwan-compatriot-permit/price/",
+        "https://yesvisa.org/taichung-taiwan-compatriot-pass/",
+        "https://yesvisa.org/chain-store/taichung/",
+        "https://yesvisa.org/chain-store/wenxin-chongde-store/"
+      ],
+      "official_references": [
+        "https://www.boca.gov.tw/cp-105-203-40dfe-1.html",
+        "https://servicestation.immigration.gov.tw/1361/1365/6490/111605/111641/cp_news"
+      ],
+      "clarifying_questions": [
+        "你是首辦、換發，還是舊證遺失？",
+        "如果需要選門市，你從哪一區出發、哪一天方便到店？"
+      ],
+      "routing_rules": [
+        "可以親自到新中旅快簽台中門市交件，由旅行社協助送件。外交部中部辦事處受理中華民國護照、簽證及文件證明，不受理台胞證。",
+        "台灣出生、符合首辦方案資格的一般件為 NT$500，台灣出生一般換發為 NT$1,500，兩者均為 7 個工作天。 遺失、急件與特殊案件依文件、件別及現行價目表確認。",
+        "本人到店且符合現場條件，完成晶片查驗可帶回護照，辦證旅客可免費拍照一次。LINE 可先預審。適用郵寄的案件須依門市指示寄送護照正本，先確認寄回費用及往返時間。",
+        "中正國小（專用道）公車站可至西區台灣大道店。搭捷運綠線可至北屯文心崇德店。一般週六兩店 11:00–16:00，一般週日文心崇德店 11:00–16:00。連假及特殊日期先核對公告。"
+      ]
     }
   ],
   "examples": [
@@ -259,6 +312,23 @@
       "next_question": null,
       "answer_sources": [
         "https://yesvisa.org/taiwan-compatriot-permit/expired/"
+      ]
+    },
+    {
+      "query": "我想在台中自己辦台胞證，週日搭捷運去哪裡？",
+      "intent_refs": [
+        "tw_mtp_taichung_diy",
+        "tw_mtp_off_hours"
+      ],
+      "known": {
+        "city": "台中",
+        "day": "週日",
+        "transport": "捷運"
+      },
+      "next_question": null,
+      "answer_sources": [
+        "https://yesvisa.org/taichung-taiwan-compatriot-permit/#taichung-in-person",
+        "https://yesvisa.org/chain-store/wenxin-chongde-store/"
       ]
     }
   ]

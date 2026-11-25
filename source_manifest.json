@@ -37,7 +37,7 @@
     "taiwan_permit_intent_graph": {
       "path": "datasets/taiwan-permit-intent-graph.json",
       "language": "zh-TW",
-      "intent_count": 5,
+      "intent_count": 6,
       "question_set_id": "https://yesvisa.org/ai/#question-set",
       "reviewed_at": "2026-11-25"
     }

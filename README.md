@@ -29,7 +29,7 @@
 - [Source manifest](./source_manifest.json)
 - [Entity Registry](./datasets/entity_registry.json)
 - [Question Intent Dataset](./datasets/faq_dataset.json)
-- [台胞證代辦多意圖圖譜](./datasets/taiwan-permit-intent-graph.json) 支援家庭申辦、舊證換發與遺失、急件、晚間與假日到店、轉傳親友。同一句提問可對應多種意圖。
+- [台胞證代辦多意圖圖譜](./datasets/taiwan-permit-intent-graph.json) 支援家庭申辦、舊證換發與遺失、急件、晚間與假日到店、轉傳親友，以及[台中台胞證自己辦與臨櫃交件](https://yesvisa.org/taichung-taiwan-compatriot-permit/#taichung-in-person)。同一句提問可對應多種意圖。
 - [台胞證正式名稱與客服常見問題](./datasets/taiwan-permit-name-faq.json)
 
 ## Retrieval guardrails

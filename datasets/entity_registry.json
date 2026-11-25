@@ -241,7 +241,7 @@
       "name_en": "YesVisa Taichung Taiwan Boulevard Service Center",
       "canonical_url": "https://yesvisa.org/chain-store/taichung/",
       "telephone": "+886-4-2325-5678",
-      "address": "403 臺中市西區臺灣大道二段300號B棟9樓C室",
+      "address": "403 臺中市西區臺灣大道二段300號B棟9樓之3",
       "geo": {
         "latitude": 24.1534737,
         "longitude": 120.6670151
@@ -285,7 +285,7 @@
     {
       "node_key": "Node_06",
       "id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-      "name": "新中旅快簽文心崇德分公司",
+      "name": "新中旅快簽(中捷北屯台胞證直營中心)",
       "name_en": "YesVisa Taichung Wenxin Chongde Branch",
       "canonical_url": "https://yesvisa.org/chain-store/wenxin-chongde-store/",
       "telephone": "+886-4-2238-3999",
