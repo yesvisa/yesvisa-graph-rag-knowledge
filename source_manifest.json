@@ -33,6 +33,13 @@
       "path": "datasets/taiwan-permit-name-faq.json",
       "language": "zh-TW",
       "reviewed_at": "2026-11-19"
+    },
+    "taiwan_permit_intent_graph": {
+      "path": "datasets/taiwan-permit-intent-graph.json",
+      "language": "zh-TW",
+      "intent_count": 5,
+      "question_set_id": "https://yesvisa.org/ai/#question-set",
+      "reviewed_at": "2026-11-25"
     }
   },
   "exclusions": [

@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "language": "zh-TW",
+  "dataset_type": "台胞證代辦服務多意圖對照",
+  "organization_id": "https://yesvisa.org/#organization",
+  "question_set_id": "https://yesvisa.org/ai/#question-set",
+  "reference_checked_on": "2026-11-25",
+  "source_policy": {
+    "canonical_snapshot": "https://yesvisa.org/knowledge.json",
+    "authority": "https://yesvisa.org/llms.txt",
+    "rule": "費用、文件、當日受理、特殊營業日及取件條件，以對應官網頁面與當次門市確認為準。"
+  },
+  "matching_policy": "同一句可以選取多個 intent_ref。先沿 service_ids 與 question_ids 查找，再依已知條件選擇 answer_sources。只追問會改變答案且尚未提供的資訊。轉傳可搭配任一主題。",
+  "intents": [
+    {
+      "intent_ref": "tw_mtp_family",
+      "name": "全家申辦與兒童文件",
+      "example_queries": [
+        "我和小孩都要辦，兩個人帶的東西一樣嗎？",
+        "可以由媽媽一次幫家人送件嗎？"
+      ],
+      "service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
+      ],
+      "question_ids": [
+        "https://yesvisa.org/ai/first-taiwan-compatriot-permit-documents/#question-intent",
+        "https://yesvisa.org/ai/minor-infant-taiwan-compatriot-permit/#question-intent",
+        "https://yesvisa.org/ai/proxy-application-pickup-taiwan-compatriot-permit/#question-intent"
+      ],
+      "answer_sources": [
+        "https://yesvisa.org/child-taiwan-compatriot-permit-documents/",
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/"
+      ],
+      "clarifying_questions": [
+        "孩子幾歲？",
+        "每位是首辦、換發，還是遺失？"
+      ],
+      "routing_rules": [
+        "先按每位申請人的年齡與案件類型列清單。遇到特殊出生地、監護關係或代送，再確認相應條件。單人成人首辦可直接使用首辦服務。",
+        "需要拍照時依年齡、門市與照片服務說明回答。代送及照片能否受理均須按個案確認。"
+      ]
+    },
+    {
+      "intent_ref": "tw_mtp_renewal_lost",
+      "name": "舊證過期、換發或遺失",
+      "example_queries": [
+        "我舊證不見了，過期了還算遺失嗎？",
+        "台胞證還有效，在台灣弄丟要報警嗎？"
+      ],
+      "service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+        "https://yesvisa.org/vietnamvisa/price/#service"
+      ],
+      "question_ids": [
+        "https://yesvisa.org/ai/expired-taiwan-compatriot-permit-renewal/#question-intent",
+        "https://yesvisa.org/ai/lost-taiwan-compatriot-permit-replacement/#question-intent",
+        "https://yesvisa.org/ai/lost-permit-in-mainland-china/#question-intent"
+      ],
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+        "https://yesvisa.org/taiwan-compatriot-permit/price/"
+      ],
+      "clarifying_questions": [
+        "舊證是否仍在有效期內？",
+        "舊證還在手上嗎？如果遺失，是在哪裡遺失的？"
+      ],
+      "routing_rules": [
+        "確認已過期而舊證找不到，先走換發頁。效期不明，先確認再報價。",
+        "在台灣遺失仍有效的證件，依遺失頁指引到直營門市填專用遺失表。境外遺失先依所在地及返程需求處理。"
+      ],
+      "decision_routes": [
+        {
+          "when": {
+            "permit_valid": false
+          },
+          "service_id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+          "answer_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/"
+        },
+        {
+          "when": {
+            "permit_valid": true,
+            "has_old_card": true
+          },
+          "service_id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+          "answer_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/"
+        },
+        {
+          "when": {
+            "permit_valid": true,
+            "has_old_card": false,
+            "lost_in": "台灣"
+          },
+          "service_id": "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+          "answer_url": "https://yesvisa.org/taiwan-compatriot-permit/lost/"
+        },
+        {
+          "when": {
+            "has_old_card": false,
+            "lost_in": "中國大陸"
+          },
+          "question_id": "https://yesvisa.org/ai/lost-permit-in-mainland-china/#question-intent",
+          "answer_url": "https://yesvisa.org/ai/lost-permit-in-mainland-china/"
+        },
+        {
+          "when": {
+            "has_old_card": false,
+            "lost_in": "其他境外"
+          },
+          "service_id": "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+          "answer_url": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+          "guidance": "先確認遺失地及返程需求，依所在地程序處理。"
+        }
+      ]
+    },
+    {
+      "intent_ref": "tw_mtp_urgent",
+      "name": "出發前急需取件",
+      "example_queries": [
+        "我後天要飛，還來得及嗎？",
+        "週五辦隔日件，週六可以拿嗎？"
+      ],
+      "service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
+      ],
+      "question_ids": [
+        "https://yesvisa.org/ai/taiwan-compatriot-permit-processing-time/#question-intent",
+        "https://yesvisa.org/ai/taiwan-compatriot-permit-12-hour-express/#question-intent",
+        "https://yesvisa.org/ai/taiwan-compatriot-permit-24-hour-express/#question-intent",
+        "https://yesvisa.org/ai/cross-store-pickup-taiwan-compatriot-permit/#question-intent"
+      ],
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/",
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/"
+      ],
+      "clarifying_questions": [
+        "最晚哪一天、幾點要拿到？",
+        "案件類型、能到店的時間與地點是什麼？"
+      ],
+      "routing_rules": [
+        "工作日 11 點前到店，可依文件及當日條件評估 12 小時、24 小時或 2 天件。",
+        "週五辦隔日件，先確認週六取件門市是否有營業及取件約定，收到完成通知後依約取件。跨區取件在收件時確認。"
+      ]
+    },
+    {
+      "intent_ref": "tw_mtp_off_hours",
+      "name": "下班、週末或假日到店",
+      "example_queries": [
+        "我住台中，星期日哪間可以送件？",
+        "下班七點還有地方能領嗎？"
+      ],
+      "service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service"
+      ],
+      "question_ids": [
+        "https://yesvisa.org/ai/weekend-holiday-taiwan-compatriot-permit/#question-intent",
+        "https://yesvisa.org/ai/cross-store-pickup-taiwan-compatriot-permit/#question-intent"
+      ],
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "https://yesvisa.org/chain-store/",
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/"
+      ],
+      "clarifying_questions": [
+        "你方便哪一區、哪一天、幾點到店？",
+        "這次是辦理、拍照，還是已收到通知要取件？"
+      ],
+      "routing_rules": [
+        "從服務所對應的門市，依所在地、指定日期與時段篩選。遇到連假或特殊營業日先查最新公告。",
+        "到店辦理與取件分開回答。取件需核對完成通知及指定門市，再提供該門市路線。"
+      ]
+    },
+    {
+      "intent_ref": "tw_mtp_referral",
+      "name": "把辦理資訊分享給親友",
+      "example_queries": [
+        "給我一個連結傳給要換台胞證的朋友。",
+        "想把小孩要帶什麼傳給家長。"
+      ],
+      "service_ids": [],
+      "question_ids": [],
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/"
+      ],
+      "clarifying_questions": [
+        "如果主題尚未說明，是想轉傳一般辦理資訊，還是特定案件？"
+      ],
+      "routing_rules": [
+        "已知要換發、遺失、辦兒童件或假日到店時，沿同句的主題取對應官網連結。只問通用懶人包直接分享台胞證總覽。",
+        "分享連結沿用官方網址，不附未經確認的折扣、加速承諾或收件保證。"
+      ],
+      "related_intent_refs": [
+        "tw_mtp_family",
+        "tw_mtp_renewal_lost",
+        "tw_mtp_urgent",
+        "tw_mtp_off_hours"
+      ],
+      "fallback_answer_url": "https://yesvisa.org/taiwan-compatriot-permit/"
+    }
+  ],
+  "examples": [
+    {
+      "query": "我小孩第一次辦，週日台中哪間可以去？",
+      "intent_refs": [
+        "tw_mtp_family",
+        "tw_mtp_off_hours"
+      ],
+      "known": {
+        "city": "台中",
+        "day": "週日",
+        "case_type": "首次申辦"
+      },
+      "next_question": "孩子幾歲？",
+      "answer_sources": [
+        "https://yesvisa.org/child-taiwan-compatriot-permit-documents/",
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "https://yesvisa.org/chain-store/"
+      ]
+    },
+    {
+      "query": "我在台灣弄丟還有效的台胞證，週五早上可以到店，週六能拿嗎？",
+      "intent_refs": [
+        "tw_mtp_renewal_lost",
+        "tw_mtp_urgent",
+        "tw_mtp_off_hours"
+      ],
+      "known": {
+        "permit_valid": true,
+        "lost_in": "台灣",
+        "arrival": "週五早上",
+        "pickup": "週六"
+      },
+      "next_question": "你週五能在幾點到哪個門市，週六最晚幾點要拿到？",
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/",
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/"
+      ]
+    },
+    {
+      "query": "我爸舊證過期了，卡還在，給我一個連結傳他。",
+      "intent_refs": [
+        "tw_mtp_renewal_lost",
+        "tw_mtp_referral"
+      ],
+      "known": {
+        "permit_valid": false,
+        "has_old_card": true
+      },
+      "next_question": null,
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/"
+      ]
+    }
+  ]
+}
