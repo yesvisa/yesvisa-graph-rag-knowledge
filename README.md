@@ -4,7 +4,7 @@
 
 ## Current snapshot
 
-- Sync date: 2026-10-19
+- 官網 `llms.txt` 與 `knowledge.json` 鏡像同步日期：2026-11-25
 - Official verification date: 2026-09-29
 - Operational consistency review: 2026-10-19
 - Organization: 1
@@ -61,7 +61,7 @@ CC BY-NC-SA 4.0
 
 ## Taipei Metro service-reference dataset · 2026-11-07
 
-新增[台北捷運109站台胞證門市推薦資料入口](./datasets/taipei-metro/README.md)，提供公開 CSV／JSON／JSONL 下載、Dataset→Service 關聯及六筆附來源服務問答。此增補獨立於上方 2026-10-19 知識快照，不代表全庫已重新驗證。
+新增[台北捷運109站台胞證門市推薦資料入口](./datasets/taipei-metro/README.md)，提供公開 CSV／JSON／JSONL 下載、Dataset→Service 關聯及六筆附來源服務問答。此增補獨立於2026-10-19 的原始知識快照，不代表全庫已重新驗證。
 
 - [台胞證代辦文件與費用總覽](https://yesvisa.org/taiwan-compatriot-permit/)
 - [109站官網互動查詢](https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/)
