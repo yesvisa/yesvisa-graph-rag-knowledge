@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "thu-inquiry",
+    "question": "週四才接到通知，週六要飛，怎麼辦？",
+    "slots": {
+      "now": "2026-11-26T16:45:00+08:00",
+      "date_class": {},
+      "processing_days": {}
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "ask_schedule",
+      "includes": [
+        "最晚幾點",
+        "幾點能到",
+        "2026-11-28",
+        "七店公休"
+      ],
+      "excludes": [
+        "已收件"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "thu-24h",
+    "question": "週四10:59到中山，24H趕得上週五中午嗎？",
+    "slots": {
+      "now": "2026-11-26T08:00:00+08:00",
+      "date_class": {
+        "2026-11-26": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-04": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true,
+        "2026-12-04": true
+      },
+      "arrival_at": "2026-11-26T10:59:00+08:00",
+      "plan": "24H",
+      "intake_branch": "Node_01",
+      "need_by": "2026-11-27T12:00:00+08:00"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "conditional_24h",
+      "includes": [
+        "2026-11-27",
+        "上午11:00",
+        "完成通知"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "thu-cannot-meet",
+    "question": "週四10:30到，週五早上8點飛，24H來得及嗎？",
+    "slots": {
+      "now": "2026-11-26T08:00:00+08:00",
+      "date_class": {
+        "2026-11-26": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-04": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true,
+        "2026-12-04": true
+      },
+      "arrival_at": "2026-11-26T10:30:00+08:00",
+      "plan": "24H",
+      "intake_branch": "Node_01",
+      "need_by": "2026-11-27T07:00:00+08:00"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "deadline_miss",
+      "includes": [
+        "晚於您的期限"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "thu-fri-hypothesis",
+    "question": "週四先問，我只能週五上午到，24H週六領可以嗎？",
+    "slots": {
+      "now": "2026-12-03T17:00:00+08:00",
+      "date_class": {
+        "2026-12-04": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-26": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-12-04": true,
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true
+      },
+      "arrival_at": "2026-12-04T10:40:00+08:00",
+      "plan": "24H",
+      "intake_branch": "Node_01"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "conditional_24h",
+      "includes": [
+        "2026-12-05",
+        "完成通知"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "fri-election-eve",
+    "question": "11/27週五10:40到，24H可以明天取嗎？",
+    "slots": {
+      "now": "2026-11-27T08:00:00+08:00",
+      "date_class": {
+        "2026-11-27": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-04": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-26": "ordinary"
+      },
+      "processing_days": {
+        "2026-11-27": true,
+        "2026-11-26": true,
+        "2026-12-03": true,
+        "2026-12-04": true
+      },
+      "arrival_at": "2026-11-27T10:40:00+08:00",
+      "plan": "24H",
+      "intake_branch": "Node_01"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "pickup_date_review",
+      "includes": [
+        "2026-11-28",
+        "公休",
+        "重排"
+      ],
+      "excludes": [
+        "11:00可望"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "fri-ordinary",
+    "question": "一般週五10:45到，隔日件可以週六領嗎？",
+    "slots": {
+      "now": "2026-12-04T08:00:00+08:00",
+      "date_class": {
+        "2026-12-04": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-26": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-12-04": true,
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true
+      },
+      "arrival_at": "2026-12-04T10:45:00+08:00",
+      "plan": "24H",
+      "intake_branch": "Node_01"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "conditional_24h",
+      "includes": [
+        "2026-12-05",
+        "11:00",
+        "完成通知"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "fri-long-break",
+    "question": "我週五要辦24H，碰到連休呢？",
+    "slots": {
+      "now": "2026-12-04T08:00:00+08:00",
+      "date_class": {
+        "2026-12-04": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-26": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-12-04": true,
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true
+      },
+      "arrival_at": "2026-12-04T10:45:00+08:00",
+      "plan": "24H",
+      "intake_branch": "Node_01",
+      "long_break": true
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "pickup_date_review",
+      "includes": [
+        "連休",
+        "物流"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "12h-open",
+    "question": "10:59到店，12H可以今晚拿嗎？",
+    "slots": {
+      "now": "2026-11-26T08:00:00+08:00",
+      "date_class": {
+        "2026-11-26": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-04": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true,
+        "2026-12-04": true
+      },
+      "arrival_at": "2026-11-26T10:59:00+08:00",
+      "plan": "12H",
+      "intake_branch": "Node_01"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "conditional_12h",
+      "includes": [
+        "手續可在到店後",
+        "名額",
+        "物流",
+        "最快"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "12h-incomplete",
+    "question": "10點到，文件缺一份，今晚能拿嗎？",
+    "slots": {
+      "now": "2026-11-26T08:00:00+08:00",
+      "date_class": {
+        "2026-11-26": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-04": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true,
+        "2026-12-04": true
+      },
+      "arrival_at": "2026-11-26T10:30:00+08:00",
+      "plan": "12H",
+      "intake_branch": "Node_01",
+      "documents_ready": false
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "case_review",
+      "includes": [
+        "文件",
+        "補齊"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "11-exact",
+    "question": "11點整到，24H一定可以嗎？",
+    "slots": {
+      "now": "2026-11-26T08:00:00+08:00",
+      "date_class": {
+        "2026-11-26": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-04": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true,
+        "2026-12-04": true
+      },
+      "arrival_at": "2026-11-26T11:00:00+08:00",
+      "plan": "24H",
+      "intake_branch": "Node_01"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "cutoff_review",
+      "includes": [
+        "已到或已過",
+        "重估"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "11-after",
+    "question": "週五11:01到，還能辦2天件嗎？",
+    "slots": {
+      "now": "2026-12-04T08:00:00+08:00",
+      "date_class": {
+        "2026-12-04": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-26": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-12-04": true,
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true
+      },
+      "arrival_at": "2026-12-04T11:01:00+08:00",
+      "plan": "2D",
+      "intake_branch": "Node_01"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "cutoff_review",
+      "includes": [
+        "重估"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "2d-before",
+    "question": "2天件10:59到，週六算一天嗎？",
+    "slots": {
+      "now": "2026-12-04T08:00:00+08:00",
+      "date_class": {
+        "2026-12-04": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-26": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-12-04": true,
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true
+      },
+      "arrival_at": "2026-12-04T10:59:00+08:00",
+      "plan": "2D",
+      "intake_branch": "Node_01"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "conditional_2d",
+      "includes": [
+        "2個工作天",
+        "週末與假日不計"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "afternoon-3D",
+    "question": "下午3點才到，3天件還能受理嗎？",
+    "slots": {
+      "now": "2026-11-26T08:00:00+08:00",
+      "date_class": {
+        "2026-11-26": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-04": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true,
+        "2026-12-04": true
+      },
+      "arrival_at": "2026-11-26T15:00:00+08:00",
+      "plan": "3D",
+      "intake_branch": "Node_01"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "business_days",
+      "includes": [
+        "沒有固定11:00截止",
+        "營業時間"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "afternoon-4D",
+    "question": "下午3點才到，4天件還能受理嗎？",
+    "slots": {
+      "now": "2026-11-26T08:00:00+08:00",
+      "date_class": {
+        "2026-11-26": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-04": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true,
+        "2026-12-04": true
+      },
+      "arrival_at": "2026-11-26T15:00:00+08:00",
+      "plan": "4D",
+      "intake_branch": "Node_01"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "business_days",
+      "includes": [
+        "沒有固定11:00截止",
+        "營業時間"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "normal-sat",
+    "question": "一般週六有哪些店營業？",
+    "slots": {
+      "now": "2026-12-05T10:00:00+08:00",
+      "date_class": {
+        "2026-12-05": "ordinary"
+      },
+      "processing_days": {}
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "open_list",
+      "includes": [
+        "中壢",
+        "南崁",
+        "台中文心崇德",
+        "11:00–16:00"
+      ],
+      "excludes": [
+        "板橋"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "normal-sun",
+    "question": "一般週日哪些店可以到？",
+    "slots": {
+      "now": "2026-12-06T10:00:00+08:00",
+      "date_class": {
+        "2026-12-06": "ordinary"
+      },
+      "processing_days": {}
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "open_list",
+      "includes": [
+        "台北中山",
+        "松江南京",
+        "桃園站前",
+        "台中文心崇德"
+      ],
+      "excludes": [
+        "中壢",
+        "南崁",
+        "台中台灣大道"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "sat-no-production",
+    "question": "週六中午辦24H，週日拿得到嗎？",
+    "slots": {
+      "now": "2026-12-05T08:00:00+08:00",
+      "date_class": {
+        "2026-12-05": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-04": "ordinary",
+        "2026-11-26": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-12-05": true,
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true,
+        "2026-12-04": true
+      },
+      "arrival_at": "2026-12-05T12:00:00+08:00",
+      "plan": "24H",
+      "intake_branch": "Node_01"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "workday_review",
+      "includes": [
+        "工作日",
+        "確認"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "vote-all",
+    "question": "11/28投票，哪間開？",
+    "slots": {
+      "now": "2026-11-28T10:00:00+08:00",
+      "date_class": {
+        "2026-11-28": "ordinary"
+      },
+      "processing_days": {}
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "all_closed",
+      "includes": [
+        "七間門市公休",
+        "暫停"
+      ],
+      "excludes": [
+        "11:00–16:00"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "vote-sun",
+    "question": "11/29週日哪些店開？",
+    "slots": {
+      "now": "2026-11-29T10:00:00+08:00",
+      "date_class": {
+        "2026-11-29": "ordinary"
+      },
+      "processing_days": {}
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "open_list",
+      "includes": [
+        "中壢",
+        "南崁",
+        "台中台灣大道",
+        "11:00–16:00"
+      ],
+      "excludes": [
+        "公告未列時段",
+        "板橋"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "vote-sun-hours",
+    "question": "11/29下午三點能到台灣大道領件嗎？",
+    "slots": {
+      "now": "2026-11-29T10:00:00+08:00",
+      "date_class": {
+        "2026-11-29": "ordinary"
+      },
+      "processing_days": {},
+      "purpose": "pickup",
+      "ready_notice": true,
+      "locked_branch": "Node_05",
+      "branch": "Node_05",
+      "visit_time": "15:00"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "pickup_window",
+      "includes": [
+        "11:00–16:00",
+        "取件憑證"
+      ],
+      "excludes": [
+        "公告未列時段"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "monday-reversion",
+    "question": "投票日後下一個週日，南崁有開嗎？",
+    "slots": {
+      "now": "2026-12-06T10:00:00+08:00",
+      "date_class": {
+        "2026-12-06": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_07"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "closed",
+      "includes": [
+        "南崁",
+        "公休"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "after-work",
+    "question": "週五下班19:10，中山有開嗎？",
+    "slots": {
+      "now": "2026-12-04T10:00:00+08:00",
+      "date_class": {
+        "2026-12-04": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_01",
+      "visit_time": "19:10"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "counter_window",
+      "includes": [
+        "19:30",
+        "製證工作天另計"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "closed-boundary",
+    "question": "19:30剛到中山，還營業嗎？",
+    "slots": {
+      "now": "2026-12-04T10:00:00+08:00",
+      "date_class": {
+        "2026-12-04": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_01",
+      "visit_time": "19:30"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "outside_hours",
+      "includes": [
+        "時段外"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "special-unknown",
+    "question": "下一個特殊假日中壢營業嗎？",
+    "slots": {
+      "now": "2027-01-01T10:00:00+08:00",
+      "date_class": {
+        "2027-01-01": "special"
+      },
+      "processing_days": {},
+      "branch": "Node_04"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "hours_unverified",
+      "includes": [
+        "待確認"
+      ],
+      "excludes": [
+        "10:00–18:30"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "timezone-midnight",
+    "question": "現在中壢還有開嗎？",
+    "slots": {
+      "now": "2026-11-27T17:00:00Z",
+      "date_class": {},
+      "processing_days": {},
+      "branch": "Node_04"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "closed",
+      "includes": [
+        "中壢",
+        "公休"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "before-opening",
+    "question": "12/17新埔開了嗎？",
+    "slots": {
+      "now": "2026-12-17T10:00:00+08:00",
+      "date_class": {
+        "2026-12-17": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "xinpu"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "before_opening",
+      "includes": [
+        "預定12月18日",
+        "台北中山"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "day-of-opening",
+    "question": "12/18可以直接到新埔嗎？",
+    "slots": {
+      "now": "2026-12-18T10:00:00+08:00",
+      "date_class": {
+        "2026-12-18": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "xinpu"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "activation_unverified",
+      "includes": [
+        "實際開幕",
+        "確認"
+      ],
+      "excludes": [
+        "第八店已開"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "after-opening",
+    "question": "12/19新埔週六有開嗎？",
+    "slots": {
+      "now": "2026-12-19T10:00:00+08:00",
+      "date_class": {
+        "2026-12-19": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "xinpu"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "activation_unverified",
+      "includes": [
+        "實際開幕",
+        "確認"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "synthetic-open",
+    "question": "若已確認開幕，新埔週六14點營業嗎？",
+    "slots": {
+      "now": "2026-12-19T10:00:00+08:00",
+      "date_class": {
+        "2026-12-19": "ordinary"
+      },
+      "processing_days": {},
+      "opening": {
+        "xinpu": {
+          "source": "test-fixture:opening-approved",
+          "verified_at": "2026-12-18T10:00:00+08:00",
+          "actual_open_date": "2026-12-18",
+          "weekly_hours": {
+            "monday_friday": [
+              [
+                "10:30",
+                "17:00"
+              ]
+            ],
+            "saturday": [
+              [
+                "12:00",
+                "15:00"
+              ]
+            ],
+            "sunday": []
+          },
+          "services_confirmed": []
+        }
+      },
+      "branch": "xinpu",
+      "visit_time": "14:00"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "counter_window",
+      "includes": [
+        "12:00–15:00",
+        "板橋新埔"
+      ],
+      "excludes": []
+    },
+    "context_type": "hypothetical_override"
+  },
+  {
+    "id": "synthetic-open-service",
+    "question": "如果新埔已開，12H今天一定能接嗎？",
+    "slots": {
+      "now": "2026-12-18T10:00:00+08:00",
+      "date_class": {
+        "2026-12-18": "ordinary"
+      },
+      "processing_days": {
+        "2026-12-18": true
+      },
+      "intake_branch": "xinpu",
+      "arrival_at": "2026-12-18T10:45:00+08:00",
+      "plan": "12H",
+      "opening": {
+        "xinpu": {
+          "source": "test-fixture:opening-approved",
+          "verified_at": "2026-12-18T10:00:00+08:00",
+          "actual_open_date": "2026-12-18",
+          "weekly_hours": {
+            "monday_friday": [
+              [
+                "10:30",
+                "17:00"
+              ]
+            ],
+            "saturday": [
+              [
+                "12:00",
+                "15:00"
+              ]
+            ],
+            "sunday": []
+          },
+          "services_confirmed": []
+        }
+      }
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "service_review",
+      "includes": [
+        "急件受理",
+        "確認"
+      ],
+      "excludes": []
+    },
+    "context_type": "hypothetical_override"
+  },
+  {
+    "id": "synthetic-revised-notice",
+    "question": "投票日桃園站前有新的單店時段嗎？",
+    "slots": {
+      "now": "2026-11-28T10:00:00+08:00",
+      "date_class": {
+        "2026-11-28": "ordinary"
+      },
+      "processing_days": {},
+      "branch_notices": {
+        "2026-11-28": {
+          "Node_03": {
+            "source": "test-fixture:later-branch-notice",
+            "verified_at": "2026-11-28T10:00:00+08:00",
+            "counter": "open",
+            "hours": [
+              [
+                "13:00",
+                "15:00"
+              ]
+            ]
+          }
+        }
+      },
+      "branch": "Node_03",
+      "visit_time": "14:00"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "counter_window",
+      "includes": [
+        "13:00–15:00"
+      ],
+      "excludes": []
+    },
+    "context_type": "hypothetical_override"
+  },
+  {
+    "id": "lost-at-home",
+    "question": "在台灣遺失仍有效的台胞證，要先報案嗎？",
+    "slots": {
+      "now": "2026-11-26T10:00:00+08:00",
+      "date_class": {},
+      "processing_days": {},
+      "case_type": "valid_lost_tw",
+      "loss_location": "TW"
+    },
+    "expect": {
+      "intent": "lost",
+      "outcome": "taiwan_loss",
+      "includes": [
+        "專用遺失聲明",
+        "免先取"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "washed",
+    "question": "舊卡被洗壞，可以直接算遺失嗎？",
+    "slots": {
+      "now": "2026-11-26T10:00:00+08:00",
+      "date_class": {},
+      "processing_days": {},
+      "case_type": "damaged"
+    },
+    "expect": {
+      "intent": "lost",
+      "outcome": "damage_review",
+      "includes": [
+        "保留損毀舊卡",
+        "分類"
+      ],
+      "excludes": [
+        "6,500"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "expired-missing",
+    "question": "舊卡過期後不見了，怎麼辦？",
+    "slots": {
+      "now": "2026-11-26T10:00:00+08:00",
+      "date_class": {},
+      "processing_days": {},
+      "case_type": "expired_lost"
+    },
+    "expect": {
+      "intent": "lost",
+      "outcome": "expiry_review",
+      "includes": [
+        "到期日",
+        "換發"
+      ],
+      "excludes": [
+        "5,500"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "overseas-loss",
+    "question": "我在上海遺失了有效台胞證，怎麼辦？",
+    "slots": {
+      "now": "2026-11-26T10:00:00+08:00",
+      "date_class": {},
+      "processing_days": {},
+      "case_type": "lost",
+      "loss_location": "CN"
+    },
+    "expect": {
+      "intent": "lost",
+      "outcome": "overseas",
+      "includes": [
+        "當地出入境",
+        "返程"
+      ],
+      "excludes": [
+        "免先取"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "cross-3d",
+    "question": "台中辦3天件，南崁取可行嗎？",
+    "slots": {
+      "now": "2026-12-03T10:00:00+08:00",
+      "date_class": {
+        "2026-12-05": "ordinary",
+        "2026-12-06": "ordinary"
+      },
+      "processing_days": {},
+      "plan": "3D",
+      "pickup_branch": "Node_07",
+      "pickup_date": "2026-12-05",
+      "pickup_time": "12:30"
+    },
+    "expect": {
+      "intent": "cross-region-pickup",
+      "outcome": "conditional_pickup",
+      "includes": [
+        "含3天",
+        "收件時",
+        "物流",
+        "完成通知"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "cross-ineligible-4D",
+    "question": "這個方案可以跨區取件嗎？",
+    "slots": {
+      "now": "2026-12-03T10:00:00+08:00",
+      "date_class": {
+        "2026-12-05": "ordinary",
+        "2026-12-06": "ordinary"
+      },
+      "processing_days": {},
+      "plan": "4D"
+    },
+    "expect": {
+      "intent": "cross-region-pickup",
+      "outcome": "ineligible",
+      "includes": [
+        "4天件與一般件不適用"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "cross-ineligible-7D",
+    "question": "這個方案可以跨區取件嗎？",
+    "slots": {
+      "now": "2026-12-03T10:00:00+08:00",
+      "date_class": {
+        "2026-12-05": "ordinary",
+        "2026-12-06": "ordinary"
+      },
+      "processing_days": {},
+      "plan": "7D"
+    },
+    "expect": {
+      "intent": "cross-region-pickup",
+      "outcome": "ineligible",
+      "includes": [
+        "4天件與一般件不適用"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "cross-locked",
+    "question": "收到通知才想改店，能去南崁嗎？",
+    "slots": {
+      "now": "2026-12-03T10:00:00+08:00",
+      "date_class": {
+        "2026-12-05": "ordinary",
+        "2026-12-06": "ordinary"
+      },
+      "processing_days": {},
+      "plan": "24H",
+      "stage": "ready_notified",
+      "locked_branch": "Node_05",
+      "pickup_branch": "Node_07"
+    },
+    "expect": {
+      "intent": "cross-region-pickup",
+      "outcome": "locked",
+      "includes": [
+        "原指定門市",
+        "臨時改店不適用"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "cross-election",
+    "question": "台中辦、投票日到南崁取，可以嗎？",
+    "slots": {
+      "now": "2026-12-03T10:00:00+08:00",
+      "date_class": {
+        "2026-12-05": "ordinary",
+        "2026-12-06": "ordinary"
+      },
+      "processing_days": {},
+      "plan": "24H",
+      "pickup_branch": "Node_07",
+      "pickup_date": "2026-11-28"
+    },
+    "expect": {
+      "intent": "cross-region-pickup",
+      "outcome": "closed",
+      "includes": [
+        "南崁",
+        "公休"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "cross-xinpu",
+    "question": "12/17能跨區到新埔取嗎？",
+    "slots": {
+      "now": "2026-12-03T10:00:00+08:00",
+      "date_class": {
+        "2026-12-05": "ordinary",
+        "2026-12-06": "ordinary"
+      },
+      "processing_days": {},
+      "plan": "2D",
+      "pickup_branch": "xinpu",
+      "pickup_date": "2026-12-17"
+    },
+    "expect": {
+      "intent": "cross-region-pickup",
+      "outcome": "before_opening",
+      "includes": [
+        "尚未開放"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "pickup-notified",
+    "question": "一般週日文心崇德可以領件嗎？已收到指定門市完成通知。",
+    "slots": {
+      "now": "2026-12-06T10:00:00+08:00",
+      "date_class": {
+        "2026-12-06": "ordinary"
+      },
+      "processing_days": {},
+      "purpose": "pickup",
+      "ready_notice": true,
+      "locked_branch": "Node_06",
+      "branch": "Node_06",
+      "visit_time": "13:00"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "pickup_window",
+      "includes": [
+        "攜取件憑證",
+        "11:00–16:00"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "pickup-no-notice",
+    "question": "文心崇德今天有開，還沒收到通知可以領件嗎？",
+    "slots": {
+      "now": "2026-12-06T10:00:00+08:00",
+      "date_class": {
+        "2026-12-06": "ordinary"
+      },
+      "processing_days": {},
+      "purpose": "pickup",
+      "ready_notice": false,
+      "locked_branch": "Node_06",
+      "branch": "Node_06",
+      "visit_time": "13:00"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "verify_pickup",
+      "includes": [
+        "核對完成通知"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "quote-first",
+    "question": "這個急件費用多少？需要帶照片嗎？",
+    "slots": {
+      "now": "2026-12-03T10:00:00+08:00",
+      "plan": "24H",
+      "birthplace": "TW",
+      "case_type": "first",
+      "special_case": false,
+      "first_eligible": true
+    },
+    "expect": {
+      "intent": "price",
+      "outcome": "reference_quote",
+      "includes": [
+        "NT$3,600",
+        "免費拍照一次"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "quote-renew",
+    "question": "這個急件費用多少？需要帶照片嗎？",
+    "slots": {
+      "now": "2026-12-03T10:00:00+08:00",
+      "plan": "24H",
+      "birthplace": "TW",
+      "case_type": "renewal",
+      "special_case": false
+    },
+    "expect": {
+      "intent": "price",
+      "outcome": "reference_quote",
+      "includes": [
+        "NT$4,500",
+        "免費拍照一次"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "quote-lost",
+    "question": "這個急件費用多少？需要帶照片嗎？",
+    "slots": {
+      "now": "2026-12-03T10:00:00+08:00",
+      "plan": "12H",
+      "birthplace": "TW",
+      "case_type": "valid_lost_tw",
+      "special_case": false,
+      "loss_location": "TW"
+    },
+    "expect": {
+      "intent": "price",
+      "outcome": "reference_quote",
+      "includes": [
+        "NT$6,500",
+        "免費拍照一次"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "special-price",
+    "question": "國外出生的急件多少錢？",
+    "slots": {
+      "now": "2026-12-03T10:00:00+08:00",
+      "plan": "24H",
+      "birthplace": "OTHER",
+      "case_type": "renewal",
+      "special_case": false
+    },
+    "expect": {
+      "intent": "price",
+      "outcome": "price_review",
+      "includes": [
+        "出生地",
+        "報價"
+      ],
+      "excludes": [
+        "4,500"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "damaged-price",
+    "question": "卡片破損，12H費用是多少？",
+    "slots": {
+      "now": "2026-12-03T10:00:00+08:00",
+      "plan": "12H",
+      "birthplace": "TW",
+      "case_type": "damaged",
+      "special_case": false
+    },
+    "expect": {
+      "intent": "price",
+      "outcome": "price_review",
+      "includes": [
+        "案件分類"
+      ],
+      "excludes": [
+        "6,500"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "promo-expiry",
+    "question": "首辦24H價格多少？",
+    "slots": {
+      "now": "2028-01-01T10:00:00+08:00",
+      "plan": "24H",
+      "birthplace": "TW",
+      "case_type": "first",
+      "special_case": false,
+      "first_eligible": true
+    },
+    "expect": {
+      "intent": "price",
+      "outcome": "price_review",
+      "includes": [
+        "優惠資格",
+        "最新價目"
+      ],
+      "excludes": [
+        "3,600"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "photo",
+    "question": "我沒有照片，可以重拍到合格嗎？",
+    "slots": {
+      "now": "2026-11-26T10:00:00+08:00",
+      "date_class": {},
+      "processing_days": {},
+      "photo_only": true
+    },
+    "expect": {
+      "intent": "price",
+      "outcome": "photo",
+      "includes": [
+        "免費拍照一次",
+        "重拍另依"
+      ],
+      "excludes": [
+        "無限",
+        "拍到合格"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "multiple",
+    "question": "我在台灣遺失，12H費用和拍照怎麼算？",
+    "slots": {
+      "now": "2026-12-03T10:00:00+08:00",
+      "plan": "12H",
+      "birthplace": "TW",
+      "case_type": "valid_lost_tw",
+      "special_case": false,
+      "loss_location": "TW",
+      "additional_intents": [
+        "lost"
+      ]
+    },
+    "expect": {
+      "intent": "price",
+      "outcome": "reference_quote",
+      "includes": [
+        "NT$6,500",
+        "免費拍照一次",
+        "專用遺失聲明"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "before-counter",
+    "question": "週四早上8點到中山辦12H可以嗎？",
+    "slots": {
+      "now": "2026-11-26T08:00:00+08:00",
+      "date_class": {
+        "2026-11-26": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-04": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true,
+        "2026-12-04": true
+      },
+      "arrival_at": "2026-11-26T08:00:00+08:00",
+      "plan": "12H",
+      "intake_branch": "Node_01"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "outside_hours",
+      "includes": [
+        "10:00–19:30",
+        "調整到店時間"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "assumed-transfer",
+    "question": "週五24H中山辦，另一間領可以嗎？",
+    "slots": {
+      "now": "2026-12-04T08:00:00+08:00",
+      "date_class": {
+        "2026-12-04": "ordinary",
+        "2026-12-03": "ordinary",
+        "2026-12-05": "ordinary",
+        "2026-11-26": "ordinary",
+        "2026-11-27": "ordinary"
+      },
+      "processing_days": {
+        "2026-12-04": true,
+        "2026-11-26": true,
+        "2026-11-27": true,
+        "2026-12-03": true
+      },
+      "arrival_at": "2026-12-04T10:30:00+08:00",
+      "plan": "24H",
+      "intake_branch": "Node_01",
+      "pickup_branch": "Node_06"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "transfer_review",
+      "includes": [
+        "收件時",
+        "物流"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sat-Node_01",
+    "question": "11/28投票日這間店有開嗎？",
+    "slots": {
+      "now": "2026-11-28T10:00:00+08:00",
+      "date_class": {
+        "2026-11-28": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_01"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "closed",
+      "includes": [
+        "公休"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sun-Node_01",
+    "question": "11/29這間店下午有開嗎？",
+    "slots": {
+      "now": "2026-11-29T10:00:00+08:00",
+      "date_class": {
+        "2026-11-29": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_01",
+      "visit_time": "15:59"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "counter_window",
+      "includes": [
+        "11:00–16:00"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sat-Node_02",
+    "question": "11/28投票日這間店有開嗎？",
+    "slots": {
+      "now": "2026-11-28T10:00:00+08:00",
+      "date_class": {
+        "2026-11-28": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_02"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "closed",
+      "includes": [
+        "公休"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sun-Node_02",
+    "question": "11/29這間店下午有開嗎？",
+    "slots": {
+      "now": "2026-11-29T10:00:00+08:00",
+      "date_class": {
+        "2026-11-29": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_02",
+      "visit_time": "15:59"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "counter_window",
+      "includes": [
+        "11:00–16:00"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sat-Node_03",
+    "question": "11/28投票日這間店有開嗎？",
+    "slots": {
+      "now": "2026-11-28T10:00:00+08:00",
+      "date_class": {
+        "2026-11-28": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_03"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "closed",
+      "includes": [
+        "公休"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sun-Node_03",
+    "question": "11/29這間店下午有開嗎？",
+    "slots": {
+      "now": "2026-11-29T10:00:00+08:00",
+      "date_class": {
+        "2026-11-29": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_03",
+      "visit_time": "15:59"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "counter_window",
+      "includes": [
+        "11:00–16:00"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sat-Node_04",
+    "question": "11/28投票日這間店有開嗎？",
+    "slots": {
+      "now": "2026-11-28T10:00:00+08:00",
+      "date_class": {
+        "2026-11-28": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_04"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "closed",
+      "includes": [
+        "公休"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sun-Node_04",
+    "question": "11/29這間店下午有開嗎？",
+    "slots": {
+      "now": "2026-11-29T10:00:00+08:00",
+      "date_class": {
+        "2026-11-29": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_04",
+      "visit_time": "15:59"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "counter_window",
+      "includes": [
+        "11:00–16:00"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sat-Node_05",
+    "question": "11/28投票日這間店有開嗎？",
+    "slots": {
+      "now": "2026-11-28T10:00:00+08:00",
+      "date_class": {
+        "2026-11-28": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_05"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "closed",
+      "includes": [
+        "公休"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sun-Node_05",
+    "question": "11/29這間店下午有開嗎？",
+    "slots": {
+      "now": "2026-11-29T10:00:00+08:00",
+      "date_class": {
+        "2026-11-29": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_05",
+      "visit_time": "15:59"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "counter_window",
+      "includes": [
+        "11:00–16:00"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sat-Node_06",
+    "question": "11/28投票日這間店有開嗎？",
+    "slots": {
+      "now": "2026-11-28T10:00:00+08:00",
+      "date_class": {
+        "2026-11-28": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_06"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "closed",
+      "includes": [
+        "公休"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sun-Node_06",
+    "question": "11/29這間店下午有開嗎？",
+    "slots": {
+      "now": "2026-11-29T10:00:00+08:00",
+      "date_class": {
+        "2026-11-29": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_06",
+      "visit_time": "15:59"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "counter_window",
+      "includes": [
+        "11:00–16:00"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sat-Node_07",
+    "question": "11/28投票日這間店有開嗎？",
+    "slots": {
+      "now": "2026-11-28T10:00:00+08:00",
+      "date_class": {
+        "2026-11-28": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_07"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "closed",
+      "includes": [
+        "公休"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sun-Node_07",
+    "question": "11/29這間店下午有開嗎？",
+    "slots": {
+      "now": "2026-11-29T10:00:00+08:00",
+      "date_class": {
+        "2026-11-29": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_07",
+      "visit_time": "15:59"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "counter_window",
+      "includes": [
+        "11:00–16:00"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "gbp-sun-end",
+    "question": "11/29中壢下午4點整還能到店嗎？",
+    "slots": {
+      "now": "2026-11-29T10:00:00+08:00",
+      "date_class": {
+        "2026-11-29": "ordinary"
+      },
+      "processing_days": {},
+      "branch": "Node_04",
+      "visit_time": "16:00"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "outside_hours",
+      "includes": [
+        "11:00–16:00",
+        "時段外"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "tomorrow-election",
+    "question": "明天門市有開嗎？",
+    "slots": {
+      "now": "2026-11-27T17:00:00+08:00"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "all_closed",
+      "includes": [
+        "2026-11-28",
+        "七間門市公休"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "after-tomorrow-special",
+    "question": "後天有哪些門市營業？",
+    "slots": {
+      "now": "2026-11-27T17:00:00+08:00"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "open_list",
+      "includes": [
+        "2026-11-29",
+        "中壢",
+        "南崁",
+        "11:00–16:00"
+      ],
+      "excludes": [
+        "板橋"
+      ]
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "tz-tomorrow",
+    "question": "明天哪些門市有開？",
+    "slots": {
+      "now": "2026-11-27T16:05:00Z"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "open_list",
+      "includes": [
+        "2026-11-29",
+        "11:00–16:00"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "two-days-ambiguous",
+    "question": "今天還是後天到店比較好？",
+    "slots": {
+      "now": "2026-11-27T17:00:00+08:00"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "ask_visit_date",
+      "includes": [
+        "哪一天",
+        "送件或領件"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "explicit-visit-stronger",
+    "question": "明天出發，但我想先到店。",
+    "slots": {
+      "now": "2026-11-27T17:00:00+08:00",
+      "visit_at": "2026-11-29T15:00:00+08:00",
+      "branch": "Node_05"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "counter_window",
+      "includes": [
+        "11:00–16:00"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "now-closing",
+    "question": "現在台灣大道還有開嗎？",
+    "slots": {
+      "now": "2026-11-29T16:00:00+08:00",
+      "branch": "Node_05"
+    },
+    "expect": {
+      "intent": "holiday-service",
+      "outcome": "outside_hours",
+      "includes": [
+        "11:00–16:00",
+        "時段外"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  },
+  {
+    "id": "fastest-branch-question",
+    "question": "哪間門市能讓我最早拿到台胞證？",
+    "slots": {
+      "now": "2026-11-27T17:00:00+08:00"
+    },
+    "expect": {
+      "intent": "urgent",
+      "outcome": "ask_schedule",
+      "includes": [
+        "最晚幾點",
+        "所在城市",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent-service-locations/"
+      ],
+      "excludes": []
+    },
+    "context_type": "regression_fixture"
+  }
+]

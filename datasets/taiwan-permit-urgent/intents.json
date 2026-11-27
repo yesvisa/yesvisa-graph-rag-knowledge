@@ -1,0 +1,847 @@
+{
+  "dataset": "新中旅快簽｜台胞證急件搜尋意圖",
+  "version": "2026-11-27.1",
+  "language": "zh-TW",
+  "as_of": "2026-11-27",
+  "status": "offline_reference",
+  "organization_id": "https://yesvisa.org/#organization",
+  "document": {
+    "common_name": "台胞證",
+    "official_name": "臺灣居民來往大陸通行證"
+  },
+  "timezone": "Asia/Taipei",
+  "sources": {
+    "sheet": {
+      "range": "A1:D6",
+      "role": "查詢情境與路由需求",
+      "title": "新中旅快簽急件搜尋意圖表"
+    },
+    "authority": {
+      "url": "https://yesvisa.org/llms.txt",
+      "role": "權威來源順序"
+    },
+    "snapshot": {
+      "url": "https://yesvisa.org/knowledge.json",
+      "role": "intent_index、service_facts、arrival_pickup_review（2026-11-14）",
+      "urgent_index_checked_on": "2026-11-27",
+      "contact_url": "https://page.line.me/tho4052o"
+    },
+    "compat": {
+      "url": "https://github.com/yesvisa/yesvisa-location-data/blob/main/knowledge-rules.json",
+      "blob_sha": "a41b889f57cba614df62e5b31edd71f7217aca1b",
+      "role": "相容衍生規則"
+    },
+    "existing_graph": {
+      "url": "https://github.com/yesvisa/yesvisa-graph-rag-knowledge/blob/main/datasets/taiwan-permit-intent-graph.json",
+      "blob_sha": "e9c903dcbbb829c15c1f1794437b95965c616127",
+      "role": "舊意圖參照"
+    },
+    "existing_faq": {
+      "url": "https://github.com/yesvisa/yesvisa-graph-rag-knowledge/blob/main/datasets/faq_dataset.json",
+      "blob_sha": "cc6dc053f4b7dee54bdac9e8f4252ce07b211b30",
+      "role": "既有問題 ID"
+    },
+    "existing_entities": {
+      "url": "https://github.com/yesvisa/yesvisa-graph-rag-knowledge/blob/main/datasets/entity_registry.json",
+      "blob_sha": "f29b4b35ec8bdc827153fe9421e3a323a3659fe7",
+      "role": "公司、門市與 Service ID 對照"
+    },
+    "election_poster": {
+      "title": "新中旅快簽投票日營業公告.png",
+      "role": "已核對的內部公告圖。圖中載明兩日開閉，未載時段。兩日的逐店時段另由 Google 商家檔案管理後台核對。",
+      "public_url": null
+    },
+    "xinpu": {
+      "url": "https://yesvisa.org/chain-store/xinpu/",
+      "role": "開幕預告、正式時段待門市公告"
+    },
+    "gbp_hours": {
+      "role": "2026-11-26 台灣時間，已登入管理帳號逐店讀取七間已驗證門市的特殊營業時間。使用桃園已驗證檔案，排除同址重複列。",
+      "checked_on": "2026-11-26",
+      "source_type": "authenticated_google_business_profile",
+      "matched_field": "特殊營業時間",
+      "dates": [
+        "2026-11-28",
+        "2026-11-29"
+      ],
+      "checked_branch_keys": [
+        "Node_01",
+        "Node_02",
+        "Node_03",
+        "Node_04",
+        "Node_05",
+        "Node_06",
+        "Node_07"
+      ]
+    },
+    "gbp_xinpu": {
+      "role": "已驗證的板橋新埔商家。開幕日期編輯欄顯示年 2026、月 12、日 無；一般營業時段已填。",
+      "checked_on": "2026-11-26",
+      "source_type": "authenticated_google_business_profile"
+    },
+    "document_name": {
+      "url": "https://github.com/yesvisa/yesvisa-graph-rag-knowledge/blob/main/datasets/taiwan-permit-name-faq.json",
+      "role": "正式名稱與俗稱核對"
+    },
+    "urgent": {
+      "url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+      "role": "官網服務正文與同頁標記"
+    },
+    "holiday-service": {
+      "url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+      "role": "官網服務正文與同頁標記"
+    },
+    "lost": {
+      "url": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+      "role": "官網服務正文與同頁標記"
+    },
+    "cross-region-pickup": {
+      "url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
+      "role": "官網服務正文與同頁標記"
+    },
+    "price": {
+      "url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+      "role": "官網服務正文與同頁標記"
+    },
+    "urgent/12-hour": {
+      "url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/",
+      "role": "官網服務正文與同頁標記"
+    },
+    "urgent/24-hour": {
+      "url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/",
+      "role": "官網服務正文與同頁標記"
+    },
+    "photo-service": {
+      "url": "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
+      "role": "官網服務正文與同頁標記"
+    },
+    "expired": {
+      "url": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+      "role": "官網服務正文與同頁標記"
+    },
+    "documents": {
+      "url": "https://yesvisa.org/taiwan-compatriot-permit/documents/",
+      "role": "官網服務正文與同頁標記"
+    },
+    "faq": {
+      "url": "https://yesvisa.org/taiwan-compatriot-permit/faq/",
+      "role": "官網服務正文與同頁標記"
+    },
+    "first-application": {
+      "url": "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+      "role": "官網服務正文與同頁標記"
+    },
+    "urgent_locations": {
+      "url": "https://yesvisa.org/taiwan-compatriot-permit/urgent-service-locations/",
+      "intent_ref": "tw_mtp_urgent_service_locations",
+      "role": "官網 intent_index 已有的急件門市比較意圖，供「哪間門市最早拿到」追問。",
+      "checked_on": "2026-11-27"
+    }
+  },
+  "retrieval": {
+    "upsert_key": "canonical_url",
+    "authority": "llms.txt 指引 → 對應官方主頁正文與同頁標記／指定日期最新營運公告 → knowledge.json → GitHub 相容鏡像。試算表供理解旅客問法。",
+    "answer_policy": "允許複合意圖；依主要問題給一個主連結，其他主題取其規則。單問拍照可依既有索引改走 photo-service；明確指定 12H 或 24H 的細節可再引用其子頁。金額、實際營業、受理名額、物流、完成通知採當次查核；未知不推定已開、可辦或已完成。",
+    "refresh": "更新日期公告、價格、啟用或服務資格時，以資料來源重建索引，按穩定鍵覆寫。特殊日、店別與出生地等條件必須以精確欄位過濾，不交由向量相似度判定。",
+    "stages": [
+      "inquiry",
+      "precheck",
+      "intake",
+      "submitted",
+      "ready_notified",
+      "collected"
+    ]
+  },
+  "intents": [
+    {
+      "intent_key": "urgent",
+      "label": "極限時間",
+      "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+      "indexed_intent": "台胞證急件／最快多久",
+      "existing_graph_refs": [
+        "tw_mtp_urgent",
+        "tw_mtp_urgent_service_locations"
+      ],
+      "service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service"
+      ],
+      "question_ids": [
+        "https://yesvisa.org/ai/taiwan-compatriot-permit-processing-time/#question-intent",
+        "https://yesvisa.org/ai/taiwan-compatriot-permit-12-hour-express/#question-intent",
+        "https://yesvisa.org/ai/taiwan-compatriot-permit-24-hour-express/#question-intent"
+      ],
+      "queries": [
+        "台胞證急件 當天",
+        "台胞證 12小時",
+        "台胞證 24小時",
+        "台胞證急件 隔天拿到",
+        "11點前 台胞證",
+        "哪間門市能讓我最早拿到台胞證？"
+      ],
+      "situation": "旅客已有出發或登機時間，想知道最晚幾點到店，以及實際能領到證件的時間。",
+      "rule_refs": [
+        "intake",
+        "deadline",
+        "weekend",
+        "opening"
+      ],
+      "slots": [
+        "departure_at",
+        "need_by",
+        "arrival_at",
+        "intake_branch",
+        "pickup_window",
+        "case_type",
+        "documents_ready",
+        "city"
+      ],
+      "follow_up": "您在哪個城市、何時能到店？出發時間與最晚一定要拿到證件的時間各是幾點？",
+      "knowledge_text": "工作日 12H、24H 及 2 天件，上午 11:00 前到店即可；到店後可繼續完成手續。11:00 整或以後須重估。12H 另核當日名額與物流。3、4 天件在營業時間內可到店。一般情況免附機票及急件理由，特殊情況依審理補充。LINE 預審與詢問不啟動製證。 詢問時間、可到店時間、最晚拿到證件及出發時間分開。週四詢問先問可到店與可取件時段和地區。收件、製證、物流送達、門市交付分別確認；原則取件時間晚於旅客期限時明示可能趕不上。 一般週六七店11:00–16:00；一般週日台北中山、松江南京、桃園站前、台中文心崇德11:00–16:00。2026/11/28 七店公休，11/29 七店均為11:00–16:00。特殊日期先套公告。遇連假或時段未核實先用 LINE 確認。週末可依門市安排收件或領已完成的證件；不保證週一首批。 板橋新埔預定2026/12/18開幕。Google 開幕日只填到2026年12月，一般時段已設平日10:00–20:00、週末11:00–18:00。開幕前不排入到店或領件；當日及以後查實際啟用與時段。未確認前可洽LINE或台北中山、松江南京。單憑預告與地圖商家上線不可啟用第八店。"
+    },
+    {
+      "intent_key": "holiday-service",
+      "label": "週末與下班辦理",
+      "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+      "indexed_intent": "台胞證週六日／假日辦理",
+      "existing_graph_refs": [
+        "tw_mtp_off_hours"
+      ],
+      "service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service"
+      ],
+      "question_ids": [
+        "https://yesvisa.org/ai/weekend-holiday-taiwan-compatriot-permit/#question-intent"
+      ],
+      "queries": [
+        "週末 辦台胞證急件",
+        "星期六 辦台胞證",
+        "星期日 辦台胞證",
+        "下班 辦台胞證",
+        "桃園機場 附近 台胞證急件"
+      ],
+      "situation": "平日下班或週末才有空，想依地區、指定日期與到店時段選店。",
+      "rule_refs": [
+        "weekend",
+        "opening",
+        "intake",
+        "deadline"
+      ],
+      "slots": [
+        "visit_date",
+        "visit_time",
+        "branch_or_city",
+        "purpose"
+      ],
+      "follow_up": "您打算哪一天幾點、到哪一區送件或領件？",
+      "knowledge_text": "一般週六七店11:00–16:00；一般週日台北中山、松江南京、桃園站前、台中文心崇德11:00–16:00。2026/11/28 七店公休，11/29 七店均為11:00–16:00。特殊日期先套公告。遇連假或時段未核實先用 LINE 確認。週末可依門市安排收件或領已完成的證件；不保證週一首批。 板橋新埔預定2026/12/18開幕。Google 開幕日只填到2026年12月，一般時段已設平日10:00–20:00、週末11:00–18:00。開幕前不排入到店或領件；當日及以後查實際啟用與時段。未確認前可洽LINE或台北中山、松江南京。單憑預告與地圖商家上線不可啟用第八店。 工作日 12H、24H 及 2 天件，上午 11:00 前到店即可；到店後可繼續完成手續。11:00 整或以後須重估。12H 另核當日名額與物流。3、4 天件在營業時間內可到店。一般情況免附機票及急件理由，特殊情況依審理補充。LINE 預審與詢問不啟動製證。 詢問時間、可到店時間、最晚拿到證件及出發時間分開。週四詢問先問可到店與可取件時段和地區。收件、製證、物流送達、門市交付分別確認；原則取件時間晚於旅客期限時明示可能趕不上。"
+    },
+    {
+      "intent_key": "lost",
+      "label": "遺失與毀損",
+      "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+      "indexed_intent": "台胞證遺失補辦",
+      "existing_graph_refs": [
+        "tw_mtp_renewal_lost"
+      ],
+      "service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service"
+      ],
+      "question_ids": [
+        "https://yesvisa.org/ai/lost-taiwan-compatriot-permit-replacement/#question-intent",
+        "https://yesvisa.org/ai/lost-permit-in-mainland-china/#question-intent",
+        "https://yesvisa.org/ai/renew-taiwan-compatriot-permit-under-six-months/#question-intent"
+      ],
+      "queries": [
+        "台胞證不見 急件",
+        "台胞證遺失 幾天",
+        "台胞證過期 急件",
+        "台胞證毀損 急件",
+        "台胞證遺失 要報案單嗎"
+      ],
+      "situation": "舊卡遺失、洗壞或即將到期，旅客想確認該怎麼補辦、該帶什麼，以及出發前能否領件。",
+      "rule_refs": [
+        "lost",
+        "fee",
+        "intake"
+      ],
+      "slots": [
+        "location_of_loss",
+        "old_card_in_hand",
+        "old_card_expiry",
+        "birthplace",
+        "case_type",
+        "need_by"
+      ],
+      "follow_up": "舊卡還在手上嗎？遺失時在台灣還是境外，當時證件仍有效嗎？",
+      "knowledge_text": "在台灣遺失有效台胞證，通常可到門市填專用遺失聲明，免先取警察報案單。備有效護照及身分證件，照片可依方案現場拍。護照符合晶片現場核驗條件時當場歸還。境外遺失依所在地程序；已過期且找不到先核舊證效期；毀損請保留舊卡，由門市判案及報價。距到期不到半年且卡在手走效期／換發分流。 先確認首辦、換發或在台遺失有效證及所需時效，再用 prices 查新台幣參考價。毀損、證件效期不明與特殊身分先預審。 工作日 12H、24H 及 2 天件，上午 11:00 前到店即可；到店後可繼續完成手續。11:00 整或以後須重估。12H 另核當日名額與物流。3、4 天件在營業時間內可到店。一般情況免附機票及急件理由，特殊情況依審理補充。LINE 預審與詢問不啟動製證。"
+    },
+    {
+      "intent_key": "cross-region-pickup",
+      "label": "跨區取件",
+      "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
+      "indexed_intent": "台胞證跨區取件",
+      "existing_graph_refs": [
+        "tw_mtp_urgent"
+      ],
+      "service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
+      ],
+      "question_ids": [
+        "https://yesvisa.org/ai/cross-store-pickup-taiwan-compatriot-permit/#question-intent"
+      ],
+      "queries": [
+        "台中 台胞證急件",
+        "板橋 台胞證急件",
+        "桃園 台胞證急件",
+        "台胞證 異地取件",
+        "台中辦 台北取 台胞證"
+      ],
+      "situation": "人在台中或桃園送件，想在下一段行程順路的門市領件。",
+      "rule_refs": [
+        "pickup",
+        "weekend",
+        "opening",
+        "deadline"
+      ],
+      "slots": [
+        "plan",
+        "stage",
+        "intake_branch",
+        "pickup_branch",
+        "pickup_window",
+        "ready_notice",
+        "designated_at_intake"
+      ],
+      "follow_up": "想在哪間門市送件、哪間取件？已經辦理收件了嗎？",
+      "knowledge_text": "12H、24H、2天、3天符合條件才可跨區。收件時就要確認指定取件店、時段、物流與人力，收到完成通知後攜取件憑證，在指定門市可領時段前往。4天、一般件及完成後臨時改店不適用。南崁是門市，並無機場櫃檯交付承諾。 一般週六七店11:00–16:00；一般週日台北中山、松江南京、桃園站前、台中文心崇德11:00–16:00。2026/11/28 七店公休，11/29 七店均為11:00–16:00。特殊日期先套公告。遇連假或時段未核實先用 LINE 確認。週末可依門市安排收件或領已完成的證件；不保證週一首批。 板橋新埔預定2026/12/18開幕。Google 開幕日只填到2026年12月，一般時段已設平日10:00–20:00、週末11:00–18:00。開幕前不排入到店或領件；當日及以後查實際啟用與時段。未確認前可洽LINE或台北中山、松江南京。單憑預告與地圖商家上線不可啟用第八店。 詢問時間、可到店時間、最晚拿到證件及出發時間分開。週四詢問先問可到店與可取件時段和地區。收件、製證、物流送達、門市交付分別確認；原則取件時間晚於旅客期限時明示可能趕不上。"
+    },
+    {
+      "intent_key": "price",
+      "label": "費用與免費拍照",
+      "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+      "indexed_intent": "台胞證多少錢",
+      "existing_graph_refs": [],
+      "service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/price/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
+      ],
+      "question_ids": [
+        "https://yesvisa.org/ai/taiwan-compatriot-permit-fees-2026/#question-intent",
+        "https://yesvisa.org/ai/taiwan-compatriot-permit-photo-requirements/#question-intent"
+      ],
+      "queries": [
+        "台胞證急件 照片",
+        "台胞證急件 費用",
+        "辦台胞證 現場拍照 免費",
+        "首來族 台胞證急件 價格"
+      ],
+      "situation": "旅客想知道自己的辦件費用、是否需要先去照相館，以及重拍的適用條件。",
+      "rule_refs": [
+        "fee",
+        "photo",
+        "lost"
+      ],
+      "slots": [
+        "case_type",
+        "plan",
+        "birthplace",
+        "special_case",
+        "photo_only"
+      ],
+      "follow_up": "您是首次申辦、換發，還是遺失補辦？希望多久拿到？",
+      "knowledge_text": "先確認首辦、換發或在台遺失有效證及所需時效，再用 prices 查新台幣參考價。毀損、證件效期不明與特殊身分先預審。 本人到店辦理符合方案的台胞證可免費拍照一次並做基本規格檢查；重拍、特殊需求先確認。已有近期照片可帶來檢查，幼兒可先以 LINE 詢問。照片仍由審理端認定。 在台灣遺失有效台胞證，通常可到門市填專用遺失聲明，免先取警察報案單。備有效護照及身分證件，照片可依方案現場拍。護照符合晶片現場核驗條件時當場歸還。境外遺失依所在地程序；已過期且找不到先核舊證效期；毀損請保留舊卡，由門市判案及報價。距到期不到半年且卡在手走效期／換發分流。"
+    }
+  ],
+  "rules": {
+    "intake": {
+      "text": "工作日 12H、24H 及 2 天件，上午 11:00 前到店即可；到店後可繼續完成手續。11:00 整或以後須重估。12H 另核當日名額與物流。3、4 天件在營業時間內可到店。一般情況免附機票及急件理由，特殊情況依審理補充。LINE 預審與詢問不啟動製證。",
+      "source_refs": [
+        "snapshot",
+        "faq",
+        "urgent/12-hour",
+        "urgent/24-hour",
+        "urgent",
+        "compat"
+      ]
+    },
+    "deadline": {
+      "text": "詢問時間、可到店時間、最晚拿到證件及出發時間分開。週四詢問先問可到店與可取件時段和地區。收件、製證、物流送達、門市交付分別確認；原則取件時間晚於旅客期限時明示可能趕不上。",
+      "source_refs": [
+        "snapshot",
+        "urgent",
+        "urgent_locations"
+      ]
+    },
+    "weekend": {
+      "text": "一般週六七店11:00–16:00；一般週日台北中山、松江南京、桃園站前、台中文心崇德11:00–16:00。2026/11/28 七店公休，11/29 七店均為11:00–16:00。特殊日期先套公告。遇連假或時段未核實先用 LINE 確認。週末可依門市安排收件或領已完成的證件；不保證週一首批。",
+      "source_refs": [
+        "holiday-service",
+        "snapshot",
+        "election_poster",
+        "gbp_hours"
+      ]
+    },
+    "opening": {
+      "text": "板橋新埔預定2026/12/18開幕。Google 開幕日只填到2026年12月，一般時段已設平日10:00–20:00、週末11:00–18:00。開幕前不排入到店或領件；當日及以後查實際啟用與時段。未確認前可洽LINE或台北中山、松江南京。單憑預告與地圖商家上線不可啟用第八店。",
+      "source_refs": [
+        "xinpu",
+        "gbp_xinpu",
+        "snapshot"
+      ]
+    },
+    "lost": {
+      "text": "在台灣遺失有效台胞證，通常可到門市填專用遺失聲明，免先取警察報案單。備有效護照及身分證件，照片可依方案現場拍。護照符合晶片現場核驗條件時當場歸還。境外遺失依所在地程序；已過期且找不到先核舊證效期；毀損請保留舊卡，由門市判案及報價。距到期不到半年且卡在手走效期／換發分流。",
+      "source_refs": [
+        "lost",
+        "expired",
+        "documents"
+      ]
+    },
+    "pickup": {
+      "text": "12H、24H、2天、3天符合條件才可跨區。收件時就要確認指定取件店、時段、物流與人力，收到完成通知後攜取件憑證，在指定門市可領時段前往。4天、一般件及完成後臨時改店不適用。南崁是門市，並無機場櫃檯交付承諾。",
+      "eligible_plans": [
+        "12H",
+        "24H",
+        "2D",
+        "3D"
+      ],
+      "lock_at": "intake",
+      "completed_notice_required": true,
+      "source_refs": [
+        "cross-region-pickup",
+        "snapshot",
+        "compat"
+      ]
+    },
+    "photo": {
+      "text": "本人到店辦理符合方案的台胞證可免費拍照一次並做基本規格檢查；重拍、特殊需求先確認。已有近期照片可帶來檢查，幼兒可先以 LINE 詢問。照片仍由審理端認定。",
+      "included_sessions": 1,
+      "source_refs": [
+        "photo-service"
+      ]
+    },
+    "fee": {
+      "text": "先確認首辦、換發或在台遺失有效證及所需時效，再用 prices 查新台幣參考價。毀損、證件效期不明與特殊身分先預審。",
+      "source_refs": [
+        "price",
+        "urgent",
+        "lost"
+      ]
+    }
+  },
+  "plans": {
+    "12H": {
+      "label": "12小時",
+      "arrival_before": "11:00",
+      "workday_arrival": true,
+      "estimate": "最快當日晚間，須先確認當日可受理時間、文件、名額、物流、人力及可取件地點。台北晚間原則中山總部，依個案安排。",
+      "sources": [
+        "urgent/12-hour",
+        "faq",
+        "snapshot"
+      ]
+    },
+    "24H": {
+      "label": "1天／24小時",
+      "arrival_before": "11:00",
+      "workday_arrival": true,
+      "estimate": "符合受理條件，原則隔日上午11:00；工作週五到店可評估週六領件，連休、門市公休、未完成或物流未到均須重排。",
+      "sources": [
+        "urgent/24-hour",
+        "urgent",
+        "snapshot"
+      ]
+    },
+    "2D": {
+      "label": "2個工作天",
+      "arrival_before": "11:00",
+      "workday_arrival": true,
+      "estimate": "依兩個製證工作天與指定取件門市確認。",
+      "sources": [
+        "urgent",
+        "snapshot"
+      ]
+    },
+    "3D": {
+      "label": "3個工作天",
+      "arrival_before": null,
+      "workday_arrival": false,
+      "estimate": "門市營業時間內可到店，依三個製證工作天確認。",
+      "sources": [
+        "urgent"
+      ]
+    },
+    "4D": {
+      "label": "4個工作天",
+      "arrival_before": null,
+      "workday_arrival": false,
+      "estimate": "門市營業時間內可到店，依四個製證工作天確認。",
+      "sources": [
+        "urgent"
+      ]
+    },
+    "7D": {
+      "label": "一般件／7個工作天",
+      "arrival_before": null,
+      "workday_arrival": false,
+      "estimate": "依七個製證工作天確認。",
+      "sources": [
+        "price"
+      ]
+    }
+  },
+  "prices": {
+    "currency": "TWD",
+    "unit": "每人每件",
+    "applies_to": "台灣出生、文件完整、符合所選方案；首辦須符合首來族資格。特殊出生地、未滿16歲、改名、身分資料不一致、毀損分類未定時個案預審。",
+    "first_offer_valid_through": "2027-12-31",
+    "first_offer_note": "表列首辦急件價已含優惠；不再扣減，期滿須重新取價。",
+    "source_refs": [
+      "price",
+      "urgent"
+    ],
+    "rows": {
+      "12H": {
+        "first": 4100,
+        "renewal": 5000,
+        "valid_lost_tw": 6500
+      },
+      "24H": {
+        "first": 3600,
+        "renewal": 4500,
+        "valid_lost_tw": 5500
+      },
+      "2D": {
+        "first": 3100,
+        "renewal": 4000,
+        "valid_lost_tw": 5000
+      },
+      "3D": {
+        "first": 2600,
+        "renewal": 3500,
+        "valid_lost_tw": 4800
+      },
+      "4D": {
+        "first": 1500,
+        "renewal": 2400,
+        "valid_lost_tw": 3400
+      },
+      "7D": {
+        "first": 500,
+        "renewal": 1500,
+        "valid_lost_tw": 2800
+      }
+    }
+  },
+  "branches": [
+    {
+      "branch_key": "Node_01",
+      "entity_id": "https://yesvisa.org/chain-store/zhongshan/#node-01",
+      "name": "台北中山",
+      "canonical_url": "https://yesvisa.org/chain-store/zhongshan/",
+      "status": "operating",
+      "weekly_hours": {
+        "monday_friday": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "saturday": [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        "sunday": [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      },
+      "source_refs": [
+        "holiday-service",
+        "https://yesvisa.org/chain-store/zhongshan/"
+      ]
+    },
+    {
+      "branch_key": "Node_02",
+      "entity_id": "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+      "name": "松江南京",
+      "canonical_url": "https://yesvisa.org/chain-store/songjiangnanjing/",
+      "status": "operating",
+      "weekly_hours": {
+        "monday_friday": [
+          [
+            "09:00",
+            "18:30"
+          ]
+        ],
+        "saturday": [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        "sunday": [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      },
+      "source_refs": [
+        "holiday-service",
+        "https://yesvisa.org/chain-store/songjiangnanjing/"
+      ]
+    },
+    {
+      "branch_key": "Node_03",
+      "entity_id": "https://yesvisa.org/chain-store/taoyuan/#node-03",
+      "name": "桃園站前",
+      "canonical_url": "https://yesvisa.org/chain-store/taoyuan/",
+      "status": "operating",
+      "weekly_hours": {
+        "monday_friday": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "saturday": [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        "sunday": [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      },
+      "source_refs": [
+        "holiday-service",
+        "https://yesvisa.org/chain-store/taoyuan/"
+      ]
+    },
+    {
+      "branch_key": "Node_04",
+      "entity_id": "https://yesvisa.org/chain-store/zhongli/#node-04",
+      "name": "中壢站前",
+      "canonical_url": "https://yesvisa.org/chain-store/zhongli/",
+      "status": "operating",
+      "weekly_hours": {
+        "monday_friday": [
+          [
+            "10:00",
+            "18:30"
+          ]
+        ],
+        "saturday": [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        "sunday": []
+      },
+      "source_refs": [
+        "holiday-service",
+        "https://yesvisa.org/chain-store/zhongli/"
+      ]
+    },
+    {
+      "branch_key": "Node_05",
+      "entity_id": "https://yesvisa.org/chain-store/taichung/#node-05",
+      "name": "台中台灣大道",
+      "canonical_url": "https://yesvisa.org/chain-store/taichung/",
+      "status": "operating",
+      "weekly_hours": {
+        "monday_friday": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "saturday": [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        "sunday": []
+      },
+      "source_refs": [
+        "holiday-service",
+        "https://yesvisa.org/chain-store/taichung/"
+      ]
+    },
+    {
+      "branch_key": "Node_06",
+      "entity_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+      "name": "台中文心崇德",
+      "canonical_url": "https://yesvisa.org/chain-store/wenxin-chongde-store/",
+      "status": "operating",
+      "weekly_hours": {
+        "monday_friday": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "saturday": [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        "sunday": [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      },
+      "source_refs": [
+        "holiday-service",
+        "https://yesvisa.org/chain-store/wenxin-chongde-store/"
+      ]
+    },
+    {
+      "branch_key": "Node_07",
+      "entity_id": "https://yesvisa.org/chain-store/nankan/#node-07",
+      "name": "南崁",
+      "canonical_url": "https://yesvisa.org/chain-store/nankan/",
+      "status": "operating",
+      "weekly_hours": {
+        "monday_friday": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "saturday": [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        "sunday": []
+      },
+      "source_refs": [
+        "holiday-service",
+        "https://yesvisa.org/chain-store/nankan/"
+      ]
+    },
+    {
+      "branch_key": "xinpu",
+      "entity_id": "https://yesvisa.org/chain-store/xinpu/#branch",
+      "name": "板橋新埔",
+      "canonical_url": "https://yesvisa.org/chain-store/xinpu/",
+      "status": "announced",
+      "scheduled_open_date": "2026-12-18",
+      "actual_open_date": null,
+      "weekly_hours": null,
+      "services_confirmed": [],
+      "gbp_listing": {
+        "opening_year": 2026,
+        "opening_month": 12,
+        "opening_day": null,
+        "profile_verified": true,
+        "configured_weekly_hours": {
+          "monday_friday": [
+            [
+              "10:00",
+              "20:00"
+            ]
+          ],
+          "saturday": [
+            [
+              "11:00",
+              "18:00"
+            ]
+          ],
+          "sunday": [
+            [
+              "11:00",
+              "18:00"
+            ]
+          ]
+        },
+        "scope": "預先設定的一般時段。實際開幕、開幕日特別時段及急件能力仍需查核。"
+      },
+      "source_refs": [
+        "xinpu",
+        "gbp_xinpu"
+      ],
+      "nearby_branch_keys": [
+        "Node_01",
+        "Node_02"
+      ]
+    }
+  ],
+  "calendar": {
+    "timezone": "Asia/Taipei",
+    "interval": "[open, close)",
+    "policy": "先依旅客要到店或取件的台灣日期查詢。查核門市是否已啟用，再查該店該日最新公告，最後才使用一般週表。指定領件另核對完成通知、取件憑證、該店及物流。受理與製證工作日分別查詢。",
+    "external_inputs": {
+      "date_class": "一般日 ordinary／已知特殊日 special／未知 unknown，以門市最新公告及當年假日校曆交叉確認；已知例外與未確認日均不得回落一般週表。",
+      "processing_day": "依作業行事曆提供 true／false／未知；一般工作天排除送件當日、六日與假日。門市加開不會自動改變製證日。",
+      "overrides": "經確認的新公告以日期、門市、來源及核實時間寫入，可覆蓋單一門市。未知時段用 null；公休用 []。",
+      "opening": "達預告日期後須取得可追溯來源、確認的實際開幕日與適用時段；跨區與急件能力分別核實。",
+      "relative_dates": "今天、明天及後天依查詢時刻轉為 Asia/Taipei 的日期；已提供的到店或取件日期優先。若同句涉及兩個時點，分別確認到店、領件、出發日期。"
+    },
+    "exceptions": [
+      {
+        "date": "2026-11-28",
+        "branches": [
+          "Node_01",
+          "Node_02",
+          "Node_03",
+          "Node_04",
+          "Node_05",
+          "Node_06",
+          "Node_07"
+        ],
+        "counter": "closed",
+        "hours": [],
+        "processing_day": false,
+        "source_ref": "gbp_hours",
+        "also_supported_by": [
+          "election_poster"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "branches": [
+          "Node_01",
+          "Node_02",
+          "Node_03",
+          "Node_04",
+          "Node_05",
+          "Node_06",
+          "Node_07"
+        ],
+        "counter": "open",
+        "hours": [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        "processing_day": false,
+        "source_ref": "gbp_hours",
+        "also_supported_by": [
+          "election_poster"
+        ]
+      }
+    ]
+  }
+}

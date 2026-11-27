@@ -1,0 +1,765 @@
+{
+  "mode": "本地客服參考規則、示例語句路由與規格檢查。日期與已知槽位由案例提供；未連線呼叫正式模型、LINE 或向量庫。",
+  "cases": 75,
+  "passed": 75,
+  "structural_checks": "pass",
+  "temporary_sqlite_upsert_twice": {
+    "routes": 5,
+    "docs": 21,
+    "nodes": 54,
+    "edges": 91
+  },
+  "review_answer_samples": 12,
+  "results": [
+    {
+      "id": "thu-inquiry",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "ask_schedule",
+        "text": "2026-11-28 七店公休，須先評估提前領件。您哪一天幾點出發、最晚幾點要拿到證件？也請告訴我能到哪間門市、幾點能到及方便領件的時段，我們才能比較可行方案。"
+      }
+    },
+    {
+      "id": "thu-24h",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "conditional_24h",
+        "text": "工作日上午11:00前到店即可，手續可在到店後接著完成。文件與資格符合時，24小時件原則2026-11-27上午11:00可望於台北中山領件。請在收件時確認，等完成通知後再前往。"
+      }
+    },
+    {
+      "id": "thu-cannot-meet",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "deadline_miss",
+        "text": "24小時件原則在2026-11-27上午11:00才可望領件，晚於您的期限。請先用 LINE 評估更早的方案及實際領件地點。"
+      }
+    },
+    {
+      "id": "thu-fri-hypothesis",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "conditional_24h",
+        "text": "工作日上午11:00前到店即可，手續可在到店後接著完成。文件與資格符合時，24小時件原則2026-12-05上午11:00可望於台北中山領件。請在收件時確認，等完成通知後再前往。"
+      }
+    },
+    {
+      "id": "fri-election-eve",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "pickup_date_review",
+        "text": "2026-11-28 預定取件店台北中山當日公休，請改約可辦理或可領件的日期。請在收件時重排可領時段。"
+      }
+    },
+    {
+      "id": "fri-ordinary",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "conditional_24h",
+        "text": "工作日上午11:00前到店即可，手續可在到店後接著完成。文件與資格符合時，24小時件原則2026-12-05上午11:00可望於台北中山領件。請在收件時確認，等完成通知後再前往。"
+      }
+    },
+    {
+      "id": "fri-long-break",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "pickup_date_review",
+        "text": "遇到特殊日期或連休，須另確認製證、物流及指定門市的實際領件時段。"
+      }
+    },
+    {
+      "id": "12h-open",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "conditional_12h",
+        "text": "工作日上午11:00前到店即可，手續可在到店後接著完成。若文件齊全、資格及當日名額、物流與人力都符合，最快可評估當日晚間取件；請提供出發與最晚取件時間。"
+      }
+    },
+    {
+      "id": "12h-incomplete",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "case_review",
+        "text": "文件或資格仍待確認，請先用 LINE 預審，補齊後由門市重新評估可用時效。"
+      }
+    },
+    {
+      "id": "11-exact",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "cutoff_review",
+        "text": "已到或已過工作日上午11:00的到店節點，請用 LINE 提供文件與最晚取件時間，讓門市重估可接的方案。"
+      }
+    },
+    {
+      "id": "11-after",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "cutoff_review",
+        "text": "已到或已過工作日上午11:00的到店節點，請用 LINE 提供文件與最晚取件時間，讓門市重估可接的方案。"
+      }
+    },
+    {
+      "id": "2d-before",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "conditional_2d",
+        "text": "工作日上午11:00前到店即可，手續可在到店後接著完成。符合資格可評估2個工作天；送件當天、週末與假日不計，指定門市另確認領件。"
+      }
+    },
+    {
+      "id": "afternoon-3D",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "business_days",
+        "text": "3個工作天可在門市營業時間內到店，沒有固定11:00截止；送件當日及例假日不算一般製證工作天。"
+      }
+    },
+    {
+      "id": "afternoon-4D",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "business_days",
+        "text": "4個工作天可在門市營業時間內到店，沒有固定11:00截止；送件當日及例假日不算一般製證工作天。"
+      }
+    },
+    {
+      "id": "normal-sat",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "open_list",
+        "text": "2026-12-05 可到台北中山、松江南京、桃園站前、中壢站前、台中台灣大道、台中文心崇德、南崁，營業時段 11:00–16:00。"
+      }
+    },
+    {
+      "id": "normal-sun",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "open_list",
+        "text": "2026-12-06 可到台北中山、松江南京、桃園站前、台中文心崇德，營業時段 11:00–16:00。"
+      }
+    },
+    {
+      "id": "sat-no-production",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "workday_review",
+        "text": "當天的工作日急件時效須重新確認。門市可依營業安排協助收件，請用 LINE 核對可送件及可取件的日期。"
+      }
+    },
+    {
+      "id": "vote-all",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "all_closed",
+        "text": "2026-11-28 七間門市公休，當天暫停臨櫃送件與取件。"
+      }
+    },
+    {
+      "id": "vote-sun",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "open_list",
+        "text": "2026-11-29 可到台北中山、松江南京、桃園站前、中壢站前、台中台灣大道、台中文心崇德、南崁，營業時段 11:00–16:00。"
+      }
+    },
+    {
+      "id": "vote-sun-hours",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "pickup_window",
+        "text": "台中台灣大道當日營業時段為 11:00–16:00。已收到完成通知，請在指定門市的可領時段攜取件憑證領件。"
+      }
+    },
+    {
+      "id": "monday-reversion",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "closed",
+        "text": "南崁當日公休，請改約可辦理或可領件的日期。"
+      }
+    },
+    {
+      "id": "after-work",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "counter_window",
+        "text": "台北中山當日營業時段為 10:00–19:30。可到店確認文件與收件；製證工作天另計。"
+      }
+    },
+    {
+      "id": "closed-boundary",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "outside_hours",
+        "text": "台北中山當日營業時段為 10:00–19:30，您預計到店時已在時段外。"
+      }
+    },
+    {
+      "id": "special-unknown",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "hours_unverified",
+        "text": "中壢站前當日營業時段待確認，請先用 LINE 查當日公告。"
+      }
+    },
+    {
+      "id": "timezone-midnight",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "closed",
+        "text": "中壢站前當日公休，請改約可辦理或可領件的日期。"
+      }
+    },
+    {
+      "id": "before-opening",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "before_opening",
+        "text": "板橋新埔預定12月18日開幕，這天尚未開放到店。可先用 LINE 預審，或選台北中山、松江南京。"
+      }
+    },
+    {
+      "id": "day-of-opening",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "activation_unverified",
+        "text": "板橋新埔已到預定開幕日，實際開幕與當日服務時段仍須向門市確認。可先用 LINE 詢問，或改洽台北中山、松江南京。"
+      }
+    },
+    {
+      "id": "after-opening",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "activation_unverified",
+        "text": "板橋新埔已到預定開幕日，實際開幕與當日服務時段仍須向門市確認。可先用 LINE 詢問，或改洽台北中山、松江南京。"
+      }
+    },
+    {
+      "id": "synthetic-open",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "counter_window",
+        "text": "板橋新埔當日營業時段為 12:00–15:00。可到店確認文件與收件；製證工作天另計。"
+      }
+    },
+    {
+      "id": "synthetic-open-service",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "service_review",
+        "text": "新埔營業與急件受理須分別確認，請用 LINE 核對當日可辦方案。"
+      }
+    },
+    {
+      "id": "synthetic-revised-notice",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "counter_window",
+        "text": "桃園站前當日營業時段為 13:00–15:00。可到店確認文件與收件；製證工作天另計。"
+      }
+    },
+    {
+      "id": "lost-at-home",
+      "passed": true,
+      "actual": {
+        "intent": "lost",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+        "outcome": "taiwan_loss",
+        "text": "在台灣遺失仍有效的台胞證，可到門市填專用遺失聲明，免先取警察報案單。請備有效護照與身分證件，急件依文件、資格及名額確認。"
+      }
+    },
+    {
+      "id": "washed",
+      "passed": true,
+      "actual": {
+        "intent": "lost",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+        "outcome": "damage_review",
+        "text": "請保留損毀舊卡，連同有效護照與身分證件帶到門市，先確認案件分類，再確認可辦急件與費用。"
+      }
+    },
+    {
+      "id": "expired-missing",
+      "passed": true,
+      "actual": {
+        "intent": "lost",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+        "outcome": "expiry_review",
+        "text": "請先確認舊證到期日與是否仍在手上，再依效期與換發條件核對文件及費用。"
+      }
+    },
+    {
+      "id": "overseas-loss",
+      "passed": true,
+      "actual": {
+        "intent": "lost",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+        "outcome": "overseas",
+        "text": "在境外遺失請先依所在地程序處理；若人在中國大陸，先洽當地出入境管理單位並與承運方確認返程證件。"
+      }
+    },
+    {
+      "id": "cross-3d",
+      "passed": true,
+      "actual": {
+        "intent": "cross-region-pickup",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
+        "outcome": "conditional_pickup",
+        "text": "這個方案在3天以下（含3天），可先評估跨區。請在收件時確認指定門市、物流與可領時段；收到完成通知後攜憑證前往。"
+      }
+    },
+    {
+      "id": "cross-ineligible-4D",
+      "passed": true,
+      "actual": {
+        "intent": "cross-region-pickup",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
+        "outcome": "ineligible",
+        "text": "跨區限符合條件的3天以下急件（含3天），4天件與一般件不適用。"
+      }
+    },
+    {
+      "id": "cross-ineligible-7D",
+      "passed": true,
+      "actual": {
+        "intent": "cross-region-pickup",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
+        "outcome": "ineligible",
+        "text": "跨區限符合條件的3天以下急件（含3天），4天件與一般件不適用。"
+      }
+    },
+    {
+      "id": "cross-locked",
+      "passed": true,
+      "actual": {
+        "intent": "cross-region-pickup",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
+        "outcome": "locked",
+        "text": "取件門市須在收件時確認。已收件後臨時改店不適用，請依原指定門市與完成通知領件。"
+      }
+    },
+    {
+      "id": "cross-election",
+      "passed": true,
+      "actual": {
+        "intent": "cross-region-pickup",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
+        "outcome": "closed",
+        "text": "南崁當日公休，請改約可辦理或可領件的日期。請在收件時另確認可行取件安排。"
+      }
+    },
+    {
+      "id": "cross-xinpu",
+      "passed": true,
+      "actual": {
+        "intent": "cross-region-pickup",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
+        "outcome": "before_opening",
+        "text": "板橋新埔預定12月18日開幕，這天尚未開放到店。可先用 LINE 預審，或選台北中山、松江南京。請在收件時另確認可行取件安排。"
+      }
+    },
+    {
+      "id": "pickup-notified",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "pickup_window",
+        "text": "台中文心崇德當日營業時段為 11:00–16:00。已收到完成通知，請在指定門市的可領時段攜取件憑證領件。"
+      }
+    },
+    {
+      "id": "pickup-no-notice",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "verify_pickup",
+        "text": "台中文心崇德當日營業時段為 11:00–16:00。請先核對完成通知及收件時指定的取件門市。"
+      }
+    },
+    {
+      "id": "quote-first",
+      "passed": true,
+      "actual": {
+        "intent": "price",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+        "outcome": "reference_quote",
+        "text": "1天／24小時每件參考價為 NT$3,600，以門市核對資格、文件與最新價目為準。符合門市台胞證方案可現場免費拍照一次並檢查規格，重拍另依門市確認。"
+      }
+    },
+    {
+      "id": "quote-renew",
+      "passed": true,
+      "actual": {
+        "intent": "price",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+        "outcome": "reference_quote",
+        "text": "1天／24小時每件參考價為 NT$4,500，以門市核對資格、文件與最新價目為準。符合門市台胞證方案可現場免費拍照一次並檢查規格，重拍另依門市確認。"
+      }
+    },
+    {
+      "id": "quote-lost",
+      "passed": true,
+      "actual": {
+        "intent": "price",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+        "outcome": "reference_quote",
+        "text": "12小時每件參考價為 NT$6,500，以門市核對資格、文件與最新價目為準。符合門市台胞證方案可現場免費拍照一次並檢查規格，重拍另依門市確認。"
+      }
+    },
+    {
+      "id": "special-price",
+      "passed": true,
+      "actual": {
+        "intent": "price",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+        "outcome": "price_review",
+        "text": "請先核對出生地、案件分類、特殊身分及所需時效，再依符合的方案報價。符合門市台胞證方案可現場免費拍照一次並檢查規格，重拍另依門市確認。"
+      }
+    },
+    {
+      "id": "damaged-price",
+      "passed": true,
+      "actual": {
+        "intent": "price",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+        "outcome": "price_review",
+        "text": "請先核對出生地、案件分類、特殊身分及所需時效，再依符合的方案報價。符合門市台胞證方案可現場免費拍照一次並檢查規格，重拍另依門市確認。"
+      }
+    },
+    {
+      "id": "promo-expiry",
+      "passed": true,
+      "actual": {
+        "intent": "price",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+        "outcome": "price_review",
+        "text": "請先確認首辦優惠資格與適用日期，再依最新價目報價。符合門市台胞證方案可現場免費拍照一次並檢查規格，重拍另依門市確認。"
+      }
+    },
+    {
+      "id": "photo",
+      "passed": true,
+      "actual": {
+        "intent": "price",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+        "outcome": "photo",
+        "text": "符合門市台胞證方案可現場免費拍照一次並檢查規格，重拍另依門市確認。"
+      }
+    },
+    {
+      "id": "multiple",
+      "passed": true,
+      "actual": {
+        "intent": "price",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+        "outcome": "reference_quote",
+        "text": "12小時每件參考價為 NT$6,500，以門市核對資格、文件與最新價目為準。符合門市台胞證方案可現場免費拍照一次並檢查規格，重拍另依門市確認。 在台灣遺失仍有效的台胞證，可到門市填專用遺失聲明，免先取警察報案單。請備有效護照與身分證件，急件依文件、資格及名額確認。"
+      }
+    },
+    {
+      "id": "before-counter",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "outside_hours",
+        "text": "台北中山當日營業 10:00–19:30，請調整到店時間。"
+      }
+    },
+    {
+      "id": "assumed-transfer",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "transfer_review",
+        "text": "跨區取件須在收件時確認指定門市及物流，請先確認再估領件時間。"
+      }
+    },
+    {
+      "id": "gbp-sat-Node_01",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "closed",
+        "text": "台北中山當日公休，請改約可辦理或可領件的日期。"
+      }
+    },
+    {
+      "id": "gbp-sun-Node_01",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "counter_window",
+        "text": "台北中山當日營業時段為 11:00–16:00。可到店確認文件與收件；製證工作天另計。"
+      }
+    },
+    {
+      "id": "gbp-sat-Node_02",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "closed",
+        "text": "松江南京當日公休，請改約可辦理或可領件的日期。"
+      }
+    },
+    {
+      "id": "gbp-sun-Node_02",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "counter_window",
+        "text": "松江南京當日營業時段為 11:00–16:00。可到店確認文件與收件；製證工作天另計。"
+      }
+    },
+    {
+      "id": "gbp-sat-Node_03",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "closed",
+        "text": "桃園站前當日公休，請改約可辦理或可領件的日期。"
+      }
+    },
+    {
+      "id": "gbp-sun-Node_03",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "counter_window",
+        "text": "桃園站前當日營業時段為 11:00–16:00。可到店確認文件與收件；製證工作天另計。"
+      }
+    },
+    {
+      "id": "gbp-sat-Node_04",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "closed",
+        "text": "中壢站前當日公休，請改約可辦理或可領件的日期。"
+      }
+    },
+    {
+      "id": "gbp-sun-Node_04",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "counter_window",
+        "text": "中壢站前當日營業時段為 11:00–16:00。可到店確認文件與收件；製證工作天另計。"
+      }
+    },
+    {
+      "id": "gbp-sat-Node_05",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "closed",
+        "text": "台中台灣大道當日公休，請改約可辦理或可領件的日期。"
+      }
+    },
+    {
+      "id": "gbp-sun-Node_05",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "counter_window",
+        "text": "台中台灣大道當日營業時段為 11:00–16:00。可到店確認文件與收件；製證工作天另計。"
+      }
+    },
+    {
+      "id": "gbp-sat-Node_06",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "closed",
+        "text": "台中文心崇德當日公休，請改約可辦理或可領件的日期。"
+      }
+    },
+    {
+      "id": "gbp-sun-Node_06",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "counter_window",
+        "text": "台中文心崇德當日營業時段為 11:00–16:00。可到店確認文件與收件；製證工作天另計。"
+      }
+    },
+    {
+      "id": "gbp-sat-Node_07",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "closed",
+        "text": "南崁當日公休，請改約可辦理或可領件的日期。"
+      }
+    },
+    {
+      "id": "gbp-sun-Node_07",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "counter_window",
+        "text": "南崁當日營業時段為 11:00–16:00。可到店確認文件與收件；製證工作天另計。"
+      }
+    },
+    {
+      "id": "gbp-sun-end",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "outside_hours",
+        "text": "中壢站前當日營業時段為 11:00–16:00，您預計到店時已在時段外。"
+      }
+    },
+    {
+      "id": "tomorrow-election",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "all_closed",
+        "text": "2026-11-28 七間門市公休，當天暫停臨櫃送件與取件。"
+      }
+    },
+    {
+      "id": "after-tomorrow-special",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "open_list",
+        "text": "2026-11-29 可到台北中山、松江南京、桃園站前、中壢站前、台中台灣大道、台中文心崇德、南崁，營業時段 11:00–16:00。"
+      }
+    },
+    {
+      "id": "tz-tomorrow",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "open_list",
+        "text": "2026-11-29 可到台北中山、松江南京、桃園站前、中壢站前、台中台灣大道、台中文心崇德、南崁，營業時段 11:00–16:00。"
+      }
+    },
+    {
+      "id": "two-days-ambiguous",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "ask_visit_date",
+        "text": "您想查哪一天到店送件或領件？出發日也可以另外告訴我。"
+      }
+    },
+    {
+      "id": "explicit-visit-stronger",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "counter_window",
+        "text": "台中台灣大道當日營業時段為 11:00–16:00。可到店確認文件與收件；製證工作天另計。"
+      }
+    },
+    {
+      "id": "now-closing",
+      "passed": true,
+      "actual": {
+        "intent": "holiday-service",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+        "outcome": "outside_hours",
+        "text": "台中台灣大道當日營業時段為 11:00–16:00，您預計到店時已在時段外。"
+      }
+    },
+    {
+      "id": "fastest-branch-question",
+      "passed": true,
+      "actual": {
+        "intent": "urgent",
+        "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "outcome": "ask_schedule",
+        "text": "您哪一天幾點出發、最晚幾點要拿到證件？也請告訴我能到哪間門市、幾點能到及方便領件的時段，我們才能比較可行方案。 請告訴我們所在城市，由門市比對配送及可領件時段。https://yesvisa.org/taiwan-compatriot-permit/urgent-service-locations/"
+      }
+    }
+  ]
+}

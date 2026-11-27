@@ -1,0 +1,54 @@
+{"id": "https://yesvisa.org/#organization", "kind": "Organization", "label": "新中旅快簽"}
+{"id": "https://yesvisa.org/chain-store/zhongshan/#node-01", "kind": "TravelAgency", "label": "台北中山"}
+{"id": "https://yesvisa.org/chain-store/songjiangnanjing/#node-02", "kind": "TravelAgency", "label": "松江南京"}
+{"id": "https://yesvisa.org/chain-store/taoyuan/#node-03", "kind": "TravelAgency", "label": "桃園站前"}
+{"id": "https://yesvisa.org/chain-store/zhongli/#node-04", "kind": "TravelAgency", "label": "中壢站前"}
+{"id": "https://yesvisa.org/chain-store/taichung/#node-05", "kind": "TravelAgency", "label": "台中台灣大道"}
+{"id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06", "kind": "TravelAgency", "label": "台中文心崇德"}
+{"id": "https://yesvisa.org/chain-store/nankan/#node-07", "kind": "TravelAgency", "label": "南崁"}
+{"id": "https://yesvisa.org/chain-store/xinpu/#branch", "kind": "TravelAgency", "label": "板橋新埔"}
+{"id": "urn:yesvisa:permit-route:urgent", "kind": "IntentRoute", "label": "極限時間"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/", "kind": "WebPage", "label": "台胞證急件／最快多久"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service", "kind": "Service", "label": "urgent"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service", "kind": "Service", "label": "urgent/12-hour"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service", "kind": "Service", "label": "urgent/24-hour"}
+{"id": "https://yesvisa.org/ai/taiwan-compatriot-permit-processing-time/#question-intent", "kind": "QuestionIntent", "label": "辦理台胞證需要幾個工作天？一般件與急件算法"}
+{"id": "https://yesvisa.org/ai/taiwan-compatriot-permit-12-hour-express/#question-intent", "kind": "QuestionIntent", "label": "台胞證12小時當天急件怎麼辦？收件時間與適用條件"}
+{"id": "https://yesvisa.org/ai/taiwan-compatriot-permit-24-hour-express/#question-intent", "kind": "QuestionIntent", "label": "台胞證24小時隔日急件怎麼算？截止時間與取件方式"}
+{"id": "tw_mtp_urgent", "kind": "Intent", "label": "出發前急需取件"}
+{"id": "urn:yesvisa:permit-rule:intake", "kind": "OperationalRule", "label": "工作日 12H、24H 及 2 天件，上午 11:00 前到店即可；到店後可繼續完成手續。11:00 整或以後須重估。12H 另核當日名額與物流。3、4 天件在營業時間內可到店。一般情況免附機票及急件理由，特殊情況依審理補充。LINE 預審與詢問不啟動製證。"}
+{"id": "urn:yesvisa:permit-rule:deadline", "kind": "OperationalRule", "label": "詢問時間、可到店時間、最晚拿到證件及出發時間分開。週四詢問先問可到店與可取件時段和地區。收件、製證、物流送達、門市交付分別確認；原則取件時間晚於旅客期限時明示可能趕不上。"}
+{"id": "urn:yesvisa:permit-rule:weekend", "kind": "OperationalRule", "label": "一般週六七店11:00–16:00；一般週日台北中山、松江南京、桃園站前、台中文心崇德11:00–16:00。2026/11/28 七店公休，11/29 七店均為11:00–16:00。特殊日期先套公告。遇連假或時段未核實先用 LINE 確認。週末可依門市安排收件或領已完成的證件；不保證週一首批。"}
+{"id": "urn:yesvisa:permit-rule:opening", "kind": "OperationalRule", "label": "板橋新埔預定2026/12/18開幕。Google 開幕日只填到2026年12月，一般時段已設平日10:00–20:00、週末11:00–18:00。開幕前不排入到店或領件；當日及以後查實際啟用與時段。未確認前可洽LINE或台北中山、松江南京。單憑預告與地圖商家上線不可啟用第八店。"}
+{"id": "urn:yesvisa:permit-route:holiday-service", "kind": "IntentRoute", "label": "週末與下班辦理"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/", "kind": "WebPage", "label": "台胞證週六日／假日辦理"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service", "kind": "Service", "label": "holiday-service"}
+{"id": "https://yesvisa.org/ai/weekend-holiday-taiwan-compatriot-permit/#question-intent", "kind": "QuestionIntent", "label": "週末與假日可以辦台胞證嗎？門市營業時間與急件須知"}
+{"id": "tw_mtp_off_hours", "kind": "Intent", "label": "下班、週末或假日到店"}
+{"id": "urn:yesvisa:permit-route:lost", "kind": "IntentRoute", "label": "遺失與毀損"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/lost/", "kind": "WebPage", "label": "台胞證遺失補辦"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/lost/#service", "kind": "Service", "label": "lost"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#service", "kind": "Service", "label": "expired"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/documents/#service", "kind": "Service", "label": "documents"}
+{"id": "https://yesvisa.org/ai/lost-taiwan-compatriot-permit-replacement/#question-intent", "kind": "QuestionIntent", "label": "台胞證遺失怎麼補辦？應備文件、費用與工作天整理"}
+{"id": "https://yesvisa.org/ai/lost-permit-in-mainland-china/#question-intent", "kind": "QuestionIntent", "label": "在大陸遺失台胞證怎麼辦？一次性台胞證與返台處理流程"}
+{"id": "https://yesvisa.org/ai/renew-taiwan-compatriot-permit-under-six-months/#question-intent", "kind": "QuestionIntent", "label": "台胞證效期剩不到半年可以換嗎？提前換發時間與條件"}
+{"id": "tw_mtp_renewal_lost", "kind": "Intent", "label": "舊證過期、換發或遺失"}
+{"id": "urn:yesvisa:permit-rule:lost", "kind": "OperationalRule", "label": "在台灣遺失有效台胞證，通常可到門市填專用遺失聲明，免先取警察報案單。備有效護照及身分證件，照片可依方案現場拍。護照符合晶片現場核驗條件時當場歸還。境外遺失依所在地程序；已過期且找不到先核舊證效期；毀損請保留舊卡，由門市判案及報價。距到期不到半年且卡在手走效期／換發分流。"}
+{"id": "urn:yesvisa:permit-rule:fee", "kind": "OperationalRule", "label": "先確認首辦、換發或在台遺失有效證及所需時效，再用 prices 查新台幣參考價。毀損、證件效期不明與特殊身分先預審。"}
+{"id": "urn:yesvisa:permit-route:cross-region-pickup", "kind": "IntentRoute", "label": "跨區取件"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/", "kind": "WebPage", "label": "台胞證跨區取件"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service", "kind": "Service", "label": "cross-region-pickup"}
+{"id": "https://yesvisa.org/ai/cross-store-pickup-taiwan-compatriot-permit/#question-intent", "kind": "QuestionIntent", "label": "台胞證可以跨店取件嗎？跨區辦理與郵寄取件方式"}
+{"id": "urn:yesvisa:permit-rule:pickup", "kind": "OperationalRule", "label": "12H、24H、2天、3天符合條件才可跨區。收件時就要確認指定取件店、時段、物流與人力，收到完成通知後攜取件憑證，在指定門市可領時段前往。4天、一般件及完成後臨時改店不適用。南崁是門市，並無機場櫃檯交付承諾。"}
+{"id": "urn:yesvisa:permit-route:price", "kind": "IntentRoute", "label": "費用與免費拍照"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/price/", "kind": "WebPage", "label": "台胞證多少錢"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/price/#service", "kind": "Service", "label": "price"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service", "kind": "Service", "label": "photo-service"}
+{"id": "https://yesvisa.org/ai/taiwan-compatriot-permit-fees-2026/#question-intent", "kind": "QuestionIntent", "label": "2026 台胞證費用多少？首辦、換發、遺失與急件價格整理"}
+{"id": "https://yesvisa.org/ai/taiwan-compatriot-permit-photo-requirements/#question-intent", "kind": "QuestionIntent", "label": "2026 台胞證照片規定：尺寸、衣服顏色、露耳與眼鏡要求"}
+{"id": "urn:yesvisa:permit-rule:photo", "kind": "OperationalRule", "label": "本人到店辦理符合方案的台胞證可免費拍照一次並做基本規格檢查；重拍、特殊需求先確認。已有近期照片可帶來檢查，幼兒可先以 LINE 詢問。照片仍由審理端認定。"}
+{"id": "urn:yesvisa:branch-notice:2026-11-28", "kind": "DatedNotice", "label": "2026-11-28 七店公休，暫停臨櫃送件與取件。"}
+{"id": "urn:yesvisa:branch-notice:2026-11-29", "kind": "DatedNotice", "label": "2026-11-29 七店皆於11:00–16:00加開，已逐店核對 Google 商家特殊時段。領件須依完成通知及指定門市，當日不計一般製證工作天。"}
+{"id": "tw_mtp_urgent_service_locations", "kind": "Intent", "label": "台胞證急件體感最快™"}
+{"id": "https://yesvisa.org/taiwan-compatriot-permit/urgent-service-locations/", "kind": "WebPage", "label": "急件門市與實際可領件時間"}

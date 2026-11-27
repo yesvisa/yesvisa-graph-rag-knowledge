@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#opening-hours-pickup-faq",
+  "url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "下班或遇到特殊假日，怎麼確認門市有沒有開？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "請用預計到店日期查指定門市。一般週六七間門市11:00–16:00營業，一般週日同時段可到台北中山、松江南京、桃園站前或台中文心崇德。平日晚間依各店時間，特殊日期優先依當次公告，時段未列請用 LINE 確認。"
+      }
+    }
+  ]
+}

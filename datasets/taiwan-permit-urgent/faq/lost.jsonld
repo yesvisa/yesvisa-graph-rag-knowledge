@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://yesvisa.org/taiwan-compatriot-permit/lost/#faq",
+  "url": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "台胞證損毀和遺失一樣嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "卡片毀損且仍在手上，請帶舊卡讓門市判斷文件、費用與可辦時效。在台灣遺失有效證件，一般可到門市填專用遺失聲明，免先取得警察報案單。境外遺失及已過期舊證找不到，請先說明所在地與效期。"
+      }
+    }
+  ]
+}

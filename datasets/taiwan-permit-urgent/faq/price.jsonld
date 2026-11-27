@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://yesvisa.org/taiwan-compatriot-permit/price/#faq",
+  "url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "台胞證24小時件多少錢？沒帶照片需要另付拍照費嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "台灣出生且文件、方案資格符合時，每件24小時急件參考費為首辦 NT$3,600、換發 NT$4,500、在台遺失有效證 NT$5,500。符合門市辦證方案可現場免費拍照一次；重拍及特殊案件請先確認。"
+      }
+    }
+  ]
+}

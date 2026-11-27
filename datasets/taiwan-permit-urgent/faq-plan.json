@@ -1,0 +1,84 @@
+[
+  {
+    "canonical": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+    "file": "faq/urgent.jsonld",
+    "existing_jsonld_faqpage_ids": [
+      "https://yesvisa.org/taiwan-compatriot-permit/urgent/#faq"
+    ],
+    "existing_jsonld_questions": 15,
+    "recommended_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#faq",
+    "questions": [
+      {
+        "name": "辦理12小時、24小時及2天台胞證急件，幾點前到店？",
+        "action": "update_existing_question"
+      },
+      {
+        "name": "週五辦理24小時隔日件，週六可以取件嗎？",
+        "action": "update_existing_question"
+      }
+    ],
+    "policy": "本檔為部分問答提案。先將文字與可見 FAQ 對齊，依現有 @id、問句及語義合併並保留其他既有問題；上線前再掃描外掛、microdata 與 JSON-LD。"
+  },
+  {
+    "canonical": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+    "file": "faq/holiday-service.jsonld",
+    "existing_jsonld_faqpage_ids": [
+      "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#opening-hours-pickup-faq"
+    ],
+    "existing_jsonld_questions": 1,
+    "recommended_id": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#opening-hours-pickup-faq",
+    "questions": [
+      {
+        "name": "下班或遇到特殊假日，怎麼確認門市有沒有開？",
+        "action": "check_visible_faq_then_merge"
+      }
+    ],
+    "policy": "本檔為部分問答提案。先將文字與可見 FAQ 對齊，依現有 @id、問句及語義合併並保留其他既有問題；上線前再掃描外掛、microdata 與 JSON-LD。"
+  },
+  {
+    "canonical": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+    "file": "faq/lost.jsonld",
+    "existing_jsonld_faqpage_ids": [
+      "https://yesvisa.org/taiwan-compatriot-permit/lost/#faq"
+    ],
+    "existing_jsonld_questions": 7,
+    "recommended_id": "https://yesvisa.org/taiwan-compatriot-permit/lost/#faq",
+    "questions": [
+      {
+        "name": "台胞證損毀和遺失一樣嗎？",
+        "action": "update_existing_question"
+      }
+    ],
+    "policy": "本檔為部分問答提案。先將文字與可見 FAQ 對齊，依現有 @id、問句及語義合併並保留其他既有問題；上線前再掃描外掛、microdata 與 JSON-LD。"
+  },
+  {
+    "canonical": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
+    "file": "faq/cross-region-pickup.jsonld",
+    "existing_jsonld_faqpage_ids": [
+      "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#faq"
+    ],
+    "existing_jsonld_questions": 11,
+    "recommended_id": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#faq",
+    "questions": [
+      {
+        "name": "可以在一間門市送件、另一間門市取件嗎？",
+        "action": "update_existing_question"
+      }
+    ],
+    "policy": "本檔為部分問答提案。先將文字與可見 FAQ 對齊，依現有 @id、問句及語義合併並保留其他既有問題；上線前再掃描外掛、microdata 與 JSON-LD。"
+  },
+  {
+    "canonical": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+    "file": "faq/price.jsonld",
+    "existing_jsonld_faqpage_ids": [],
+    "existing_jsonld_questions": 0,
+    "recommended_id": "https://yesvisa.org/taiwan-compatriot-permit/price/#faq",
+    "questions": [
+      {
+        "name": "台胞證24小時件多少錢？沒帶照片需要另付拍照費嗎？",
+        "action": "check_visible_faq_then_merge"
+      }
+    ],
+    "policy": "本檔為部分問答提案。先將文字與可見 FAQ 對齊，依現有 @id、問句及語義合併並保留其他既有問題；上線前再掃描外掛、microdata 與 JSON-LD。"
+  }
+]

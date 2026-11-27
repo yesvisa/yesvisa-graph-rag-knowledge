@@ -42,6 +42,18 @@
       "intent_count": 6,
       "question_set_id": "https://yesvisa.org/ai/#question-set",
       "reviewed_at": "2026-11-25"
+    },
+    "taiwan_permit_urgent": {
+      "path": "datasets/taiwan-permit-urgent/intents.json",
+      "language": "zh-TW",
+      "version": "2026-11-27.1",
+      "reviewed_at": "2026-11-27",
+      "rag_path": "datasets/taiwan-permit-urgent/rag.jsonl",
+      "kg_nodes_path": "datasets/taiwan-permit-urgent/kg-nodes.jsonl",
+      "kg_edges_path": "datasets/taiwan-permit-urgent/kg-edges.jsonl",
+      "faq_proposals": "datasets/taiwan-permit-urgent/faq-plan.json",
+      "test_cases": "datasets/taiwan-permit-urgent/test-cases.json",
+      "intent_count": 5
     }
   },
   "exclusions": [

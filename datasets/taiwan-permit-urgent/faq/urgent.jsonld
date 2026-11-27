@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#faq",
+  "url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "辦理12小時、24小時及2天台胞證急件，幾點前到店？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "請在工作日上午11:00前到店，現場手續可接著完成。12小時件須另核案件、文件、當日名額及物流，最快當日晚間取；24小時件符合條件原則隔日上午11:00取。由收件門市確認可領時段。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "週五辦理24小時隔日件，週六可以取件嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "一般週五上午11:00前到店，文件齊全且門市受理24小時件，通常可安排在有營業的週六取件。遇連休或指定門市公休請先確認其他時段，並等完成通知再前往。"
+      }
+    }
+  ]
+}
