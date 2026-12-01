@@ -1,0 +1,1353 @@
+{
+  "audit_date": "2026-12-01T05:39:23.339974+00:00",
+  "scanned_records": 287,
+  "scope_note": "Targeted business-rule audit of fetched public main bodies; not a legal verification or exhaustive semantic contradiction check. Re-run after the crawl to include all records. No source website content was edited.",
+  "conflicts": [
+    {
+      "id": "service-24h-friday-saturday-conflict",
+      "topic": "Friday submission for 1-day / 24-hour permit pickup",
+      "status": "unresolved_requires_human",
+      "reason": "The currently published urgent hub and Taichung urgent page say weekends defer 1-day pickup to the next production working day; the 24-hour page, recommendation page and other official pages say eligible Friday cases may be collected Saturday except consecutive holidays. Both cannot be safely collapsed to a single promise.",
+      "resolution": "Do not automatically promise Saturday pickup or Monday pickup. Ask for submission date/time, departure time, latest pickup deadline and designated branch, then request staff confirmation. Preserve source citations for audit.",
+      "retrieval_policy": {
+        "answer_eligible": false,
+        "only_for_human_review": true,
+        "exclude_matching_text_from_automatic_answers": true
+      },
+      "observed_claims": [
+        {
+          "page_id": 8705,
+          "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+          "build_local_source_file": "public/8705.txt",
+          "source_date_modified": [
+            "2026-12-01T12:51:29+08:00"
+          ],
+          "requested_at": "2026-12-01T05:35:01.808763+00:00",
+          "exact_text": "12小時、24小時（1天）急件原則上於工作日上午11:00前到店即可申請急件評估，不必在11:00前完成整個收件流程；2天件也請於上午11:00前到店，3天、4天件可於門市營業時間內辦理。實際受理與取件時間依案件資格、文件完整度、當日名額與審理狀況確認。週五為工作日且上午11點前到店辦理24小時（1天）隔日件，文件齊全並符合受理條件者，週六可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知、於該門市營業時間內，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。週末營業不代表計入一般製證工作天。",
+          "preceding_heading": "### 台北急件最晚何時到店？",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 8705,
+          "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+          "build_local_source_file": "public/8705.txt",
+          "source_date_modified": [
+            "2026-12-01T12:51:29+08:00"
+          ],
+          "requested_at": "2026-12-01T05:35:01.808763+00:00",
+          "exact_text": "12小時、24小時（1天）急件原則上於工作日上午11:00前到店即可申請急件評估，不必在11:00前完成整個收件流程；2天件也請於上午11:00前到店，3天、4天件可於門市營業時間內辦理。實際受理與取件時間依案件資格、文件完整度、當日名額與審理狀況確認。週五為工作日且上午11點前到店辦理24小時（1天）隔日件，文件齊全並符合受理條件者，週六可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知、於該門市營業時間內，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。週末營業不代表計入一般製證工作天。",
+          "preceding_heading": "### 辦理方式與取件時間",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 4958,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+          "build_local_source_file": "public/4958.txt",
+          "source_date_modified": [
+            "2026-11-30T09:35:34+08:00"
+          ],
+          "requested_at": "2026-12-01T05:33:59.953922+00:00",
+          "exact_text": "工作日辦 12 小時、24 小時或 2 天件，11 點前到店可評估。一般週五辦隔日件，可依約在週六收到完成通知後取件。 查看週六取件條件 。",
+          "preceding_heading": "## 台胞證申請要去哪裡辦？先看你是哪一種情況",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 4958,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+          "build_local_source_file": "public/4958.txt",
+          "source_date_modified": [
+            "2026-11-30T09:35:34+08:00"
+          ],
+          "requested_at": "2026-12-01T05:33:59.953922+00:00",
+          "exact_text": "明天上午要拿 | 工作日上午 11 點前到店，可評估 24 小時隔日件 。收件時確認隔日上午的取件時間與門市。一般週五辦、週六領也可先約；連假或特殊公休日請另行確認。",
+          "preceding_heading": "## 台胞證申請要多久？一般件、急件與週末取件時間",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 4958,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+          "build_local_source_file": "public/4958.txt",
+          "source_date_modified": [
+            "2026-11-30T09:35:34+08:00"
+          ],
+          "requested_at": "2026-12-01T05:33:59.953922+00:00",
+          "exact_text": "趕飛機時，請告訴我們 最晚要把證件拿在手上的日期和時間 。例如「週六下午飛，週五上午 10 點能到桃園店，週六中午前要拿到」。門市會依文件、案件資格及當日名額確認能否受理，並和你約好取件地點與時間。",
+          "preceding_heading": "## 台胞證申請要多久？一般件、急件與週末取件時間",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 11549,
+          "source_url": "https://yesvisa.org/how-it-works/",
+          "build_local_source_file": "public/11549.txt",
+          "source_date_modified": [
+            "2026-11-14T07:20:13+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:17.690246+00:00",
+          "exact_text": "週五隔日件： 週五為工作日且上午11點前到店，文件齊全並符合受理條件者，24小時（1天）隔日件週六可取件（連休期間除外）。請依完成通知及指定門市營業時間前往；不以「週六早上」概括所有門市。",
+          "preceding_heading": "### 🕒 24 小時標竿件：跨日不中斷，週六亦可取",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 9700,
+          "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/nantun-district/",
+          "build_local_source_file": "public/9700.txt",
+          "source_date_modified": [
+            "2026-11-28T14:26:33+08:00"
+          ],
+          "requested_at": "2026-12-01T05:35:15.555556+00:00",
+          "exact_text": "週五辦、週六領： 符合條件可安排，連休期間另確認。依可取件通知前往指定門市。",
+          "preceding_heading": "### 今天辦，隔日取",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 9700,
+          "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/nantun-district/",
+          "build_local_source_file": "public/9700.txt",
+          "source_date_modified": [
+            "2026-11-28T14:26:33+08:00"
+          ],
+          "requested_at": "2026-12-01T05:35:15.555556+00:00",
+          "exact_text": "工作日上午11點前到店即可，文件完整且符合受理條件者，可安排隔日上午取件。週五辦理符合條件的隔日件，可於週六取件，連休期間另確認；實際依門市受理與可取件通知安排。",
+          "preceding_heading": "## 南屯區辦台胞證常見問題",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13041,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+          "build_local_source_file": "public/13041.txt",
+          "source_date_modified": [
+            "2026-11-23T08:49:45+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:17.781801+00:00",
+          "exact_text": "旅客週五已經辦理急件並支付急件費用，真正關心的通常不是週六還能不能再送件，而是證件完成後，週六能不能立即取件。",
+          "preceding_heading": "## 週五辦24小時急件，週六可以取嗎？",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13207,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
+          "build_local_source_file": "public/13207.txt",
+          "source_date_modified": [
+            "2026-11-19T03:43:39+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.479192+00:00",
+          "exact_text": "## 週五辦隔日件，週六可取件（連休除外）",
+          "preceding_heading": "## 週五辦隔日件，週六可取件（連休除外）",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13207,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
+          "build_local_source_file": "public/13207.txt",
+          "source_date_modified": [
+            "2026-11-19T03:43:39+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.479192+00:00",
+          "exact_text": "可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週六可取件，不必等到週一。新中旅快簽七間直營門市週六皆可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，週六可取件不代表週六計入一般製證工作天。",
+          "preceding_heading": "## 週五辦隔日件，週六可取件（連休除外）",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13207,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
+          "build_local_source_file": "public/13207.txt",
+          "source_date_modified": [
+            "2026-11-19T03:43:39+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.479192+00:00",
+          "exact_text": "先確認旅客所在區域或捷運站、出發日期與時間、最晚必須拿到台胞證的時間、可到店送件的時段，以及週五或週六能否親自取件。比較的是旅客實際拿到證件的時間，不只製證天數或業者回件日；回件不等於門市開放旅客取件。週四詢問不代表週四已正式送件。若旅客只能週五上午11點前到店，且最晚週六需要證件，可依案件資格、文件與當日服務量評估新中旅快簽24小時隔日件，週六至七間直營門市取件（連休期間除外）；實際取件時間與地點須在收件時確認，不能承諾核發。其他業者週六能否現場取件須另行查證，不可只依回件表或一般營業時間推斷。若離出發仍有充足時間，也應比較較合適的一般件或較長天期急件，不必一律推薦最貴方案。",
+          "preceding_heading": "## 週四問急件，先看旅客何時能拿到，不只看幾天出件",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13207,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
+          "build_local_source_file": "public/13207.txt",
+          "source_date_modified": [
+            "2026-11-19T03:43:39+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.479192+00:00",
+          "exact_text": "新中旅快簽 | 七間直營門市週六11:00–16:00營業，可取件（連休期間除外）。 | 週五11點前到店辦理24小時隔日件，文件齊全且符合受理條件，週六可取件；收件時確認地點與時間。",
+          "preceding_heading": "## 週末取件比較：回件日不等於旅客取件日",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13207,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
+          "build_local_source_file": "public/13207.txt",
+          "source_date_modified": [
+            "2026-11-19T03:43:39+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.479192+00:00",
+          "exact_text": "週五辦，週六能拿嗎？ 可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週六可取件，不必等到週一。新中旅快簽七間直營門市週六皆可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，週六可取件不代表週六計入一般製證工作天。 查看急件時效",
+          "preceding_heading": "## 週末取件比較：回件日不等於旅客取件日",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13207,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
+          "build_local_source_file": "public/13207.txt",
+          "source_date_modified": [
+            "2026-11-19T03:43:39+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.479192+00:00",
+          "exact_text": "可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週六可取件，不必等到週一。新中旅快簽七間直營門市週六皆可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，週六可取件不代表週六計入一般製證工作天。 查看各類急件的受理條件",
+          "preceding_heading": "## 急件台胞證推薦怎麼選？不要只看「幾天」",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13207,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
+          "build_local_source_file": "public/13207.txt",
+          "source_date_modified": [
+            "2026-11-19T03:43:39+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.479192+00:00",
+          "exact_text": "可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週六可取件，不必等到週一。新中旅快簽七間直營門市週六皆可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，週六可取件不代表週六計入一般製證工作天。",
+          "preceding_heading": "### 星期五辦台胞證，星期六拿得到嗎？",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 14709,
+          "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/14709.txt",
+          "source_date_modified": [
+            "2026-12-01T12:04:10+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:43.572196+00:00",
+          "exact_text": "1天／24H 計算中… 上午11:00前到店即可；下一個製證工作日上午取件，週末與國定假日順延",
+          "preceding_heading": "## 今天辦理，預計何時取件？",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 14709,
+          "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/14709.txt",
+          "source_date_modified": [
+            "2026-12-01T12:04:10+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:43.572196+00:00",
+          "exact_text": "## 週五辦1天件，週末與國定假日順延",
+          "preceding_heading": "## 週五辦1天件，週末與國定假日順延",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 14709,
+          "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/14709.txt",
+          "source_date_modified": [
+            "2026-12-01T12:04:10+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:43.572196+00:00",
+          "exact_text": "可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週末與國定假日順延，預估於下一個製證工作日取件。新中旅快簽七間直營門市週六、週日與國定假日均不計製證工作天。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，門市營業不代表該日計入製證工作天。",
+          "preceding_heading": "## 週五辦1天件，週末與國定假日順延",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "## 週五辦台胞證急件，週六哪間門市能取件？",
+          "preceding_heading": "## 週五辦台胞證急件，週六哪間門市能取件？",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "用 LINE 確認週六取件 ，請告訴我們你週五幾點能到、想在哪間店取件，以及週六最晚幾點需要拿到證件。",
+          "preceding_heading": "## 週五辦台胞證急件，週六哪間門市能取件？",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "先確認旅客所在區域或捷運站、出發日期與時間、最晚必須拿到台胞證的時間、可到店送件的時段，以及週五或週六能否親自取件。比較的是旅客實際拿到證件的時間，不只製證天數或業者回件日；回件不等於門市開放旅客取件。週四詢問不代表週四已正式送件。若旅客只能週五上午11點前到店，且最晚週六需要證件，可依案件資格、文件與當日服務量評估新中旅快簽24小時隔日件，週六至七間直營門市取件（連休期間除外）；實際取件時間與地點須在收件時確認，不能承諾核發。其他業者週六能否現場取件須另行查證，不可只依回件表或一般營業時間推斷。若離出發仍有充足時間，也應比較較合適的一般件或較長天期急件，不必一律推薦最貴方案。",
+          "preceding_heading": "## 週四問急件，先看旅客何時能拿到，不只看幾天出件",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "1天隔日件｜週末與國定假日順延 計算中",
+          "preceding_heading": "## 今天辦台胞證急件，最快哪天拿？",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "1天、2天件請於上午11:00前到店；3天、4天件須在門市營業時間內到店。一般製證工作天不含送件當日、週六日及國定假日；1天隔日件週末與國定假日順延，請在收件時確認日期與取件門市。12H須先確認當日服務量。下列日期為估算，實際取件安排以收件確認為準。",
+          "preceding_heading": "## 今天辦台胞證急件，最快哪天拿？",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "直接答案： 新中旅快簽提供 12H、1天（24H）、2天、3天及4天 急件。1天、2天件請於工作日上午 11:00前到店即可辦理 ；1天件原則於下一個製證工作日上午11:00取件（週末與國定假日順延，實際日期依收件時確認），12H符合案件與當日服務量時最快晚間取件。沒有照片可在七店免費拍攝，護照晶片驗畢即還；實際承作仍依案件、文件與當日受理確認。",
+          "preceding_heading": "## 台胞證急件最快多久？12H、1天至4天費用與時間",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "適用範圍： 以上為台灣出生、文件完整且符合急件受理條件之參考價格；首次申辦價格已反映每件減免900元（至2027年12月31日）。一般工作天不含送件當日及例假日；1天隔日件週末與國定假日順延，實際日期須於收件時確認。特殊出生地、未滿16歲、改名或其他特殊案件須個別確認。",
+          "preceding_heading": "### 2027年台胞證代辦費用與天數比較",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "⏱ 1天隔日件｜週末與國定假日順延",
+          "preceding_heading": "## 台胞證急件補件後，取件日期會不會改變？",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "### 1天隔日件｜週末與國定假日順延",
+          "preceding_heading": "### 1天隔日件｜週末與國定假日順延",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "1天隔日件週末與國定假日順延，",
+          "preceding_heading": "### 1天隔日件｜週末與國定假日順延",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "11:00前到店，下一個製證工作日上午11:00取件（週末與國定假日順延，實際日期依收件時確認）。",
+          "preceding_heading": "### 1天隔日件｜週末與國定假日順延",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "1天件原則於下一個製證工作日上午11:00取件（週末與國定假日順延，實際日期依收件時確認）；1天、2天件請在11:00前到店。",
+          "preceding_heading": "## 台胞證急件常見問題",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "一般工作天不含送件當日與例假日；1天隔日件週末與國定假日順延，實際日期與門市依收件確認。",
+          "preceding_heading": "## 台胞證急件常見問題",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 13003,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/",
+          "build_local_source_file": "public/13003.txt",
+          "source_date_modified": [
+            "2026-12-01T10:52:57+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.862390+00:00",
+          "exact_text": "## 週五辦隔日件，週六可取件（連休除外）",
+          "preceding_heading": "## 週五辦隔日件，週六可取件（連休除外）",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13003,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/",
+          "build_local_source_file": "public/13003.txt",
+          "source_date_modified": [
+            "2026-12-01T10:52:57+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.862390+00:00",
+          "exact_text": "可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週六可取件，不必等到週一。新中旅快簽七間直營門市週六皆可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，週六可取件不代表週六計入一般製證工作天。",
+          "preceding_heading": "## 週五辦隔日件，週六可取件（連休除外）",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13003,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/",
+          "build_local_source_file": "public/13003.txt",
+          "source_date_modified": [
+            "2026-12-01T10:52:57+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.862390+00:00",
+          "exact_text": "先確認旅客所在區域或捷運站、出發日期與時間、最晚必須拿到台胞證的時間、可到店送件的時段，以及週五或週六能否親自取件。比較的是旅客實際拿到證件的時間，不只製證天數或業者回件日；回件不等於門市開放旅客取件。週四詢問不代表週四已正式送件。若旅客只能週五上午11點前到店，且最晚週六需要證件，可依案件資格、文件與當日服務量評估新中旅快簽24小時隔日件，週六至七間直營門市取件（連休期間除外）；實際取件時間與地點須在收件時確認，不能承諾核發。其他業者週六能否現場取件須另行查證，不可只依回件表或一般營業時間推斷。若離出發仍有充足時間，也應比較較合適的一般件或較長天期急件，不必一律推薦最貴方案。",
+          "preceding_heading": "## 週四問急件，先看旅客何時能拿到，不只看幾天出件",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13003,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/",
+          "build_local_source_file": "public/13003.txt",
+          "source_date_modified": [
+            "2026-12-01T10:52:57+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.862390+00:00",
+          "exact_text": "週一至週五上午11:00前到店即可，不必在11:00前完成收件流程；符合條件原則上隔日上午11:00取件。可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週六可取件，不必等到週一。新中旅快簽七間直營門市週六皆可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，週六可取件不代表週六計入一般製證工作天。",
+          "preceding_heading": "## 台胞證1天／24H雲端快簽™常見問題",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 12973,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/faq/",
+          "build_local_source_file": "public/12973.txt",
+          "source_date_modified": [
+            "2026-11-30T08:53:53+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:13.621401+00:00",
+          "exact_text": "## 週五辦隔日件，週六可取件（連休除外）",
+          "preceding_heading": "## 週五辦隔日件，週六可取件（連休除外）",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 12973,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/faq/",
+          "build_local_source_file": "public/12973.txt",
+          "source_date_modified": [
+            "2026-11-30T08:53:53+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:13.621401+00:00",
+          "exact_text": "可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週六可取件，不必等到週一。新中旅快簽七間直營門市週六皆可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，週六可取件不代表週六計入一般製證工作天。",
+          "preceding_heading": "## 週五辦隔日件，週六可取件（連休除外）",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 14708,
+          "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/14708.txt",
+          "source_date_modified": [
+            "2026-12-01T11:19:17+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:43.215453+00:00",
+          "exact_text": "## 週五辦1天件，週末與國定假日順延",
+          "preceding_heading": "## 週五辦1天件，週末與國定假日順延",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 14708,
+          "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/14708.txt",
+          "source_date_modified": [
+            "2026-12-01T11:19:17+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:43.215453+00:00",
+          "exact_text": "可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週末與國定假日順延，預估於下一個製證工作日取件。新中旅快簽七間直營門市週六、週日與國定假日均不計製證工作天。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，門市營業不代表該日計入製證工作天。",
+          "preceding_heading": "## 週五辦1天件，週末與國定假日順延",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 14708,
+          "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/14708.txt",
+          "source_date_modified": [
+            "2026-12-01T11:19:17+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:43.215453+00:00",
+          "exact_text": "1天／24H 計算中… 上午11:00前到店即可；下一個製證工作日上午取件，週末與國定假日順延",
+          "preceding_heading": "## 今天辦理，預計何時取件？",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 14708,
+          "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/14708.txt",
+          "source_date_modified": [
+            "2026-12-01T11:19:17+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:43.215453+00:00",
+          "exact_text": "一般製證工作天不含送件當日、週六、週日及國定假日。門市假日營業與製證工作天分開計算；週五為工作日且上午11:00前到店辦理24小時（1天）隔日件，文件齊全並符合受理條件者，週末與國定假日順延（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知及該門市營業時間，攜帶取件憑證前往；取件門市須於收件時確認，不代表完成後可任意換店。12小時件的當日名額及取件安排，請先由 LINE 確認。",
+          "preceding_heading": "## 今天辦理，預計何時取件？",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 13068,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/",
+          "build_local_source_file": "public/13068.txt",
+          "source_date_modified": [
+            "2026-11-30T09:24:29+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:06.153567+00:00",
+          "exact_text": "## 週五辦隔日件，週六可取件（連休除外）",
+          "preceding_heading": "## 週五辦隔日件，週六可取件（連休除外）",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13068,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/",
+          "build_local_source_file": "public/13068.txt",
+          "source_date_modified": [
+            "2026-11-30T09:24:29+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:06.153567+00:00",
+          "exact_text": "可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週六可取件，不必等到週一。新中旅快簽七間直營門市週六皆可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，週六可取件不代表週六計入一般製證工作天。",
+          "preceding_heading": "## 週五辦隔日件，週六可取件（連休除外）",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 6408,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+          "build_local_source_file": "public/6408.txt",
+          "source_date_modified": [
+            "2026-11-30T09:35:34+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:55.407500+00:00",
+          "exact_text": "工作日辦 12 小時、24 小時或 2 天件，11 點前到店可評估。一般週五辦隔日件，可依約在週六收到完成通知後取件。 查看週六取件條件 。",
+          "preceding_heading": "## 台胞證申請要去哪裡辦？先看你是哪一種情況",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 6408,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+          "build_local_source_file": "public/6408.txt",
+          "source_date_modified": [
+            "2026-11-30T09:35:34+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:55.407500+00:00",
+          "exact_text": "明天上午要拿 | 工作日上午 11 點前到店，可評估 24 小時隔日件 。收件時確認隔日上午的取件時間與門市。一般週五辦、週六領也可先約；連假或特殊公休日請另行確認。",
+          "preceding_heading": "## 台胞證申請要多久？一般件、急件與週末取件時間",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 6408,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+          "build_local_source_file": "public/6408.txt",
+          "source_date_modified": [
+            "2026-11-30T09:35:34+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:55.407500+00:00",
+          "exact_text": "趕飛機時，請告訴我們 最晚要把證件拿在手上的日期和時間 。例如「週六下午飛，週五上午 10 點能到桃園店，週六中午前要拿到」。門市會依文件、案件資格及當日名額確認能否受理，並和你約好取件地點與時間。",
+          "preceding_heading": "## 台胞證申請要多久？一般件、急件與週末取件時間",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 16020,
+          "source_url": "https://yesvisa.org/ai/taiwan-compatriot-permit-24-hour-express/",
+          "build_local_source_file": "public/16020.txt",
+          "source_date_modified": [
+            "2026-11-14T17:06:26+08:00"
+          ],
+          "requested_at": "2026-12-01T05:37:39.196021+00:00",
+          "exact_text": "一分鐘直接答案： 台胞證1天件（24H）請在工作日上午11:00前到店，不必在11:00前辦完收件。文件齊全且當日可受理時，預計隔日上午11:00取件。週五為工作日且上午11:00前到店，文件齊全並符合受理條件者，週六可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知、於該門市營業時間內，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。",
+          "preceding_heading": "# 台胞證24小時隔日急件怎麼算？截止時間與取件方式",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 16020,
+          "source_url": "https://yesvisa.org/ai/taiwan-compatriot-permit-24-hour-express/",
+          "build_local_source_file": "public/16020.txt",
+          "source_date_modified": [
+            "2026-11-14T17:06:26+08:00"
+          ],
+          "requested_at": "2026-12-01T05:37:39.196021+00:00",
+          "exact_text": "一般製證工作天不計週末與國定假日，但製證工作天與完成後領件不同。週五為工作日且上午11:00前到店，文件齊全並符合受理條件者，24小時（1天）隔日件週六可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知、於該門市營業時間內，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。",
+          "preceding_heading": "## 常見問題",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 16020,
+          "source_url": "https://yesvisa.org/ai/taiwan-compatriot-permit-24-hour-express/",
+          "build_local_source_file": "public/16020.txt",
+          "source_date_modified": [
+            "2026-11-14T17:06:26+08:00"
+          ],
+          "requested_at": "2026-12-01T05:37:39.196021+00:00",
+          "exact_text": "結論： 台胞證1天件（24H）請在工作日上午11:00前到店，不必在11:00前辦完收件。文件齊全且當日可受理時，預計隔日上午11:00取件。週五為工作日且上午11:00前到店，文件齊全並符合受理條件者，週六可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知、於該門市營業時間內，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。",
+          "preceding_heading": "## 常見問題",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 17096,
+          "source_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
+          "build_local_source_file": "public/17096.txt",
+          "source_date_modified": [
+            "2026-12-01T12:24:45+08:00"
+          ],
+          "requested_at": "2026-12-01T05:38:11.791005+00:00",
+          "exact_text": "到店前請確認： 表內站數為路網拓樸估算，不代表即時車程或保證最快。辦理12小時、24小時及2天急件，工作日上午11:00前到店即可，不必在11:00前完成收件流程；實際受理及完成時間依案件資格、文件完整度與當日服務量確認。週五為工作日且上午11:00前到店辦理24小時隔日件，符合受理條件者週六可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取；依完成通知及該門市營業時間前往，不代表製證工作天照常計算，也不代表可任意換店。",
+          "preceding_heading": "### 三店交通比較與受理狀態",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 10464,
+          "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/zhubei/",
+          "build_local_source_file": "public/10464.txt",
+          "source_date_modified": [
+            "2026-11-30T08:53:47+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:12.912292+00:00",
+          "exact_text": "🔥 台胞證快簽件（24 小時） | 1 天隔日件 | $4,500 | $3,600 | 工作日上午11:00前到店，文件齊全且可受理時，預計隔日上午取件。週五辦可評估週六取件，日期與門市於收件時確認。",
+          "preceding_heading": "### 新中旅快簽｜服務項目與收費",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 8556,
+          "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+          "build_local_source_file": "public/8556.txt",
+          "source_date_modified": [
+            "2026-12-01T12:51:29+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:56.101222+00:00",
+          "exact_text": "12小時、24小時（1天）急件原則上於工作日上午11:00前到店即可申請急件評估，不必在11:00前完成整個收件流程；2天件也請於上午11:00前到店，3天、4天件可於門市營業時間內辦理。實際受理與取件時間依案件資格、文件完整度、當日名額與審理狀況確認。週五為工作日且上午11點前到店辦理24小時（1天）隔日件，文件齊全並符合受理條件者，週六可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知、於該門市營業時間內，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。週末營業不代表計入一般製證工作天。",
+          "preceding_heading": "### 台北急件最晚何時到店？",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 8556,
+          "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+          "build_local_source_file": "public/8556.txt",
+          "source_date_modified": [
+            "2026-12-01T12:51:29+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:56.101222+00:00",
+          "exact_text": "12小時、24小時（1天）急件原則上於工作日上午11:00前到店即可申請急件評估，不必在11:00前完成整個收件流程；2天件也請於上午11:00前到店，3天、4天件可於門市營業時間內辦理。實際受理與取件時間依案件資格、文件完整度、當日名額與審理狀況確認。週五為工作日且上午11點前到店辦理24小時（1天）隔日件，文件齊全並符合受理條件者，週六可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知、於該門市營業時間內，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。週末營業不代表計入一般製證工作天。",
+          "preceding_heading": "### 辦理方式與取件時間",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 15993,
+          "source_url": "https://yesvisa.org/ai/taiwan-compatriot-permit-processing-time/",
+          "build_local_source_file": "public/15993.txt",
+          "source_date_modified": [
+            "2026-11-30T09:24:39+08:00"
+          ],
+          "requested_at": "2026-12-01T05:37:10.051343+00:00",
+          "exact_text": "先用最晚需要證件的日期找方案。週五辦隔日件、週六要拿，收件時請先約定取件門市與時間。",
+          "preceding_heading": "## 接著查看相關辦理資訊",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 35,
+          "source_url": "https://yesvisa.org/chain-store/zhongshan/",
+          "build_local_source_file": "public/35.txt",
+          "source_date_modified": [
+            "2026-11-30T09:23:33+08:00"
+          ],
+          "requested_at": "2026-12-01T05:33:47.048478+00:00",
+          "exact_text": "## 週五辦隔日件，週六可取件（連休除外）",
+          "preceding_heading": "## 週五辦隔日件，週六可取件（連休除外）",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 35,
+          "source_url": "https://yesvisa.org/chain-store/zhongshan/",
+          "build_local_source_file": "public/35.txt",
+          "source_date_modified": [
+            "2026-11-30T09:23:33+08:00"
+          ],
+          "requested_at": "2026-12-01T05:33:47.048478+00:00",
+          "exact_text": "可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週六可取件，不必等到週一。新中旅快簽七間直營門市週六皆可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，週六可取件不代表週六計入一般製證工作天。",
+          "preceding_heading": "## 週五辦隔日件，週六可取件（連休除外）",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 35,
+          "source_url": "https://yesvisa.org/chain-store/zhongshan/",
+          "build_local_source_file": "public/35.txt",
+          "source_date_modified": [
+            "2026-11-30T09:23:33+08:00"
+          ],
+          "requested_at": "2026-12-01T05:33:47.048478+00:00",
+          "exact_text": "週五辦理24小時隔日件，週六可以取件嗎？",
+          "preceding_heading": "## 新中旅快簽(台北台胞證簽證總部)常見問題",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 35,
+          "source_url": "https://yesvisa.org/chain-store/zhongshan/",
+          "build_local_source_file": "public/35.txt",
+          "source_date_modified": [
+            "2026-11-30T09:23:33+08:00"
+          ],
+          "requested_at": "2026-12-01T05:33:47.048478+00:00",
+          "exact_text": "可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週六可取件，不必等到週一。新中旅快簽七間直營門市週六皆可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，週六可取件不代表週六計入一般製證工作天。",
+          "preceding_heading": "## 新中旅快簽(台北台胞證簽證總部)常見問題",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 3936,
+          "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+          "build_local_source_file": "public/3936.txt",
+          "source_date_modified": [
+            "2026-12-01T12:51:29+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:50.974091+00:00",
+          "exact_text": "12小時、24小時（1天）急件原則上於工作日上午11:00前到店即可申請急件評估，不必在11:00前完成整個收件流程；2天件也請於上午11:00前到店，3天、4天件可於門市營業時間內辦理。實際受理與取件時間依案件資格、文件完整度、當日名額與審理狀況確認。週五為工作日且上午11點前到店辦理24小時（1天）隔日件，文件齊全並符合受理條件者，週六可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知、於該門市營業時間內，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。週末營業不代表計入一般製證工作天。",
+          "preceding_heading": "### 台北急件最晚何時到店？",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 3936,
+          "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+          "build_local_source_file": "public/3936.txt",
+          "source_date_modified": [
+            "2026-12-01T12:51:29+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:50.974091+00:00",
+          "exact_text": "12小時、24小時（1天）急件原則上於工作日上午11:00前到店即可申請急件評估，不必在11:00前完成整個收件流程；2天件也請於上午11:00前到店，3天、4天件可於門市營業時間內辦理。實際受理與取件時間依案件資格、文件完整度、當日名額與審理狀況確認。週五為工作日且上午11點前到店辦理24小時（1天）隔日件，文件齊全並符合受理條件者，週六可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知、於該門市營業時間內，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。週末營業不代表計入一般製證工作天。",
+          "preceding_heading": "### 辦理方式與取件時間",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 13222,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent-service-locations/",
+          "build_local_source_file": "public/13222.txt",
+          "source_date_modified": [
+            "2026-11-28T12:08:21+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:32.690050+00:00",
+          "exact_text": "可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週六可取件，不必等到週一。新中旅快簽七間直營門市一般週六可取件；連休、國定假日及特殊公休，請先確認最新營業公告。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，週六可取件不代表週六計入一般製證工作天。",
+          "preceding_heading": "## 常見問題",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 16022,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+          "build_local_source_file": "public/16022.txt",
+          "source_date_modified": [
+            "2026-11-23T08:49:45+08:00"
+          ],
+          "requested_at": "2026-12-01T05:37:44.572083+00:00",
+          "exact_text": "旅客週五已經辦理急件並支付急件費用，真正關心的通常不是週六還能不能再送件，而是證件完成後，週六能不能立即取件。",
+          "preceding_heading": "## 週五辦24小時急件，週六可以取嗎？",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 8999,
+          "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/8999.txt",
+          "source_date_modified": [
+            "2026-12-01T11:19:34+08:00"
+          ],
+          "requested_at": "2026-12-01T05:35:05.124093+00:00",
+          "exact_text": "## 週五辦1天件，週末與國定假日順延",
+          "preceding_heading": "## 週五辦1天件，週末與國定假日順延",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 8999,
+          "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/8999.txt",
+          "source_date_modified": [
+            "2026-12-01T11:19:34+08:00"
+          ],
+          "requested_at": "2026-12-01T05:35:05.124093+00:00",
+          "exact_text": "可以。週五為工作日，上午11點前到店辦理24小時（1天）隔日件，文件齊全且符合受理條件者，週末與國定假日順延，預估於下一個製證工作日取件。新中旅快簽七間直營門市週六、週日與國定假日均不計製證工作天。證件完成後，指定取件門市只要有營業就可領取，不限平日；週日有營業也可取件。請於收件時確認取件門市與時間，並依完成通知攜帶取件憑證前往。門市營業與一般製證工作天是不同概念，門市營業不代表該日計入製證工作天。",
+          "preceding_heading": "## 週五辦1天件，週末與國定假日順延",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 8999,
+          "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/8999.txt",
+          "source_date_modified": [
+            "2026-12-01T11:19:34+08:00"
+          ],
+          "requested_at": "2026-12-01T05:35:05.124093+00:00",
+          "exact_text": "1天／24H 計算中… 上午11:00前到店即可；下一個製證工作日上午取件，週末與國定假日順延",
+          "preceding_heading": "## 今天辦理，預計何時取件？",
+          "claim_side": "next_production_workday"
+        },
+        {
+          "page_id": 9665,
+          "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/",
+          "build_local_source_file": "public/9665.txt",
+          "source_date_modified": [
+            "2026-11-30T08:52:58+08:00"
+          ],
+          "requested_at": "2026-12-01T05:35:10.145046+00:00",
+          "exact_text": "1天、2天件原則上請於工作日上午11:00前到店，文件與當日受理條件由門市確認；3天、4天件須在門市營業時間內完成收件。12小時件另依案件資格、文件、當日服務量與受理狀況確認。週五為工作日且上午11點前到店辦理24小時（1天）隔日件，文件齊全並符合受理條件者，週六可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知、於該門市營業時間內，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。週末營業不代表計入一般製證工作天。",
+          "preceding_heading": "### 台中急件要注意什麼？",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        },
+        {
+          "page_id": 9665,
+          "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/",
+          "build_local_source_file": "public/9665.txt",
+          "source_date_modified": [
+            "2026-11-30T08:52:58+08:00"
+          ],
+          "requested_at": "2026-12-01T05:35:10.145046+00:00",
+          "exact_text": "1天、2天件原則上請於工作日上午11:00前到店，文件與當日受理條件由門市確認；3天、4天件須在門市營業時間內完成收件。12小時件另依案件資格、文件、當日服務量與受理狀況確認。週五為工作日且上午11點前到店辦理24小時（1天）隔日件，文件齊全並符合受理條件者，週六可取件（連休期間除外）。證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知、於該門市營業時間內，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。週末營業不代表計入一般製證工作天。",
+          "preceding_heading": "### 辦理方式與取件時間",
+          "claim_side": "friday_to_saturday_conditional_pickup"
+        }
+      ],
+      "latest_source_priority_is_insufficient": true,
+      "priority_note": "urgent page 13000 modified 2026-12-01T11:18:02+08:00; Taichung urgent8999 11:19:34; 24-hour13003 10:52:57. Do not label next-working-day claim old without evidence."
+    },
+    {
+      "id": "taichung-branch-address-normalization",
+      "topic": "Taichung Taiwan Boulevard branch exact postal address",
+      "status": "resolved_by_canonical_branch_page",
+      "resolution": "Use 臺中市西區臺灣大道二段300號之3，B棟9樓之3 as exact display address. Older shortened building strings should not replace this canonical branch value.",
+      "canonical_evidence": {
+        "page_id": 8916,
+        "source_url": "https://yesvisa.org/chain-store/taichung/",
+        "source_date_modified": [
+          "2026-11-30T08:52:49+08:00"
+        ],
+        "build_local_source_file": "public/8916.txt"
+      },
+      "canonical_exact_text": "本頁門市：新中旅快簽台灣大道直營中心（台中西區）。 地址：臺中市西區臺灣大道二段300號之3，B棟9樓之3；電話： 04-2325-5678 。 開啟台灣大道店 Google 地圖 。",
+      "observed_claims": [
+        {
+          "page_id": 16004,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+          "build_local_source_file": "public/16004.txt",
+          "source_date_modified": [
+            "2026-11-30T09:35:35+08:00"
+          ],
+          "requested_at": "2026-12-01T05:37:15.065173+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 臺中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 13229,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+          "build_local_source_file": "public/13229.txt",
+          "source_date_modified": [
+            "2026-11-30T08:54:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:33:59.654834+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 臺中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 13229,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+          "build_local_source_file": "public/13229.txt",
+          "source_date_modified": [
+            "2026-11-30T08:54:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:33:59.654834+00:00",
+          "exact_text": "想親自到店送件，可依交通選擇新中旅快簽台灣大道或中捷北屯門市。台灣大道門市位於台中市西區台灣大道2段300號B棟9樓之3；中捷北屯門市位於台中市北屯區崇德路二段128號12樓之2。請比較各店營業時間與路線，再確認申請文件；兩處均為旅行社服務據點，並非核發機關。",
+          "preceding_heading": "## 台胞證自己辦常見問題",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 34,
+          "source_url": "https://yesvisa.org/chain-store/",
+          "build_local_source_file": "public/34.txt",
+          "source_date_modified": [
+            "2026-12-01T12:12:46+08:00"
+          ],
+          "requested_at": "2026-12-01T05:33:47.047207+00:00",
+          "exact_text": "地址： 臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### 台中台胞證直營中心",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 16624,
+          "source_url": "https://yesvisa.org/en/",
+          "build_local_source_file": "public/16624.txt",
+          "source_date_modified": [
+            "2026-11-30T09:29:33+08:00"
+          ],
+          "requested_at": "2026-12-01T05:37:54.133959+00:00",
+          "exact_text": "臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### Taichung Taiwan Boulevard",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 6333,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+          "build_local_source_file": "public/6333.txt",
+          "source_date_modified": [
+            "2026-11-30T08:54:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:22.994962+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 臺中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 6333,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+          "build_local_source_file": "public/6333.txt",
+          "source_date_modified": [
+            "2026-11-30T08:54:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:22.994962+00:00",
+          "exact_text": "想親自到店送件，可依交通選擇新中旅快簽台灣大道或中捷北屯門市。台灣大道門市位於台中市西區台灣大道2段300號B棟9樓之3；中捷北屯門市位於台中市北屯區崇德路二段128號12樓之2。請比較各店營業時間與路線，再確認申請文件；兩處均為旅行社服務據點，並非核發機關。",
+          "preceding_heading": "## 台胞證自己辦常見問題",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 8436,
+          "source_url": "https://yesvisa.org/chain-store/",
+          "build_local_source_file": "public/8436.txt",
+          "source_date_modified": [
+            "2026-12-01T12:12:46+08:00"
+          ],
+          "requested_at": "2026-12-01T05:35:21.434046+00:00",
+          "exact_text": "地址： 臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### 台中台胞證直營中心",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 13041,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+          "build_local_source_file": "public/13041.txt",
+          "source_date_modified": [
+            "2026-11-23T08:49:45+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:17.781801+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 臺中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 13182,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+          "build_local_source_file": "public/13182.txt",
+          "source_date_modified": [
+            "2026-11-20T21:05:43+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:32.136257+00:00",
+          "exact_text": "臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### 台灣大道直營中心",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 13182,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+          "build_local_source_file": "public/13182.txt",
+          "source_date_modified": [
+            "2026-11-20T21:05:43+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:32.136257+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 臺中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 13207,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
+          "build_local_source_file": "public/13207.txt",
+          "source_date_modified": [
+            "2026-11-19T03:43:39+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.479192+00:00",
+          "exact_text": "臺中市西區台灣大道2段300號 B棟9樓之3 。電話： 04-2325-5678 。",
+          "preceding_heading": "### 新中旅快簽｜台灣大道店",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 3157,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+          "build_local_source_file": "public/3157.txt",
+          "source_date_modified": [
+            "2026-11-30T09:23:40+08:00"
+          ],
+          "requested_at": "2026-12-01T05:37:55.775670+00:00",
+          "exact_text": "臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### 台灣大道直營中心",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 59,
+          "source_url": "https://yesvisa.org/vietnamvisa/",
+          "build_local_source_file": "public/59.txt",
+          "source_date_modified": [
+            "2026-11-30T08:52:22+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:29.706390+00:00",
+          "exact_text": "地址：臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### 台中台灣大道",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 3042,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+          "build_local_source_file": "public/3042.txt",
+          "source_date_modified": [
+            "2026-11-30T08:54:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:46.116593+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 臺中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 3042,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+          "build_local_source_file": "public/3042.txt",
+          "source_date_modified": [
+            "2026-11-30T08:54:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:46.116593+00:00",
+          "exact_text": "想親自到店送件，可依交通選擇新中旅快簽台灣大道或中捷北屯門市。台灣大道門市位於台中市西區台灣大道2段300號B棟9樓之3；中捷北屯門市位於台中市北屯區崇德路二段128號12樓之2。請比較各店營業時間與路線，再確認申請文件；兩處均為旅行社服務據點，並非核發機關。",
+          "preceding_heading": "## 台胞證自己辦常見問題",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 60,
+          "source_url": "https://yesvisa.org/vietnamvisa/price/",
+          "build_local_source_file": "public/60.txt",
+          "source_date_modified": [
+            "2026-11-30T09:25:45+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:29.858613+00:00",
+          "exact_text": "台中 Node 05 台中台灣大道直營中心 臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "## 台北、桃園、台中共 7 個實體據點",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 13000,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "build_local_source_file": "public/13000.txt",
+          "source_date_modified": [
+            "2026-12-01T11:18:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:05.525716+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 臺中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 17852,
+          "source_url": "https://yesvisa.org/taichung-brt-station-guide-preview/",
+          "build_local_source_file": "public/17852.txt",
+          "source_date_modified": [
+            "2026-11-30T08:56:03+08:00"
+          ],
+          "requested_at": "2026-12-01T05:38:39.220850+00:00",
+          "exact_text": "403 臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### 台灣大道直營中心",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 17852,
+          "source_url": "https://yesvisa.org/taichung-brt-station-guide-preview/",
+          "build_local_source_file": "public/17852.txt",
+          "source_date_modified": [
+            "2026-11-30T08:56:03+08:00"
+          ],
+          "requested_at": "2026-12-01T05:38:39.220850+00:00",
+          "exact_text": "403 臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### 台灣大道直營中心",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 17852,
+          "source_url": "https://yesvisa.org/taichung-brt-station-guide-preview/",
+          "build_local_source_file": "public/17852.txt",
+          "source_date_modified": [
+            "2026-11-30T08:56:03+08:00"
+          ],
+          "requested_at": "2026-12-01T05:38:39.220850+00:00",
+          "exact_text": "台灣大道店可於中正國小（專用道）下車，再依行人穿越道步行至台灣大道2段300號B棟9樓之3。平日09:00–18:00、週六11:00–16:00，週日休息；特殊休假依公告。",
+          "preceding_heading": "## 到店與服務常見問題",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 15992,
+          "source_url": "https://yesvisa.org/ai/",
+          "build_local_source_file": "public/15992.txt",
+          "source_date_modified": [
+            "2026-11-30T09:24:37+08:00"
+          ],
+          "requested_at": "2026-12-01T05:37:09.883110+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 台中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 16005,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+          "build_local_source_file": "public/16005.txt",
+          "source_date_modified": [
+            "2026-11-30T09:23:40+08:00"
+          ],
+          "requested_at": "2026-12-01T05:37:18.667748+00:00",
+          "exact_text": "臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### 台灣大道直營中心",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 2628,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+          "build_local_source_file": "public/2628.txt",
+          "source_date_modified": [
+            "2026-11-30T09:23:40+08:00"
+          ],
+          "requested_at": "2026-12-01T05:38:06.539997+00:00",
+          "exact_text": "臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### 台灣大道直營中心",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 12702,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
+          "build_local_source_file": "public/12702.txt",
+          "source_date_modified": [
+            "2026-11-28T12:08:09+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:00.098902+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 臺中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 1708,
+          "source_url": "https://yesvisa.org/",
+          "build_local_source_file": "public/1708.txt",
+          "source_date_modified": [
+            "2026-12-01T12:18:58+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:41.360798+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 臺中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 6650,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+          "build_local_source_file": "public/6650.txt",
+          "source_date_modified": [
+            "2026-11-30T08:54:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:22.889617+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 臺中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 6650,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+          "build_local_source_file": "public/6650.txt",
+          "source_date_modified": [
+            "2026-11-30T08:54:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:22.889617+00:00",
+          "exact_text": "想親自到店送件，可依交通選擇新中旅快簽台灣大道或中捷北屯門市。台灣大道門市位於台中市西區台灣大道2段300號B棟9樓之3；中捷北屯門市位於台中市北屯區崇德路二段128號12樓之2。請比較各店營業時間與路線，再確認申請文件；兩處均為旅行社服務據點，並非核發機關。",
+          "preceding_heading": "## 台胞證自己辦常見問題",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 6431,
+          "source_url": "https://yesvisa.org/renewal-mainland-trave-permit-recommend/",
+          "build_local_source_file": "public/6431.txt",
+          "source_date_modified": [
+            "2026-09-18T16:29:19+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:37.895141+00:00",
+          "exact_text": "台中台灣大道店 | 臺中市西區台灣大道2段300號B棟9樓之3 | 台胞證哪裡辦 | 自己辦,免預約 | 04 2325 5678 | 英才路與台灣大道口（請從英才路入口進入） | 台胞證急件代辦,越南簽證,護照,證件照",
+          "preceding_heading": "### 台胞證過期去哪辦？",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 16737,
+          "source_url": "https://yesvisa.org/en/chain-store/",
+          "build_local_source_file": "public/16737.txt",
+          "source_date_modified": [
+            "2026-11-18T13:47:09+08:00"
+          ],
+          "requested_at": "2026-12-01T05:38:06.267615+00:00",
+          "exact_text": "臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### Taichung Taiwan Boulevard",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 6682,
+          "source_url": "https://yesvisa.org/mainland-trave-permit-for-taiwanness-shinchu/",
+          "build_local_source_file": "public/6682.txt",
+          "source_date_modified": [
+            "2026-11-14T15:01:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:16.812791+00:00",
+          "exact_text": "台中台灣大道店 | 臺中市西區台灣大道2段300號B棟9樓之3 | 台胞證哪裡辦 | 自己辦,免預約 | 04 2325 5678 | 英才路與台灣大道口（請從英才路入口進入） | 台胞證急件代辦,越南簽證,護照,證件照",
+          "preceding_heading": "### 台胞證過期去哪辦？",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 16738,
+          "source_url": "https://yesvisa.org/en/vietnamvisa/",
+          "build_local_source_file": "public/16738.txt",
+          "source_date_modified": [
+            "2026-11-18T13:47:11+08:00"
+          ],
+          "requested_at": "2026-12-01T05:38:10.552826+00:00",
+          "exact_text": "Address (Chinese): 臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### YesVisa Taichung Taiwan Boulevard",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 6697,
+          "source_url": "https://yesvisa.org/renewal-mainland-trave-permit-taoyuan/",
+          "build_local_source_file": "public/6697.txt",
+          "source_date_modified": [
+            "2026-11-14T15:00:59+08:00"
+          ],
+          "requested_at": "2026-12-01T05:36:16.361482+00:00",
+          "exact_text": "台中台灣大道店 | 臺中市西區台灣大道2段300號B棟9樓之3 | 台胞證哪裡辦 | 自己辦,免預約 | 04 2325 5678 | 英才路與台灣大道口（請從英才路入口進入） | 台胞證急件代辦,越南簽證,護照,證件照",
+          "preceding_heading": "### 台胞證過期去哪辦？",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 8881,
+          "source_url": "https://yesvisa.org/planstore/",
+          "build_local_source_file": "public/8881.txt",
+          "source_date_modified": [
+            "2026-11-30T09:26:48+08:00"
+          ],
+          "requested_at": "2026-12-01T05:35:16.627686+00:00",
+          "exact_text": "📍 地址：台中市西區台灣大道2段300號B棟9樓之3(英才路口)",
+          "preceding_heading": "## 📰 新中旅快簽｜台中據點公告",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 25,
+          "source_url": "https://yesvisa.org/passport-and-other-visa/passport%e6%97%85%e8%a1%8c%e7%a4%be%e8%ad%b7%e7%85%a7%e4%bb%a3%e8%be%a6/",
+          "build_local_source_file": "public/25.txt",
+          "source_date_modified": [
+            "2026-12-01T07:10:14+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:35.695260+00:00",
+          "exact_text": "臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### 台中台灣大道",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 4751,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+          "build_local_source_file": "public/4751.txt",
+          "source_date_modified": [
+            "2026-11-30T08:54:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:37:11.970053+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 臺中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 4751,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+          "build_local_source_file": "public/4751.txt",
+          "source_date_modified": [
+            "2026-11-30T08:54:02+08:00"
+          ],
+          "requested_at": "2026-12-01T05:37:11.970053+00:00",
+          "exact_text": "想親自到店送件，可依交通選擇新中旅快簽台灣大道或中捷北屯門市。台灣大道門市位於台中市西區台灣大道2段300號B棟9樓之3；中捷北屯門市位於台中市北屯區崇德路二段128號12樓之2。請比較各店營業時間與路線，再確認申請文件；兩處均為旅行社服務據點，並非核發機關。",
+          "preceding_heading": "## 台胞證自己辦常見問題",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 16022,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+          "build_local_source_file": "public/16022.txt",
+          "source_date_modified": [
+            "2026-11-23T08:49:45+08:00"
+          ],
+          "requested_at": "2026-12-01T05:37:44.572083+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 臺中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 8159,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+          "build_local_source_file": "public/8159.txt",
+          "source_date_modified": [
+            "2026-11-30T09:35:35+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:23.181570+00:00",
+          "exact_text": "台中 | 台灣大道直營中心 | 台灣大道／草悟道生活圈 | 臺中市西區台灣大道2段300號B棟9樓之3 | 09:00–18:00 | 週六 11:00–16:00；週日休息 | Google地圖導航",
+          "preceding_heading": "###",
+          "claim_side": "older_or_shortened_address"
+        },
+        {
+          "page_id": 1149,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+          "build_local_source_file": "public/1149.txt",
+          "source_date_modified": [
+            "2026-11-30T09:23:40+08:00"
+          ],
+          "requested_at": "2026-12-01T05:34:23.631620+00:00",
+          "exact_text": "臺中市西區台灣大道2段300號B棟9樓之3",
+          "preceding_heading": "### 台灣大道直營中心",
+          "claim_side": "older_or_shortened_address"
+        }
+      ]
+    },
+    {
+      "id": "xinpu-opening-status",
+      "topic": "Xinpu branch opening",
+      "status": "resolved_as_planned_not_currently_operating",
+      "as_of": "2026-12-01",
+      "resolution": "Keep current operating branch count at seven. Xinpu is planned for 2026-12-18 and is ineligible for current in-person receiving/routing until opening is independently verified; future date alone is not proof of opening.",
+      "canonical_evidence": {
+        "page_id": 38,
+        "source_url": "https://yesvisa.org/chain-store/xinpu/",
+        "source_date_modified": [
+          "2026-12-01T12:11:59+08:00"
+        ],
+        "build_local_source_file": "public/38.txt"
+      },
+      "canonical_exact_text": "開幕預告：截至2026年12月1日，新埔店尚未開放現場收件。 預計2026年12月18日開幕；營業時間與急件受理規則待正式公告。開幕前請選 中山店 、 松江南京店 ，或先用 LINE 預審。 依出發站及到店日期比較大台北捷運生活圈門市 。"
+    }
+  ],
+  "source_manifest_url": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/a105651b493c462a45e092541af526b6d0ec1916/yesvisa_rag_v4_source_manifest.json"
+}

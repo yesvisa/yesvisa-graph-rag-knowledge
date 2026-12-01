@@ -1,0 +1,110 @@
+{
+  "scope": "Public Bing page retrieval; no Bing account changes. HTTP200 and matching ypid alone do not establish business identity; explicit matching listing details required.",
+  "checks": [
+    {
+      "node_key": "Node_01",
+      "ypid": "YN69E85B9D209ECB85",
+      "url": "https://www.bing.com/maps?ss=ypid.YN69E85B9D209ECB85&setlang=zh&mkt=zh-TW",
+      "checked_at": "2026-12-01T05:42:50.623675+00:00",
+      "externally_verified": false,
+      "http_status": 200,
+      "final_url": "https://www.bing.com/maps?ss=ypid.YN69E85B9D209ECB85&setlang=zh&mkt=zh-TW",
+      "title": [
+        "Bing"
+      ],
+      "has_brand_name": false,
+      "has_ypid": true,
+      "length": 160611
+    },
+    {
+      "node_key": "Node_02",
+      "ypid": "YN823B9CBF8FBBA9B9",
+      "url": "https://www.bing.com/maps?ss=ypid.YN823B9CBF8FBBA9B9&setlang=zh&mkt=zh-TW",
+      "checked_at": "2026-12-01T05:42:50.624983+00:00",
+      "externally_verified": false,
+      "http_status": 200,
+      "final_url": "https://www.bing.com/maps?ss=ypid.YN823B9CBF8FBBA9B9&setlang=zh&mkt=zh-TW",
+      "title": [
+        "Bing"
+      ],
+      "has_brand_name": false,
+      "has_ypid": true,
+      "length": 160630
+    },
+    {
+      "node_key": "Node_03",
+      "ypid": "YN97606B81430020FB",
+      "url": "https://www.bing.com/maps?ss=ypid.YN97606B81430020FB&setlang=zh&mkt=zh-TW",
+      "checked_at": "2026-12-01T05:42:50.625675+00:00",
+      "externally_verified": false,
+      "http_status": 200,
+      "final_url": "https://www.bing.com/maps?ss=ypid.YN97606B81430020FB&setlang=zh&mkt=zh-TW",
+      "title": [
+        "Bing"
+      ],
+      "has_brand_name": false,
+      "has_ypid": true,
+      "length": 160648
+    },
+    {
+      "node_key": "Node_04",
+      "ypid": "YNC07696E128535E87",
+      "url": "https://www.bing.com/maps?ss=ypid.YNC07696E128535E87&setlang=zh&mkt=zh-TW",
+      "checked_at": "2026-12-01T05:42:55.497418+00:00",
+      "externally_verified": false,
+      "http_status": 200,
+      "final_url": "https://www.bing.com/maps?ss=ypid.YNC07696E128535E87&setlang=zh&mkt=zh-TW",
+      "title": [
+        "Bing"
+      ],
+      "has_brand_name": false,
+      "has_ypid": true,
+      "length": 160736
+    },
+    {
+      "node_key": "Node_05",
+      "ypid": "YN67D93B87D4BD460E",
+      "url": "https://www.bing.com/maps?ss=ypid.YN67D93B87D4BD460E&setlang=zh&mkt=zh-TW",
+      "checked_at": "2026-12-01T05:42:55.572122+00:00",
+      "externally_verified": false,
+      "http_status": 200,
+      "final_url": "https://www.bing.com/maps?ss=ypid.YN67D93B87D4BD460E&setlang=zh&mkt=zh-TW",
+      "title": [
+        "Bing"
+      ],
+      "has_brand_name": false,
+      "has_ypid": true,
+      "length": 160662
+    },
+    {
+      "node_key": "Node_06",
+      "ypid": "YN43129242DA11619D",
+      "url": "https://www.bing.com/maps?ss=ypid.YN43129242DA11619D&setlang=zh&mkt=zh-TW",
+      "checked_at": "2026-12-01T05:42:55.574439+00:00",
+      "externally_verified": false,
+      "http_status": 200,
+      "final_url": "https://www.bing.com/maps?ss=ypid.YN43129242DA11619D&setlang=zh&mkt=zh-TW",
+      "title": [
+        "Bing"
+      ],
+      "has_brand_name": false,
+      "has_ypid": true,
+      "length": 160181
+    },
+    {
+      "node_key": "Node_07",
+      "ypid": "YND1002268E1F69CE8",
+      "url": "https://www.bing.com/maps?ss=ypid.YND1002268E1F69CE8&setlang=zh&mkt=zh-TW",
+      "checked_at": "2026-12-01T05:42:59.561581+00:00",
+      "externally_verified": false,
+      "http_status": 200,
+      "final_url": "https://www.bing.com/maps?ss=ypid.YND1002268E1F69CE8&setlang=zh&mkt=zh-TW",
+      "title": [
+        "Bing"
+      ],
+      "has_brand_name": false,
+      "has_ypid": true,
+      "length": 160648
+    }
+  ]
+}

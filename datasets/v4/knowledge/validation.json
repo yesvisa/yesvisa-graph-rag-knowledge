@@ -1,0 +1,95 @@
+{
+  "validated_at": "2026-12-01T05:44:31.099088+00:00",
+  "checks": {
+    "all287_full_body_extracted": true,
+    "all_final_http200": true,
+    "all19_legacy_service_ids_preserved": true,
+    "all_service_provider_ids_resolve_to_known_org_or_branch": true,
+    "graph_top_level_ids_unique": true,
+    "organization_id_preserved": true,
+    "exactly7_operating_branches": true,
+    "xinpu_planned_excluded_from_routing": true,
+    "recommendation_not_invented_as_Service": true,
+    "taichung_exact_address_matches_body": true,
+    "seven_bing_ids_observed": true,
+    "noindex_Service_nodes_excluded_by_flag": true
+  },
+  "published_at": "2026-12-01T05:51:58.578532+00:00",
+  "source_manifest": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/a105651b493c462a45e092541af526b6d0ec1916/yesvisa_rag_v4_source_manifest.json",
+  "build_input_hashes": {
+    "reconstructed-knowledge-v4.json": {
+      "bytes": 529162,
+      "sha256": "c722934c2255fd0eb28151c8753b11e53e81ed69e4dd9cf2be19edf47ee1fc9e"
+    },
+    "observed-schema-v4.jsonld": {
+      "bytes": 334269,
+      "sha256": "f2e3937d22047fae1fd4ae9fc4ac8856725c8d3ab59ab3d548de4d240b23d27f"
+    },
+    "schema-duplicate-audit.json": {
+      "bytes": 208277,
+      "sha256": "a0085608efe5d8e85fc70596f90d564fd86ac9b9ada7286004dbe6d6110e730d"
+    },
+    "conflicts.json": {
+      "bytes": 89108,
+      "sha256": "e748bd1db01a5b291386a2877e32b86e57a56f72a7c7e86f5f27390fc49764e7"
+    },
+    "schema-services.json": {
+      "bytes": 597553,
+      "sha256": "218f8eb13d39f80e0e0476e81b6a1172575fc34207d3a3dcb879d12cb13725e6"
+    },
+    "crawl-manifest.json": {
+      "bytes": 3387786,
+      "sha256": "fab5cf8a84d96801432dfbd39340873ccaf76793b66ffe3e19ae7d6a06fc534e"
+    }
+  },
+  "files": {
+    "datasets/v4/knowledge/bing-check.json": {
+      "bytes": 3706,
+      "sha256": "a30372ac5af07b53328b5dde19b7bde0d1b2bfab523c7f2310112fd13a770aa3"
+    },
+    "datasets/v4/knowledge/build-report.md": {
+      "bytes": 5836,
+      "sha256": "d38153d527e6b134710817eb04042633ca8d74d3270e1d9c1216d49eaf76b6fb"
+    },
+    "datasets/v4/knowledge/conflicts.json": {
+      "bytes": 90611,
+      "sha256": "6bc91a253ae11d50b9fb228420d7d69c89254ccd7e515eb914014d968fbbaba9"
+    },
+    "datasets/v4/knowledge/duplicate-audit.json": {
+      "bytes": 208277,
+      "sha256": "a0085608efe5d8e85fc70596f90d564fd86ac9b9ada7286004dbe6d6110e730d"
+    },
+    "datasets/v4/knowledge/knowledge.json": {
+      "bytes": 529630,
+      "sha256": "545ddb7cdbb9eca5e4b556fbc01820ee54b2ce405cd7c06d326280862eaef282"
+    },
+    "datasets/v4/knowledge/observed-schema.jsonld": {
+      "bytes": 334269,
+      "sha256": "f2e3937d22047fae1fd4ae9fc4ac8856725c8d3ab59ab3d548de4d240b23d27f"
+    },
+    "datasets/v4/knowledge/service-inventory.json": {
+      "bytes": 597553,
+      "sha256": "218f8eb13d39f80e0e0476e81b6a1172575fc34207d3a3dcb879d12cb13725e6"
+    },
+    "tools/rag_v4/audit_conflicts.py": {
+      "bytes": 4677,
+      "sha256": "feb36a6c3b9cd847851ee4d696b773cf514391f7a374dc8847530ec62cd5e3f0"
+    },
+    "tools/rag_v4/audit_schema.py": {
+      "bytes": 2239,
+      "sha256": "c507b823502b48d172011bc9cceb46a8796b93620c083c1f51ffbc2d0acf2375"
+    },
+    "tools/rag_v4/build_knowledge.py": {
+      "bytes": 13859,
+      "sha256": "7c5da24ef46b8c273fdbde4003a4f45acbafef701244f325dcc5a7b26182a992"
+    },
+    "tools/rag_v4/extract_additional.py": {
+      "bytes": 3550,
+      "sha256": "0b1bd5acbf7becdf07e230a1794c42be7299270b3b53c513b15bfd92a9297122"
+    },
+    "tools/rag_v4/extract_public.py": {
+      "bytes": 7444,
+      "sha256": "a492759534a24b8ecc7c7a70addd6f9b535df4461858e7f7ba28899f8d385b27"
+    }
+  }
+}
