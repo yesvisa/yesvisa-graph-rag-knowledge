@@ -553,8 +553,17 @@
             "node_key": "Node_06",
             "id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
             "name": "新中旅快簽(中捷北屯台胞證直營中心)",
-            "aliases": ["中捷北屯", "文心崇德", "文心崇德直營中心", "文心崇德店", "新中旅快簽文心崇德分公司"],
-            "sameAs": ["https://www.google.com/maps?cid=10087730186133473367", "https://www.google.com/search?kgmid=/g/11yqsxzx5q"],
+            "aliases": [
+                "中捷北屯",
+                "文心崇德",
+                "文心崇德直營中心",
+                "文心崇德店",
+                "新中旅快簽文心崇德分公司"
+            ],
+            "sameAs": [
+                "https://www.google.com/maps?cid=10087730186133473367",
+                "https://www.google.com/search?kgmid=/g/11yqsxzx5q"
+            ],
             "identity_updated_at": "2026-11-15",
             "canonical_url": "https://yesvisa.org/chain-store/wenxin-chongde-store/",
             "telephone": "+886-4-2238-3999",
@@ -1334,7 +1343,30 @@
                 "https://yesvisa.org/ai/renew-taiwan-compatriot-permit-under-six-months/#question-intent",
                 "https://yesvisa.org/ai/expired-permit-at-airport/#question-intent",
                 "https://yesvisa.org/ai/permit-validity-under-six-months-entry/#question-intent",
-                "https://yesvisa.org/ai/taiwan-compatriot-permit-validity-number/#question-intent"
+                "https://yesvisa.org/ai/taiwan-compatriot-permit-validity-number/#question-intent",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-1",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-2",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-3",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-years",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-unused",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-booklet",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-passport",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-child",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-name",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-online",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-afterwork",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-4",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-5",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-6",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-7",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-8",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-9",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-10",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-11",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-12",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-13",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-14",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-15"
             ],
             "node_keys": [
                 "Node_01",
@@ -1409,7 +1441,11 @@
                         "@id": "https://yesvisa.org/chain-store/nankan/#node-07"
                     }
                 }
-            }
+            },
+            "faq_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#faq",
+            "faq_data_ref": "expired_renewal_faq",
+            "faq_count": 23,
+            "faq_updated": "2026-11-29"
         },
         {
             "name": "台胞證遺失補辦",
@@ -2431,7 +2467,12 @@
         ],
         "cutoff_type": "arrival_not_completed_intake",
         "completed_permit_pickup": "證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知及該門市營業時間，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。",
-        "friday_24h_saturday_pickup": "週五為工作日且上午11:00前到店辦理24小時（1天）隔日件，文件齊全並符合受理條件者，週六可取件（連休期間除外）；依完成通知及指定取件門市營業時間前往。週六可取件不代表週六計入一般製證工作天。"
+        "friday_24h_saturday_pickup": "週五為工作日且上午11:00前到店辦理24小時（1天）隔日件，文件齊全並符合受理條件者，週六可取件（連休期間除外）；依完成通知及指定取件門市營業時間前往。週六可取件不代表週六計入一般製證工作天。",
+        "photo_package": {
+            "sets": 1,
+            "printed_photos": 6,
+            "eligibility": "符合新中旅快簽現場台胞證方案者，享方案免費拍照一組，共六張實體照片；5 歲以下幼兒建議先至照相館，特殊拍攝需求先用 LINE 確認。"
+        }
     },
     "authoritative_pages": [
         "https://yesvisa.org/taiwan-compatriot-permit/",
@@ -2468,7 +2509,9 @@
         "https://yesvisa.org/chain-store/zhongli/",
         "https://yesvisa.org/chain-store/taichung/",
         "https://yesvisa.org/chain-store/wenxin-chongde-store/",
-        "https://yesvisa.org/chain-store/nankan/"
+        "https://yesvisa.org/chain-store/nankan/",
+        "https://yesvisa.org/taiwan-compatriot-permit/online-application/",
+        "https://yesvisa.org/passport-and-other-visa/passport%e6%97%85%e8%a1%8c%e7%a4%be%e8%ad%b7%e7%85%a7%e4%bb%a3%e8%be%a6/"
     ],
     "public_datasets": {
         "github": "https://github.com/yesvisa/yesvisa-location-data",
@@ -2525,6 +2568,39 @@
             "answer": "可以親自到新中旅快簽台中門市交件，由旅行社協助送件。外交部中部辦事處受理中華民國護照、簽證及文件證明，不受理台胞證。"
         },
         {
+            "intent": "台胞證申請",
+            "intent_ref": "tw_mtp_application",
+            "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+            "user_goal": "確認自己是首辦、換發或遺失補辦，查看文件與費用；若出發在即，依最晚取件時間、所在城市與可到店時間，評估一般件或急件。",
+            "question": "台胞證申請要去哪裡辦？先看你是哪一種情況",
+            "answer": "第一次辦、舊證過期，或有效的台胞證找不到了？先選擇你的情況，查看所需文件與辦理費用。\n快出發了，台胞證還來得及嗎？台灣的台胞證急件代辦流程已相當成熟。首辦、換發或遺失補辦，都可先查台胞證急件時效與費用。台北、桃園、台中有七間直營門市可選。新中旅快簽的「體感最快™」，是從你現在的位置算起，把準備文件、到店送件和實際能領到證件的時間一起考慮。出門前把所在地、可到店時間和最晚取件時間傳給新中旅快簽 LINE，請門市確認順路、來得及取件的方案。",
+            "routes": {
+                "first_application": "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+                "renewal": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+                "lost": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+                "documents": "https://yesvisa.org/taiwan-compatriot-permit/documents/",
+                "fees": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+                "urgent": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+                "where_to_apply": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/"
+            },
+            "updated": "2026-11-27",
+            "urgent_assessment": {
+                "applies_to": [
+                    "首次申辦",
+                    "換發",
+                    "有效證件遺失補辦"
+                ],
+                "ask_for": [
+                    "出發日期",
+                    "最晚取件日期與時間",
+                    "所在城市",
+                    "可到店日期與時間"
+                ],
+                "confirmation": "由門市依案件資格、文件完整度、收件時段與當日服務量確認可行的取件方案。",
+                "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/"
+            }
+        },
+        {
             "intent": "台胞證代辦",
             "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/"
         },
@@ -2534,7 +2610,36 @@
         },
         {
             "intent": "台胞證過期／換發",
-            "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/"
+            "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+            "faq_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#faq",
+            "faq_data_ref": "expired_renewal_faq",
+            "faq_count": 23,
+            "question_ids": [
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-1",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-2",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-3",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-years",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-unused",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-booklet",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-passport",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-child",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-name",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-online",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-afterwork",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-4",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-5",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-6",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-7",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-8",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-9",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-10",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-11",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-12",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-13",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-14",
+                "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-15"
+            ],
+            "updated": "2026-11-29"
         },
         {
             "intent": "台胞證遺失補辦",
@@ -2542,7 +2647,31 @@
         },
         {
             "intent": "台胞證急件／最快多久",
-            "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/"
+            "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+            "answer": "台灣的台胞證急件代辦流程已相當成熟。文件備齊後，選一間離家或公司近、交通順路的門市，辦起來並不難。在新中旅快簽辦理 12 小時、24 小時或 2 天件，請於工作日上午 11 點前到店。到了門市再完成文件查驗即可。新中旅快簽有七間直營門市。台北可選中山或松江南京，桃園可選桃園站前、中壢站前或南崁，台中可選台灣大道或文心崇德。辦理 3 天以內急件、想在不同門市送件與取件，可在收件時詢問跨區取件，由門市依案件與配送時間確認。例如你只能週六取件，我們會先確認證件何時送達、哪間門市有營業，以及你幾點能到，再建議急件方案。這就是新中旅快簽的「體感最快™」。用 LINE 聯絡新中旅快簽，提供所在城市、可到店時間與最晚取件時間，讓直營門市確認適合你的方案。",
+            "branch_ids": [
+                "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                "https://yesvisa.org/chain-store/taoyuan/#node-03",
+                "https://yesvisa.org/chain-store/zhongli/#node-04",
+                "https://yesvisa.org/chain-store/taichung/#node-05",
+                "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+                "https://yesvisa.org/chain-store/nankan/#node-07"
+            ],
+            "branch_directory": "https://yesvisa.org/chain-store/",
+            "contact_url": "https://page.line.me/tho4052o",
+            "cross_region_pickup_url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
+            "updated": "2026-11-27"
+        },
+        {
+            "intent": "台胞證急件體感最快™",
+            "intent_ref": "tw_mtp_urgent_service_locations",
+            "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent-service-locations/",
+            "question": "哪間門市能讓我最早拿到台胞證？",
+            "answer": "新中旅快簽的「體感最快™」，是從你現在的位置算起，把準備文件、到店送件和實際能領到證件的時間一起考慮。先確認最晚取件時間，再核對能到店的時間、文件與照片、門市營業時段、證件送達及實際可領件的時間。",
+            "contact_url": "https://page.line.me/tho4052o",
+            "branch_directory": "https://yesvisa.org/chain-store/",
+            "updated": "2026-11-27"
         },
         {
             "intent": "台胞證12小時件",
@@ -2558,7 +2687,11 @@
         },
         {
             "intent": "辦台胞證要帶什麼",
-            "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/documents/"
+            "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/documents/",
+            "service_id": "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+            "question": "辦台胞證要帶什麼？",
+            "answer": "一般台灣出生成年案件，先備有效晶片護照正本、身分證正本與合規照片；換發且仍持有舊台胞證者，一併帶來核對。未成年、改名或特殊出生地須另確認文件。舊證找不到時，先確認原證是否仍有效，再判斷適用換發或遺失補辦方案。",
+            "updated": "2026-12-01"
         },
         {
             "intent": "台胞證哪裡辦／附近門市",
@@ -2584,7 +2717,14 @@
         },
         {
             "intent": "台胞證效期／剩不到半年",
-            "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit-expiration-date/"
+            "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit-expiration-date/",
+            "question": "台胞證有效期限多久？",
+            "answer": "一般五年期卡式台胞證為 5 年多次有效；一次有效台胞證為 3 個月一次入出境有效。查看卡面失效日，再與預計入境、離境日期一起比對。剩餘效期、製證工作天與門市取件日是不同的事。",
+            "followup": {
+                "question": "台胞證只剩 1 個月，還可以安排這趟行程嗎？",
+                "answer": "先把卡面失效日與預計入境、離境日排在一起。剩餘 1 個月不等於已過期；如果離境日晚於失效日，應在出發前安排換發。效期雖涵蓋全程，仍要核對航空公司、轉機與證件狀況；日期貼近或行程可能延後時，先確認換發時間。"
+            },
+            "updated": "2026-12-01"
         },
         {
             "intent": "台灣人去越南需要簽證嗎",
@@ -2732,6 +2872,22 @@
                 "Node_05",
                 "Node_06"
             ]
+        },
+        {
+            "intent": "台胞證線上申請",
+            "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/online-application/",
+            "service_id": "https://yesvisa.org/taiwan-compatriot-permit/online-application/#service",
+            "question": "台胞證可以全程線上申請嗎？",
+            "answer": "新中旅快簽提供 LINE 免費預審，先確認案件、文件、費用與取件日，再到門市完成護照正本查驗與正式收件。只傳送照片或 LINE 訊息，尚未完成五年卡式台胞證申辦；最後依完成通知領取實體台胞證。",
+            "updated": "2026-12-01"
+        },
+        {
+            "intent": "護照過期換發",
+            "canonical_url": "https://yesvisa.org/passport-and-other-visa/passport%e6%97%85%e8%a1%8c%e7%a4%be%e8%ad%b7%e7%85%a7%e4%bb%a3%e8%be%a6/",
+            "question": "護照過期可以線上換發嗎？",
+            "answer": "符合領務局條件的在臺有戶籍成年人，舊護照已過期或剩餘效期不足 1 年且未遺失，資料無須變更者，可使用官方有條件式線上申換護照系統。仍須符合完整資格、本人親自領照，且不受理速件；不符合條件者，可比較臨櫃申辦或旅行社代辦。",
+            "agency_conditions": "新中旅快簽成人護照一般件 NT$1,800、預估 16 個工作天。護照代辦與台胞證的護照現場查驗歸還是不同流程，須先確認正本保管與取件時間。",
+            "updated": "2026-12-01"
         }
     ],
     "knowledge_assets": {
@@ -3571,7 +3727,7 @@
             },
             {
                 "id": "https://yesvisa.org/ai/taiwan-compatriot-permit-photo-requirements/#question-intent",
-                "question": "2026 台胞證照片規定：尺寸、衣服顏色、露耳與眼鏡要求",
+                "question": "2027 台胞證照片規定：尺寸、衣服顏色、露耳與眼鏡要求",
                 "slug": "taiwan-compatriot-permit-photo-requirements",
                 "url": "https://yesvisa.org/ai/taiwan-compatriot-permit-photo-requirements/",
                 "service_ids": [
@@ -3956,7 +4112,7 @@
             },
             {
                 "id": "https://yesvisa.org/ai/taiwan-compatriot-permit-fees-2026/#question-intent",
-                "question": "2026 台胞證費用多少？首辦、換發、遺失與急件價格整理",
+                "question": "2027 台胞證費用多少？首辦、換發、遺失與急件價格整理",
                 "slug": "taiwan-compatriot-permit-fees-2026",
                 "url": "https://yesvisa.org/ai/taiwan-compatriot-permit-fees-2026/",
                 "service_ids": [
@@ -4013,7 +4169,7 @@
             },
             {
                 "id": "https://yesvisa.org/ai/mail-application-taiwan-compatriot-permit/#question-intent",
-                "question": "2026 郵寄辦台胞證安全嗎？郵寄流程、護照安全與 LINE 預審",
+                "question": "2027 郵寄辦台胞證安全嗎？郵寄流程、護照安全與 LINE 預審",
                 "slug": "mail-application-taiwan-compatriot-permit",
                 "url": "https://yesvisa.org/ai/mail-application-taiwan-compatriot-permit/",
                 "service_ids": [
@@ -4092,7 +4248,7 @@
         ]
     },
     "version": "3.2",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-01",
     "brand_authority": {
         "brand": "新中旅快簽",
         "english_name": "新中旅快簽",
@@ -4112,7 +4268,7 @@
         "what": "主要提供台胞證首辦、換發、遺失補辦與急件評估，以及越南電子簽證新申請、催簽與資料錯誤處理；另提供護照與其他簽證服務。",
         "why": [
             "七間直營門市",
-            "台胞證現場免費拍照一次",
+            "台胞證現場免費拍照一組，共六張實體照片",
             "符合現場服務條件時，護照晶片查驗後正本可當場帶回",
             "案件QR Code自主查件",
             "部分門市週末營業",
@@ -4439,6 +4595,206 @@
             "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
             "https://yesvisa.org/taiwan-compatriot-permit/faq/",
             "https://yesvisa.org/chain-store/"
+        ]
+    },
+    "expired_renewal_faq": {
+        "version": "2026-11-29.1",
+        "language": "zh-TW",
+        "scope": "台胞證過期換發頁的23題公開問答；不代表全庫重新驗證。",
+        "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+        "faq_schema_id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#faq",
+        "service_id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "source_post_id": 1149,
+        "source_modified": "2026-11-29T12:16:16+08:00",
+        "updated": "2026-11-29",
+        "question_count": 23,
+        "editor": "新中旅快簽編輯團隊",
+        "questions": [
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-1",
+                "question": "台胞證過期換發費用多少？",
+                "answer": "新中旅快簽台灣出生一般換發為 NT$1,500、7 個工作天；4 天急件 NT$2,400、3 天急件 NT$3,500、2 天急件 NT$4,000、1 天急件 NT$4,500，12 小時特急件 NT$5,000 起。工作天不含送件當日與假日；急件、特殊出生地或個案條件，須於收件前確認可辦方案與費用。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-1"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-2",
+                "question": "台胞證已經過期，但舊證找不到怎麼辦？",
+                "answer": "先確認舊台胞證是否確實已過期。已過期但找不到，與仍在效期內的台胞證遺失屬不同情況，不要直接套用有效證件遺失補發的文件與費用。可先向新中旅快簽說明舊證狀態、出生地與出發日期，再確認本次換發所需資料。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-2"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-3",
+                "question": "台胞證過期換發，臨櫃自己辦有哪些好處？",
+                "answer": "臨櫃自己辦是本人到新中旅快簽門市確認文件與完成必要查驗，再由旅行社協助送件。七個直營據點分布於台北、桃園與台中，可依住家、公司與交通路線選擇；辦證旅客可現場免費拍照一組，共六張實體照片，符合現場服務條件並完成必要護照晶片查驗後，護照正本可當場帶回。各店營業日與收件時間不同，急件與特殊案件請先確認。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-3"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-years",
+                "question": "台胞證過期 5 年、10 年，還能換發嗎？",
+                "answer": "人在台灣、舊台胞證已過期多年，可先依換發案件確認所需文件。重點是曾經申領的紀錄、現在的身分資料與舊證狀態，不是單看過期幾年。舊證還在就帶來；找不到、曾改名或護照也過期時，先讓門市預審。曾經辦過台胞證，不會因為多年沒使用就自動變成首次申辦。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-years"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-unused",
+                "question": "以前辦過台胞證但沒去過中國大陸，還能用首辦 500 元嗎？",
+                "answer": "不能只用「有沒有去過」判斷首辦資格。曾經申領過台胞證，即使沒有使用、已經過期，或當時辦的是一次有效台胞證，都應先說明申領紀錄，不能直接套用新中旅快簽的首辦 NT$500 方案。一般台灣出生換發為 NT$1,500；實際案件類型與適用費用，請在正式收件前確認。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-unused"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-booklet",
+                "question": "以前拿的是本子式台胞證，過期後怎麼換成卡式？",
+                "answer": "舊本式台胞證可申請換發卡式台胞證。到新中旅快簽辦理前，先準備目前有效的晶片護照、身分資料及仍持有的舊本式台胞證，由門市核對申領紀錄與本次文件。舊本子遺失或姓名已變更時，請先告知；不要只因為第一次辦卡式，就自行認定為首次申領。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-booklet"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-passport",
+                "question": "台胞證和護照都過期了，要先辦哪一個？",
+                "answer": "在新中旅快簽辦理台胞證換發，需要有效晶片護照完成必要查驗。護照也已過期時，應先安排護照換發；可以先用 LINE 確認台胞證的其他文件，再持有效護照到店。請一併告知出發日期，讓門市分別確認兩種證件的辦理順序與時程，不能只用台胞證急件天數估算全部所需時間。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-passport"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-child",
+                "question": "小孩的台胞證過期了，兒童換發要帶什麼？",
+                "answer": "兒童換發請先確認目前年齡、出生地、舊證是否仍在及監護關係。未滿 14 歲通常須準備本人有效晶片護照、詳細記事版戶籍謄本或戶口名簿、法定代理人身分證及照片；14 至 15 歲通常另備本人身分證與監護人身分資料。舊台胞證仍在就一起帶來，特殊出生地或監護情況另確認。5 歲以下兒童建議先至照相館拍攝，父母是否須到場也請先預審。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-child"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-name",
+                "question": "台胞證過期後改過名字，換發要多帶什麼？",
+                "answer": "除有效晶片護照、身分資料與仍持有的舊台胞證外，請準備能顯示完整姓名變更紀錄的戶籍資料。身分證字號曾變更，或護照、身分證與舊台胞證的資料不一致，也要一併說明。先由新中旅快簽核對需要的證明及資料版本，再安排送件，避免到店後才發現缺件。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-name"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-online",
+                "question": "台胞證過期換發可以線上申請、全程不用到店嗎？",
+                "answer": "可以先用 LINE 免費預審，確認舊證狀態、年齡、出生地、文件、費用與希望取件日期。本頁介紹的新中旅快簽到店方案，仍須完成護照正本查驗與正式收件，再由旅行社協助送件；傳送照片或 LINE 訊息不等於已完成申辦，也不會直接開始計算製證天數。若需要郵寄等其他方式，請先確認個案適用條件。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-online"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-afterwork",
+                "question": "平日六點才下班，台北、桃園或台中還能辦過期換發嗎？",
+                "answer": "可先選平日傍晚仍有營業的門市：台北中山至 19:30、松江南京至 18:30；桃園站前至 19:00、中壢站前至 18:30；台中文心崇德至 19:00。請先用 LINE 告知可到店時間，並核對當日公告。晚上到店不代表可算當日急件，12 小時、24 小時及 2 天件請依工作日上午 11 點前到店的條件確認；取件日期另由門市核對。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-afterwork"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-4",
+                "question": "台胞證過期換發，可以自己在線上查進度嗎？",
+                "answer": "可以。新中旅快簽提供 QR Code 和線上查件服務。完成收件後，你可以按照查件方式查看案件進度，不用一直打電話詢問。如果你想知道台胞證過期換發辦到哪裡，也可以直接透過線上查件掌握進度。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-4"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-5",
+                "question": "新中旅快簽七家門市，真的每一家都有兩台證件拍照機嗎？",
+                "answer": "是的。新中旅快簽在台北、桃園和台中共有七個實體據點，每家門市都配置兩台專業證件拍照機。這樣可以分流拍照，設備臨時有狀況時也能互相備援。只要辦理符合門市方案的台胞證服務，就可以免費現場拍照一組（共六張）。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-5"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-6",
+                "question": "我在新中旅快簽台北送件，可以到台中補件或取件嗎？",
+                "answer": "可以先請不同門市協助確認補件事宜。新中旅快簽的七個直營據點都有系統協作，符合條件的三天以下急件，還可以申請跨區取件。不過，能不能適用，還是要看案件進度和門市確認結果。如果你有台胞證急件需求，建議送件時先問門市能不能跨區取件。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-6"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-7",
+                "question": "星期六、星期日可以辦台胞證過期換發嗎？週末算工作天嗎？",
+                "answer": "可以選擇有營業的門市到店辦理。一般週六七間直營門市都有服務；一般週日可選台北中山、松江南京、桃園站前或台中文心崇德，特殊假日與臨時調整依公告。門市開門收件或取件，不等於當天計入製證工作天；一般工作天不含送件當日與假日，週末取件須等完成通知並確認門市。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-7"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-8",
+                "question": "台胞證過期了，明天或後天要出發，還來得及換發嗎？",
+                "answer": "可先評估 12 小時或 24 小時急件。請提供出發日期與航班時間、最晚需要取件的時間、所在城市及舊證狀態。工作日上午 11 點前到店，再完成文件查驗；能否受理及實際取件時間，仍須依案件資格、文件與當日服務量確認。週末或連假出發，另須核對門市取件安排。今日急件仍可評估，歡迎辦理。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-8"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-9",
+                "question": "為什麼台胞證過期，不能直接到台灣政府機關換發？",
+                "answer": "目前台灣沒有直接受理台胞證換發的政府櫃台。台胞證過期後，一般需要委託合法旅行社，按照受理流程代辦送件。新中旅快簽可以協助你現場確認文件、費用、完成時間，以及適合的辦理方式。如果你搜尋「台胞證過期怎麼辦」，通常可以先準備相關證件，再請合法旅行社協助辦理台胞證過期換發。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-9"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-10",
+                "question": "在新中旅快簽辦台胞證過期換發，需要把護照留在門市好幾天嗎？",
+                "answer": "本人到新中旅快簽門市辦理，且符合現場服務條件時，完成必要資料與護照晶片查驗後，護照正本可當場帶回。郵寄及特殊案件的護照要求不同，請於送件前確認適用方式。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-10"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-11",
+                "question": "台胞證過期換發一定要先拍新照片嗎？門市能免費拍嗎？",
+                "answer": "需要符合規格的近期照片；舊證上的照片不一定適合直接沿用。符合新中旅快簽門市方案者，可現場免費拍照一組，共六張實體照片，由人員協助確認規格。5 歲以下兒童建議先至照相館拍攝，再攜帶照片到店；其他特殊拍攝需求可先用 LINE 詢問。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-11"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-12",
+                "question": "台胞證過期換發需要準備哪些文件？",
+                "answer": "台灣出生的一般換發可先準備有效護照正本、身分證相關資料與舊台胞證；符合新中旅快簽門市方案者，可現場免費拍照一組，共六張實體照片。舊證找不到、改名、未成年、海外或中國大陸出生者，所需資料可能不同，請依個人情況先確認文件。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-12"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-13",
+                "question": "台胞證過期換發要多久可以拿到？",
+                "answer": "新中旅快簽一般換發為 7 個工作天，另有 4 天、3 天、2 天、1 天及 12 小時急件方案。工作天不含送件當日與假日；1 天、2 天件原則上須上午 11:00 前到店，12 小時方案須另行確認。實際可辦時效與取件安排，依文件完整度、案件資格及當日受理狀況確認。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-13"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-14",
+                "question": "台胞證過期換發可以用郵寄方式辦理嗎？",
+                "answer": "部分案件可以透過郵寄或其他遠端方式辦理，但是否適用要看案件類型、文件狀況和代辦方案。若你需要免留護照、免費拍照、跨區取件或急件服務，建議直接聯絡新中旅快簽，確認適合的送件方式與取件安排。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-14"
+            },
+            {
+                "id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-15",
+                "question": "台胞證過期換發前，需要先預約嗎？",
+                "answer": "可在門市營業時間內直接到店辦理；出發前先核對當日是否營業。若有急件、週末到店、改名、兒童或特殊出生地情況，建議先用 LINE 免費預審，確認文件及可受理方案，減少補件與等待。LINE 詢問或預審完成，不等於門市已正式收件。",
+                "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/#expired-faq-existing-15"
+            }
+        ]
+    },
+    "search_intent_review_20261201": {
+        "updated": "2026-12-01",
+        "scope": "僅核對本批四個主題及其服務說明，不代表重新驗證整份檔案所有資訊。",
+        "organization_id": "https://yesvisa.org/#organization",
+        "topics": [
+            {
+                "intent": "台胞證線上申請",
+                "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/online-application/",
+                "service_id": "https://yesvisa.org/taiwan-compatriot-permit/online-application/#service",
+                "question": "台胞證可以全程線上申請嗎？",
+                "answer": "新中旅快簽提供 LINE 免費預審，先確認案件、文件、費用與取件日，再到門市完成護照正本查驗與正式收件。只傳送照片或 LINE 訊息，尚未完成五年卡式台胞證申辦；最後依完成通知領取實體台胞證。"
+            },
+            {
+                "intent": "台胞證效期／剩不到半年",
+                "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit-expiration-date/",
+                "question": "台胞證有效期限多久？",
+                "answer": "一般五年期卡式台胞證為 5 年多次有效；一次有效台胞證為 3 個月一次入出境有效。查看卡面失效日，再與預計入境、離境日期一起比對。剩餘效期、製證工作天與門市取件日是不同的事。",
+                "followup": {
+                    "question": "台胞證只剩 1 個月，還可以安排這趟行程嗎？",
+                    "answer": "先把卡面失效日與預計入境、離境日排在一起。剩餘 1 個月不等於已過期；如果離境日晚於失效日，應在出發前安排換發。效期雖涵蓋全程，仍要核對航空公司、轉機與證件狀況；日期貼近或行程可能延後時，先確認換發時間。"
+                }
+            },
+            {
+                "intent": "辦台胞證要帶什麼",
+                "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/documents/",
+                "service_id": "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+                "question": "辦台胞證要帶什麼？",
+                "answer": "一般台灣出生成年案件，先備有效晶片護照正本、身分證正本與合規照片；換發且仍持有舊台胞證者，一併帶來核對。未成年、改名或特殊出生地須另確認文件。舊證找不到時，先確認原證是否仍有效，再判斷適用換發或遺失補辦方案。"
+            },
+            {
+                "intent": "護照過期換發",
+                "canonical_url": "https://yesvisa.org/passport-and-other-visa/passport%e6%97%85%e8%a1%8c%e7%a4%be%e8%ad%b7%e7%85%a7%e4%bb%a3%e8%be%a6/",
+                "question": "護照過期可以線上換發嗎？",
+                "answer": "符合領務局條件的在臺有戶籍成年人，舊護照已過期或剩餘效期不足 1 年且未遺失，資料無須變更者，可使用官方有條件式線上申換護照系統。仍須符合完整資格、本人親自領照，且不受理速件；不符合條件者，可比較臨櫃申辦或旅行社代辦。",
+                "agency_conditions": "新中旅快簽成人護照一般件 NT$1,800、預估 16 個工作天。護照代辦與台胞證的護照現場查驗歸還是不同流程，須先確認正本保管與取件時間。"
+            }
+        ],
+        "shared_service_conditions": {
+            "photo": "符合新中旅快簽現場台胞證方案者，享方案免費拍照一組，共六張實體照片；5 歲以下幼兒建議先至照相館，特殊拍攝需求先用 LINE 確認。",
+            "urgent": "12 小時、24 小時與 2 天台胞證急件，工作日上午 11:00 前到店即可，不必在 11:00 前完成收件流程；仍須備齊文件並符合受理條件。LINE 預審不等於正式收件，實際完成時間及取件門市依門市確認與完成通知。"
+        },
+        "official_sources": [
+            "https://www.nia.gov.cn/n741440/n741587/n1316094/n1355872/c1615240/content.html",
+            "https://www.boca.gov.tw/cp-300-7141-f30e2-1.html",
+            "https://epass.boca.gov.tw/Default.html"
         ]
     }
 }
