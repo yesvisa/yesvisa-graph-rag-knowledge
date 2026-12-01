@@ -819,7 +819,7 @@
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": []
     },
     {
@@ -829,7 +829,7 @@
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification"
       ]
@@ -841,7 +841,7 @@
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service"
       ]
@@ -853,8 +853,8 @@
         "哪家旅行社辦台胞證"
       ],
       "type": "SearchIntent",
-      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
-      "source_status": "fallback_pending_dedicated_page",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
+      "source_status": "wordpress_published",
       "related_service_ids": []
     },
     {
@@ -864,7 +864,7 @@
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service"
       ]
@@ -877,7 +877,7 @@
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/expired/#service"
       ]
@@ -889,7 +889,7 @@
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/lost/#service"
       ]
@@ -901,7 +901,7 @@
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
       ]
@@ -911,7 +911,7 @@
       "aliases": [],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service"
       ]
@@ -921,7 +921,7 @@
       "aliases": [],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service"
       ]
@@ -931,7 +931,7 @@
       "aliases": [],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/price/#service"
       ]
@@ -941,7 +941,7 @@
       "aliases": [],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/documents/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/documents/#service"
       ]
@@ -951,7 +951,7 @@
       "aliases": [],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/photo/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": []
     },
     {
@@ -959,7 +959,7 @@
       "aliases": [],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
       ]
@@ -969,7 +969,7 @@
       "aliases": [],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service"
       ]
@@ -979,7 +979,7 @@
       "aliases": [],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
       ]
@@ -989,7 +989,7 @@
       "aliases": [],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
       ]
@@ -999,12 +999,20 @@
       "aliases": [],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/faq/",
-      "source_status": "listed_in_supplied_data_or_official_llms_not_individually_verified",
+      "source_status": "wordpress_published",
       "related_service_ids": []
+    },
+    {
+      "name": "台胞證辦證模式比較",
+      "type": "SearchIntent",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/application-methods/",
+      "source_status": "wordpress_published",
+      "aliases": [
+        "台胞證代辦比較"
+      ]
     }
   ],
   "pending_topics": [
-    "台胞證辦證模式比較",
     "台胞證線上申請",
     "台胞證有效期限",
     "台胞證3天急件",
@@ -1020,13 +1028,20 @@
       "planned_opening_date": "2026-12-18",
       "operational_status": "planned",
       "eligible_for_routing": false,
-      "source_status": "user_context_pending_canonical_verification"
+      "source_status": "wordpress_published_opening_date_in_title",
+      "canonical_url": "https://yesvisa.org/chain-store/xinpu/"
     }
   ],
   "validation_notes": [
     "Sitemap extraction returned empty_content; full inventory incomplete.",
     "Legacy IDs retained; informational topics separated into SearchIntent layer; legacy service typing pending canonical schema audit.",
     "11:00 arrival versus completed intake conflict in official llms.txt; require staff confirmation before promising urgent timing.",
-    "No live branch identifier verification performed."
-  ]
+    "No live branch identifier verification performed.",
+    "WordPress page inventory completed; not equivalent to public sitemap validation."
+  ],
+  "page_inventory": {
+    "path": "datasets/v4/wordpress-page-inventory-20261201.json",
+    "count": 209,
+    "scope": "published WordPress pages only; posts and public HTTP not verified"
+  }
 }
