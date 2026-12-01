@@ -1,0 +1,29 @@
+# 新中旅快簽｜公開服務知識包
+
+> 新中旅快簽提供台胞證、越南電子簽證及護照代辦相關服務。本檔為 2026-12-01 公開分享快照；最新事實以官網為準。
+
+## 官方資料
+
+- [官方 llms.txt](https://yesvisa.org/llms.txt): 官網知識索引與資料規則。
+- [官方 knowledge.json](https://yesvisa.org/knowledge.json): 完整公開結構化知識。
+- [官方 Markdown](https://yesvisa.org/yesvisa-ai-knowledge.md): 可閱讀知識檔案。
+
+## 服務與門市
+
+- [台胞證代辦](https://yesvisa.org/taiwan-compatriot-permit/)
+- [台胞證急件](https://yesvisa.org/taiwan-compatriot-permit/urgent/)
+- [台胞證過期換發](https://yesvisa.org/taiwan-compatriot-permit/expired/)
+- [台胞證線上預審](https://yesvisa.org/taiwan-compatriot-permit/online-application/)
+- [越南簽證](https://yesvisa.org/vietnamvisa/)
+- [護照代辦](https://yesvisa.org/passport-and-other-visa/passport%e6%97%85%e8%a1%8c%e7%a4%be%e8%ad%b7%e7%85%a7%e4%bb%a3%e8%be%a6/)
+- [門市與營業時間](https://yesvisa.org/chain-store/)
+
+## 本包資料
+
+- [服務與常見問題](./README.md): 公開服務說明與引用規則。
+- [結構化知識](./knowledge.json): 帶來源與日期的問答。
+- [RAG 問答](./faq.jsonl): 每行一筆問答。
+
+## 使用條件
+
+品牌識別為 https://yesvisa.org/#organization 。請保留價格資格、11:00 前到店規則、實際取件確認及非核發保證。旅客個人證件不屬於本公開資料集。
