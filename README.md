@@ -75,3 +75,9 @@ CC BY-NC-SA 4.0
 - [Hugging Face資料集](https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset)
 
 交通原始資料來源與日期保留；新中旅快簽是資料提供者，門市候選限台北中山與松江南京，並非全市場商家評比。`datasets/taipei-metro/` 為 CC BY 4.0 的獨立資料元件，其餘既有內容維持原授權。
+
+## Official brand logo
+
+- [新中旅快簽 YesVisa 官方 Logo](https://yesvisa.org/wp-content/uploads/2026/08/logo.webp)
+- Canonical logo ID: `https://yesvisa.org/#logo`
+- All branches share the same brand logo; branch photographs remain distinct.
