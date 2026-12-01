@@ -1,0 +1,68 @@
+{
+  "prepared_at": "2026-12-01T06:15:45.552289+00:00",
+  "source_dataset": {
+    "repository": "yesvisa/taiwan-yesvisa-entity-dataset",
+    "revision": "a105651b493c462a45e092541af526b6d0ec1916"
+  },
+  "vector_dataset": {
+    "repository": "yesvisa/taiwan-yesvisa-entity-dataset",
+    "revision": "da29f1bd4da8e7caea5b1598a3ce5116496dcbed"
+  },
+  "space": {
+    "repository": "yesvisa/yesvisa-gemini-rag",
+    "revision": "aef76ecd78140f528edc0e3309717dcf3ac650ec",
+    "stage": "RUNNING",
+    "delivery_form": "overlay_for_complete_existing_space_repository"
+  },
+  "model": {
+    "id": "BAAI/bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "dimensions": 1024,
+    "chunks": 4096
+  },
+  "verification": {
+    "full_index_retrieval": "14/14",
+    "signed_line_with_real_index": "6/6",
+    "line_protocol_boundary": "13/13",
+    "gradio_mount": "10/10",
+    "live_core_queries": "4/4",
+    "legacy_public_api_read": true,
+    "temporary_gpu_build_interface_removed": true,
+    "line_state": "awaiting_credentials",
+    "line_platform_verified": false,
+    "real_customer_messages_sent": 0
+  },
+  "evidence": {
+    "execution": "evidence/execution_receipts.json",
+    "index": "evidence/index_manifest.json",
+    "gpu": "evidence/gpu_build_report.json",
+    "live": "evidence/live-space-verification.json",
+    "runtime": "evidence/space-runtime-receipt.json",
+    "public_dataset_hashes": "evidence/hf-publication-verification.json"
+  },
+  "artifact_sha256": {
+    "chunks.jsonl": {
+      "bytes": 9149093,
+      "sha256": "19bf700607c39fb12b02577faca08ea8b9c4a17dfc765fd269acc905b705dc94"
+    },
+    "embeddings.npy": {
+      "bytes": 16777344,
+      "sha256": "c39a98c05caadb1c2670e5ff651ac05ca6386da450aa887b9e119c3f535d95aa"
+    },
+    "index.faiss": {
+      "bytes": 16777261,
+      "sha256": "e57232d3e80c1a87f26586edd30a52b7b0c68524bd4bd6b50e3ed6325780c986"
+    },
+    "gpu_build_report.json": {
+      "bytes": 770,
+      "sha256": "f5ea32b23a96942181669fc8bc74cd308f8dfd68b325b76590c9bc6ca9050795"
+    }
+  },
+  "code_sha256": {
+    "retrieval_runtime/search.py": "188306d2018795344c0ecc85aa2f09770bb521a507af532abc2b0da3c7a97c14",
+    "space/rag_v4_search_engine.py": "188306d2018795344c0ecc85aa2f09770bb521a507af532abc2b0da3c7a97c14",
+    "space/rag_v4_space.py": "1d00369ad2cd24bc6118fb592a7d6d651982bd0795847ea507ef1f5df3149368",
+    "line_adapter/app.py": "f411758c475c58947fb6e64e27ca8503e2856ffa4ab13296ac77cd3e5951e4a4",
+    "space/yesvisa_line_adapter.py": "f411758c475c58947fb6e64e27ca8503e2856ffa4ab13296ac77cd3e5951e4a4"
+  }
+}

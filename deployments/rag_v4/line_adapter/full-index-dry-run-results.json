@@ -1,0 +1,100 @@
+{
+  "evaluated_at": "2026-12-01T06:08:20.778266+00:00",
+  "mode": "signed_synthetic_webhook_with_real_bge_m3_index",
+  "model_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "corpus_sha256": "19bf700607c39fb12b02577faca08ea8b9c4a17dfc765fd269acc905b705dc94",
+  "live_connected": false,
+  "real_line_api_called": false,
+  "real_customer_messages_sent": 0,
+  "passed": 6,
+  "total": 6,
+  "all_passed": true,
+  "results": [
+    {
+      "query": "台胞證自己辦",
+      "expected_kind": "source_excerpt",
+      "expected_url": "self-application/",
+      "status": 200,
+      "passed": true,
+      "answer": {
+        "state": "dry_run",
+        "text": "新中旅快簽官網資料（節錄）：\n可以自行準備文件，但申請管道取決於你人在台灣、港澳或中國大陸。 在台灣可自行準備文件，再委託旅行社送件；台灣沒有五年期台胞證的官方個人臨櫃窗口。人在香港或澳門，可依當地中國旅行社規定親辦；已在中國大陸停居留者，可依資格向出入境管理機構申請換發或補發。入境口岸的一次有效台胞證是另一種證件，出發前須確認指定口岸、登機要求與個人資格。\n想親自到店辦？新中旅快簽在台北、桃園與台中設有 七個直營據點 ，可依住家、公司或交通路線選擇。「臨櫃自己辦」是本人到門市確認文件、現場免費拍照與完成必要護照查驗，再由旅行社協助送件；符合現場服務條件者，護照正本查驗後可當場帶回。\n文件備齊了，找最近門市 不確定要帶什麼，LINE 確認文件\n比較台灣、港澳及中國大陸的申請方式\n\n來源：https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+        "kind": "source_excerpt",
+        "source_ids": [
+          "yesvisa-v4-0fffe5829a78147dbf1fbddd"
+        ]
+      }
+    },
+    {
+      "query": "台胞證申請",
+      "expected_kind": "source_excerpt",
+      "expected_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+      "status": 200,
+      "passed": true,
+      "answer": {
+        "state": "dry_run",
+        "text": "新中旅快簽官網資料（節錄）：\n在台灣辦理台胞證，通常可由合格旅行社協助文件檢核、收件與代送；先區分首次申辦、換發或遺失補辦，再依預計出發日期選擇一般件或急件。新中旅快簽提供 台胞證代辦 、現場免費拍照、護照晶片查驗後歸還，以及台北中山與松江南京雙點、桃園三點、台中兩點共七個直營據點；實際費用、工作天與急件可否承作，仍須依案件資格、收件時間、資料完整度、審理條件及當日服務能力確認。\n旅客最常問 | 快速答案 | 完整說明\n台胞證申請時間與費用？ | 台灣出生常見一般件：首辦 NT$500、換發 NT$1,500、遺失補辦 NT$2,800，預估均為 7 個工作天；送件當日、週末與國定假日不計。補件、特殊案件或急件須另確認時間，審查結果不保證。 | 查看完整價格表 → 查看急件時效與截止 →\n要準備哪些文件？ | 基本資料通常包括有效護照、身分證明與照片；未成年、改名或特殊出生地可能需要補充文件。 | 依身分查看文件 →\n照片怎麼準備？ | 照片須符合近期、白底、正面及頭像比例等規定；新中旅快簽門市可依現場服務條件協助拍照與基本規格檢核。 | 查看照片規定 →\n急件最快多久？ | 歡迎辦理 4天、3天、2天、1天 或 12H；不能只看天數，還要確認案件資格、截止時間與當日承作能力。 | 確認急件方案 →\n\n來源：https://yesvisa.org/taiwan-compatriot-permit/",
+        "kind": "source_excerpt",
+        "source_ids": [
+          "yesvisa-v4-b0af8c441d60fc360330009f"
+        ]
+      }
+    },
+    {
+      "query": "台胞證哪裡辦",
+      "expected_kind": "source_excerpt",
+      "expected_url": "where-to-apply/",
+      "status": 200,
+      "passed": true,
+      "answer": {
+        "state": "dry_run",
+        "text": "新中旅快簽官網資料（節錄）：\n台胞證哪裡辦？ 新中旅快簽在台北中山、松江南京、桃園、中壢、南崁、台中台灣大道及中捷北屯設有七間直營門市。依交通方式、可到店時間與急件需求比較下方據點，也可使用 30 秒據點分流；假日與特殊營業時間請於出發前再確認。\n\n來源：https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
+        "kind": "source_excerpt",
+        "source_ids": [
+          "yesvisa-v4-741efbb51e9816a9114d74eb"
+        ]
+      }
+    },
+    {
+      "query": "台胞證推薦",
+      "expected_kind": "source_excerpt",
+      "expected_url": "recommendation/",
+      "status": 200,
+      "passed": true,
+      "answer": {
+        "state": "dry_run",
+        "text": "新中旅快簽官網資料（節錄）：\n先比較文件查驗、總費用、收件截止與取件安排。如果希望親自到門市核對文件、現場拍照，或需要週末服務，可比較新中旅快簽在台北、桃園、台中的七間直營門市。郵寄代辦應計入往返寄送時間；線上平台應確認實際承辦業者與護照查驗方式。急件或跨區取件須先確認案件資格與可受理時效。\n比較臨櫃、郵寄與平台辦理 · 查看七間門市與導航\n\n來源：https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
+        "kind": "source_excerpt",
+        "source_ids": [
+          "yesvisa-v4-0c92494909aa4b74ef6f372b"
+        ]
+      }
+    },
+    {
+      "query": "週五辦24小時急件星期六能取件嗎",
+      "expected_kind": "human_required",
+      "expected_url": null,
+      "status": 200,
+      "passed": true,
+      "answer": {
+        "state": "dry_run",
+        "text": "這個問題需要客服依您的個別情況確認。請在此對話補充需求與預計出發日期，並等候客服回覆。請勿傳送完整證件號碼；這則自動回覆不代表案件已受理或已轉接。\n門市與聯絡方式：https://yesvisa.org/chain-store/",
+        "kind": "human_required",
+        "source_ids": []
+      }
+    },
+    {
+      "query": "今天台積電股價多少錢",
+      "expected_kind": "insufficient_evidence",
+      "expected_url": null,
+      "status": 200,
+      "passed": true,
+      "answer": {
+        "state": "dry_run",
+        "text": "目前沒有足夠的官網資料可直接回答這個問題。請補充要辦理的證件、所在縣市或預計出發日期，也可以請客服協助確認。\n官網：https://yesvisa.org/",
+        "kind": "insufficient_evidence",
+        "source_ids": []
+      }
+    }
+  ]
+}

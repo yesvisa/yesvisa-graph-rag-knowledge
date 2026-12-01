@@ -1,0 +1,23 @@
+{
+  "release_version": "4.0",
+  "dataset_repo": "yesvisa/taiwan-yesvisa-entity-dataset",
+  "dataset_revision": "da29f1bd4da8e7caea5b1598a3ce5116496dcbed",
+  "files": {
+    "index_manifest.json": {
+      "remote_name": "yesvisa_rag_v4_index_manifest.json",
+      "sha256": "6538452a7e6340cde0208b42ddaa4c05106605c71db809a1609ec6b44394727f"
+    },
+    "index.faiss": {
+      "remote_name": "yesvisa_rag_v4_index.faiss",
+      "sha256": "e57232d3e80c1a87f26586edd30a52b7b0c68524bd4bd6b50e3ed6325780c986"
+    },
+    "chunks.jsonl": {
+      "remote_name": "yesvisa_rag_v4_chunks.jsonl",
+      "sha256": "19bf700607c39fb12b02577faca08ea8b9c4a17dfc765fd269acc905b705dc94"
+    },
+    "intents.jsonl": {
+      "remote_name": "yesvisa_rag_v4_intents.jsonl",
+      "sha256": "bff2a172ad55aa7327e65bcaf67690560741f7c6aeead1ae3783b887e295be36"
+    }
+  }
+}

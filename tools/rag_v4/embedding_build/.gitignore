@@ -1,0 +1,7 @@
+model/
+.venv/
+__pycache__/
+*.pyc
+*.npy
+*.faiss
+*.inprogress*

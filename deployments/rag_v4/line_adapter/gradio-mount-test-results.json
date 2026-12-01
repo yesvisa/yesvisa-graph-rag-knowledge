@@ -1,0 +1,22 @@
+{
+  "evaluated_at": "2026-12-01T05:50:11.902534+00:00",
+  "gradio_version": "6.31.0",
+  "scope": "Local Gradio mount, legacy API queue, MCP schema, and signed synthetic LINE webhooks",
+  "checks": {
+    "gradio_root_ui": true,
+    "gradio_config": true,
+    "legacy_and_new_api_names_preserved": true,
+    "mcp_schema_preserved": true,
+    "legacy_queue_call_executes": true,
+    "line_status_registered_before_root_mount": true,
+    "signed_line_verification_200": true,
+    "unsigned_line_request_401": true,
+    "missing_secret_webhook_503": true,
+    "missing_secret_keeps_gradio_available": true
+  },
+  "passed": 10,
+  "total": 10,
+  "all_passed": true,
+  "real_customer_messages_sent": 0,
+  "line_platform_connected": false
+}

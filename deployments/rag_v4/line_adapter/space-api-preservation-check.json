@@ -1,0 +1,43 @@
+{
+  "original_api_names": [
+    "assess_urgent",
+    "document_checker",
+    "find_branches",
+    "gemini_service_query",
+    "list_yesvisa_entrypoints",
+    "lookup_photos",
+    "lookup_service",
+    "query_yesvisa",
+    "urgent_guided",
+    "urgent_guided_clear",
+    "urgent_guided_enter",
+    "urgent_guided_reset",
+    "yesvisa_rag",
+    "yesvisa_rag_enter"
+  ],
+  "final_api_names": [
+    "assess_urgent",
+    "document_checker",
+    "find_branches",
+    "gemini_service_query",
+    "list_yesvisa_entrypoints",
+    "lookup_photos",
+    "lookup_service",
+    "query_yesvisa",
+    "rag_v4_search",
+    "rag_v4_status",
+    "urgent_guided",
+    "urgent_guided_clear",
+    "urgent_guided_enter",
+    "urgent_guided_reset",
+    "yesvisa_rag",
+    "yesvisa_rag_enter"
+  ],
+  "removed": [],
+  "added": [
+    "rag_v4_search",
+    "rag_v4_status"
+  ],
+  "temporary_gpu_endpoints_present": false,
+  "line_mount_tail_present": true
+}

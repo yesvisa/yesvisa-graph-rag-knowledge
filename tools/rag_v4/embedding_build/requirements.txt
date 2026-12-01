@@ -1,0 +1,7 @@
+# CPU torch is installed separately from https://download.pytorch.org/whl/cpu.
+torch==2.6.0
+sentence-transformers==3.4.1
+transformers==4.49.0
+faiss-cpu==1.16.0
+sentencepiece==0.2.3
+numpy==2.3.5

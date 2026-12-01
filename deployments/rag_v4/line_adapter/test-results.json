@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "evaluated_at": "2026-12-01T05:40:38.632229+00:00",
+  "scope": "synthetic offline webhook and adapter boundary tests",
+  "tests": 13,
+  "exit_code": 0,
+  "passed": true,
+  "live_connected": false,
+  "real_customer_messages_sent": 0,
+  "credentials_observed": false,
+  "output": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n  from starlette.testclient import TestClient as TestClient  # noqa\ntest_changed_body_rejected_before_search_or_send (test_webhook.WebhookTests.test_changed_body_rejected_before_search_or_send) ... ok\ntest_destination_must_match_if_configured (test_webhook.WebhookTests.test_destination_must_match_if_configured) ... ok\ntest_dry_run_quotes_source_without_network (test_webhook.WebhookTests.test_dry_run_quotes_source_without_network) ... ok\ntest_duplicate_across_restart_replies_once (test_webhook.WebhookTests.test_duplicate_across_restart_replies_once) ... ok\ntest_friday_next_day_conflict_requires_human (test_webhook.WebhookTests.test_friday_next_day_conflict_requires_human) ... ok\ntest_live_mode_fails_closed_without_credentials (test_webhook.WebhookTests.test_live_mode_fails_closed_without_credentials) ... ok\ntest_personal_case_requires_human_and_no_false_transfer (test_webhook.WebhookTests.test_personal_case_requires_human_and_no_false_transfer) ... ok\ntest_planned_branch_not_routed_for_current_visit (test_webhook.WebhookTests.test_planned_branch_not_routed_for_current_visit) ... ok\ntest_retrieval_failure_can_retry_without_false_success (test_webhook.WebhookTests.test_retrieval_failure_can_retry_without_false_success) ... Retrieval failed: ConnectionError\nok\ntest_signed_empty_events_verifies_url (test_webhook.WebhookTests.test_signed_empty_events_verifies_url) ... ok\ntest_standby_group_and_non_text_are_not_answered (test_webhook.WebhookTests.test_standby_group_and_non_text_are_not_answered) ... ok\ntest_uncertain_delivery_is_not_sent_again (test_webhook.WebhookTests.test_uncertain_delivery_is_not_sent_again) ... LINE reply outcome unknown: TimeoutError\nok\ntest_unverified_or_external_text_cannot_be_answer (test_webhook.WebhookTests.test_unverified_or_external_text_cannot_be_answer) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 0.162s\n\nOK\n"
+}

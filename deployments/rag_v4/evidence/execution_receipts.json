@@ -1,0 +1,110 @@
+{
+  "task": "YesVisa Knowledge Graph and RAG V4",
+  "source_date": "2026-12-01",
+  "timezone": "Asia/Taipei",
+  "corpus": {
+    "dataset": "yesvisa/taiwan-yesvisa-entity-dataset",
+    "commit": "a105651b493c462a45e092541af526b6d0ec1916",
+    "chunks": 4096,
+    "documents": 259,
+    "sources": 287,
+    "sha256": "19bf700607c39fb12b02577faca08ea8b9c4a17dfc765fd269acc905b705dc94"
+  },
+  "knowledge_github": {
+    "repository": "yesvisa/yesvisa-graph-rag-knowledge",
+    "commit": "a0d5acb6281a9f52866057a5773b7f716a1e3830"
+  },
+  "space_build": {
+    "space": "yesvisa/yesvisa-gemini-rag",
+    "initial_deployment": "e9992e3a60b8552f341938f7b7e42ad653c5e3d8",
+    "dependency_fix": "602ada6f0b2422a7b73bd5918cf943dbbcf818c3",
+    "authenticated_build_ui": "806857c26689f3731be0711f9e42b973cedc9fc3",
+    "paid_hardware_changes": false
+  },
+  "line": {
+    "live_connected": false,
+    "reason": "Existing LINE Developers session not signed in; channel credentials not configured in Space",
+    "real_customer_messages_sent": 0,
+    "webhook_url": "https://yesvisa-yesvisa-gemini-rag.hf.space/line/webhook",
+    "status_url": "https://yesvisa-yesvisa-gemini-rag.hf.space/line/status",
+    "state": "awaiting_credentials",
+    "health_http_status": 200,
+    "status_http_status": 200,
+    "webhook_without_credentials_http_status": 503,
+    "platform_verified": false
+  },
+  "index": {
+    "model_id": "BAAI/bge-m3",
+    "model_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "chunks": 4096,
+    "dimensions": 1024,
+    "compute_backend": "Hugging Face ZeroGPU",
+    "embedding_seconds": 22.137,
+    "artifacts": {
+      "chunks.jsonl": {
+        "bytes": 9149093,
+        "sha256": "19bf700607c39fb12b02577faca08ea8b9c4a17dfc765fd269acc905b705dc94"
+      },
+      "embeddings.npy": {
+        "bytes": 16777344,
+        "sha256": "c39a98c05caadb1c2670e5ff651ac05ca6386da450aa887b9e119c3f535d95aa"
+      },
+      "index.faiss": {
+        "bytes": 16777261,
+        "sha256": "e57232d3e80c1a87f26586edd30a52b7b0c68524bd4bd6b50e3ed6325780c986"
+      },
+      "gpu_build_report.json": {
+        "bytes": 770,
+        "sha256": "f5ea32b23a96942181669fc8bc74cd308f8dfd68b325b76590c9bc6ca9050795"
+      }
+    },
+    "validation": {
+      "row_mapping_unique": true,
+      "finite_vectors": true,
+      "unit_norms": true,
+      "index_count": 4096,
+      "self_match_samples": 16,
+      "self_match_passed": true,
+      "cpu_gpu_parity": {
+        "checked": true,
+        "rows_compared": 2844,
+        "minimum_cosine": 0.9999624490737915,
+        "mean_cosine": 1.0
+      }
+    },
+    "state": "published_with_verified_hashes",
+    "dataset_commit": "da29f1bd4da8e7caea5b1598a3ce5116496dcbed"
+  },
+  "space_release": {
+    "commit": "aef76ecd78140f528edc0e3309717dcf3ac650ec",
+    "state": "running_and_live_http_verified",
+    "dataset_revision": "da29f1bd4da8e7caea5b1598a3ce5116496dcbed",
+    "browser_query": {
+      "query": "台胞證自己辦",
+      "first_source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+      "official_excerpt_visible": true,
+      "public_url": "https://huggingface.co/spaces/yesvisa/yesvisa-gemini-rag"
+    },
+    "verification_report": "live-space-verification.json",
+    "verification_report_original_build_path": "embedding_build/live_space_verification.json"
+  },
+  "tests": {
+    "full_index_retrieval": {
+      "passed": 14,
+      "total": 14
+    },
+    "signed_line_dry_run": {
+      "passed": 6,
+      "total": 6
+    },
+    "line_protocol": {
+      "passed": 13,
+      "total": 13
+    },
+    "gradio_mount": {
+      "passed": 10,
+      "total": 10
+    }
+  },
+  "updated_at": "2026-12-01T06:14:48.755058+00:00"
+}

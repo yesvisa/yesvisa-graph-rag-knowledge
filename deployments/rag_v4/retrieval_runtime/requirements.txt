@@ -1,0 +1,7 @@
+# Install the CPU torch wheel first when no GPU is needed; see README.md.
+torch==2.6.0
+sentence-transformers==3.4.1
+transformers==4.49.0
+faiss-cpu==1.16.0
+numpy==2.3.5
+huggingface-hub==0.36.2

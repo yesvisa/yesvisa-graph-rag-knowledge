@@ -1,0 +1,64 @@
+{
+  "model_id": "BAAI/bge-m3",
+  "model_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "corpus_sha256": "19bf700607c39fb12b02577faca08ea8b9c4a17dfc765fd269acc905b705dc94",
+  "chunks": 4096,
+  "dimensions": 1024,
+  "max_tokens": 512,
+  "max_actual_tokens": 480,
+  "embedding_mode": "dense",
+  "dtype": "float32",
+  "model_weight_dtype": "float32",
+  "normalize_embeddings": true,
+  "pooling": "CLS",
+  "distance": "cosine via normalized inner product",
+  "index_type": "FAISS IndexFlatIP",
+  "device": "cuda",
+  "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+  "compute_backend": "Hugging Face ZeroGPU",
+  "corpus_dataset_revision": "a105651b493c462a45e092541af526b6d0ec1916",
+  "built_at": "2026-12-01T06:04:47.746154+00:00",
+  "batch_size": 32,
+  "tf32_enabled": false,
+  "embedding_seconds": 22.137,
+  "source_verification": "Source capture metadata is per chunk; embedding does not verify business facts",
+  "package_versions": {
+    "torch": "2.13.0",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.10.1",
+    "numpy": "2.2.6",
+    "faiss-cpu": "1.16.0"
+  },
+  "artifacts": {
+    "chunks.jsonl": {
+      "bytes": 9149093,
+      "sha256": "19bf700607c39fb12b02577faca08ea8b9c4a17dfc765fd269acc905b705dc94"
+    },
+    "embeddings.npy": {
+      "bytes": 16777344,
+      "sha256": "c39a98c05caadb1c2670e5ff651ac05ca6386da450aa887b9e119c3f535d95aa"
+    },
+    "index.faiss": {
+      "bytes": 16777261,
+      "sha256": "e57232d3e80c1a87f26586edd30a52b7b0c68524bd4bd6b50e3ed6325780c986"
+    },
+    "gpu_build_report.json": {
+      "bytes": 770,
+      "sha256": "f5ea32b23a96942181669fc8bc74cd308f8dfd68b325b76590c9bc6ca9050795"
+    }
+  },
+  "validation": {
+    "row_mapping_unique": true,
+    "finite_vectors": true,
+    "unit_norms": true,
+    "index_count": 4096,
+    "self_match_samples": 16,
+    "self_match_passed": true,
+    "cpu_gpu_parity": {
+      "checked": true,
+      "rows_compared": 2844,
+      "minimum_cosine": 0.9999624490737915,
+      "mean_cosine": 1.0
+    }
+  }
+}
