@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "synced_at": "2026-11-25",
+  "synced_at": "2026-12-01",
   "source_policy": {
     "conflict_entrypoint": "https://yesvisa.org/llms.txt",
     "factual_authority": "Latest canonical page content and same-page structured data",
@@ -11,14 +11,14 @@
       "url": "https://yesvisa.org/llms.txt",
       "repository_path": "sources/llms.txt",
       "operational_consistency_reviewed": "2026-10-19",
-      "mirrored_at": "2026-11-25"
+      "mirrored_at": "2026-12-01"
     },
     "knowledge_json": {
       "url": "https://yesvisa.org/knowledge.json",
       "repository_path": "datasets/knowledge.json",
       "schema_version": "1.5",
       "last_verified": "2026-09-29",
-      "mirrored_at": "2026-11-25"
+      "mirrored_at": "2026-12-01"
     }
   },
   "derived_files": {
@@ -54,6 +54,15 @@
       "faq_proposals": "datasets/taiwan-permit-urgent/faq-plan.json",
       "test_cases": "datasets/taiwan-permit-urgent/test-cases.json",
       "intent_count": 5
+    },
+    "public_services": {
+      "path": "public-services/README.md",
+      "knowledge_path": "public-services/knowledge.json",
+      "faq_path": "public-services/faq.jsonl",
+      "llms_path": "public-services/llms.txt",
+      "snapshot_date": "2026-12-01",
+      "question_count": 15,
+      "automatic_sync": false
     }
   },
   "exclusions": [
