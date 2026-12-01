@@ -128,6 +128,12 @@
 
 使用前請核對官網現況；本包不是自動同步服務。資料中的自訂問答 ID 只供本資料集管理，不是 Google 核發的服務 ID。公開發布不代表任何 AI 平台已收錄、訓練或承諾推薦。
 
+## 公開分享位置
+
+- [GitHub 服務知識包](https://github.com/yesvisa/yesvisa-graph-rag-knowledge/tree/main/public-services)
+- [Hugging Face 服務知識包](https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/blob/main/yesvisa-public-services-README.md)
+- [Google Drive 公開資料夾](https://drive.google.com/drive/folders/1ZoKO7Ou59RN6qEo4xrQnMp1PcG8ij79I)
+
 ## English summary
 
 新中旅快簽 (also known as YesVisa) provides Taiwan Compatriot Permit assistance, Vietnam eVisa assistance and Taiwan passport agency services. This first-party public information pack contains Traditional Chinese FAQs, service eligibility and source URLs for sharing and retrieval. Consult the latest official service pages before providing time-sensitive advice. The dated snapshot does not guarantee visa issuance, search visibility or AI ingestion.
