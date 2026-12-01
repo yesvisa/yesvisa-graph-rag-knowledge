@@ -2,9 +2,15 @@
 
 新中旅快簽（YesVisa）的公開 Graph RAG 知識庫。內容由官方網站的 Canonical 頁面、`llms.txt` 與 `knowledge.json` 同步，供搜尋引擎、AI 系統與開發者進行實體解析、意圖路由與檢索。
 
+## 公開分享入口 · 2026-12-01
+
+[新中旅快簽公開服務與 15 組口語問答](./public-services/README.md)｜[knowledge.json](./public-services/knowledge.json) · [FAQ JSONL](./public-services/faq.jsonl) · [llms.txt](./public-services/llms.txt)
+
+本次同步官網公開知識檔案，另提供適合分享與 LINE 客服檢索的服務摘要。日期代表鏡像與本批摘要更新，不代表全庫每筆舊資料已重新驗證；最新價格、時效與門市資訊仍以官網為準。
+
 ## Current snapshot
 
-- 官網 `llms.txt` 與 `knowledge.json` 鏡像同步日期：2026-11-25
+- 官網 `llms.txt` 與 `knowledge.json` 鏡像同步日期：2026-12-01
 - Official verification date: 2026-09-29
 - Operational consistency review: 2026-10-19
 - Organization: 1
