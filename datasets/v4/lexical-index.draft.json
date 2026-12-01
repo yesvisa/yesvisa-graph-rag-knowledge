@@ -1,0 +1,3361 @@
+{
+  "version": "4.0",
+  "status": "draft",
+  "method": "character_bigram_inverted_index",
+  "documents": [
+    {
+      "question": "台胞證可以全程線上申請嗎？",
+      "answer": "新中旅快簽提供 LINE 免費預審，先確認案件、文件、費用與取件日，再到門市完成護照正本查驗與正式收件。只傳送照片或 LINE 訊息，尚未完成五年卡式台胞證申辦；最後依完成通知領取實體台胞證。",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/online-application/",
+      "id": "yesvisa-public-faq-01",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "台胞證可以全程線上申請嗎？\n新中旅快簽提供 LINE 免費預審，先確認案件、文件、費用與取件日，再到門市完成護照正本查驗與正式收件。只傳送照片或 LINE 訊息，尚未完成五年卡式台胞證申辦；最後依完成通知領取實體台胞證。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "台胞證有效期限多久？",
+      "answer": "一般五年期卡式台胞證為 5 年多次有效；一次有效台胞證為 3 個月一次入出境有效。查看卡面失效日，再與預計入境、離境日期一起比對。剩餘效期、製證工作天與門市取件日是不同的事。",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit-expiration-date/",
+      "id": "yesvisa-public-faq-02",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "台胞證有效期限多久？\n一般五年期卡式台胞證為 5 年多次有效；一次有效台胞證為 3 個月一次入出境有效。查看卡面失效日，再與預計入境、離境日期一起比對。剩餘效期、製證工作天與門市取件日是不同的事。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "台胞證只剩 1 個月，還可以安排這趟行程嗎？",
+      "answer": "先把卡面失效日與預計入境、離境日排在一起。剩餘 1 個月不等於已過期；如果離境日晚於失效日，應在出發前安排換發。效期雖涵蓋全程，仍要核對航空公司、轉機與證件狀況；日期貼近或行程可能延後時，先確認換發時間。",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit-expiration-date/",
+      "id": "yesvisa-public-faq-03",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "台胞證只剩 1 個月，還可以安排這趟行程嗎？\n先把卡面失效日與預計入境、離境日排在一起。剩餘 1 個月不等於已過期；如果離境日晚於失效日，應在出發前安排換發。效期雖涵蓋全程，仍要核對航空公司、轉機與證件狀況；日期貼近或行程可能延後時，先確認換發時間。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "辦台胞證要帶什麼？",
+      "answer": "一般台灣出生成年案件，先備有效晶片護照正本、身分證正本與合規照片；換發且仍持有舊台胞證者，一併帶來核對。未成年、改名或特殊出生地須另確認文件。舊證找不到時，先確認原證是否仍有效，再判斷適用換發或遺失補辦方案。",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/documents/",
+      "id": "yesvisa-public-faq-04",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "辦台胞證要帶什麼？\n一般台灣出生成年案件，先備有效晶片護照正本、身分證正本與合規照片；換發且仍持有舊台胞證者，一併帶來核對。未成年、改名或特殊出生地須另確認文件。舊證找不到時，先確認原證是否仍有效，再判斷適用換發或遺失補辦方案。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "護照過期可以線上換發嗎？",
+      "answer": "符合領務局條件的在臺有戶籍成年人，舊護照已過期或剩餘效期不足 1 年且未遺失，資料無須變更者，可使用官方有條件式線上申換護照系統。仍須符合完整資格、本人親自領照，且不受理速件；不符合條件者，可比較臨櫃申辦或旅行社代辦。",
+      "source_url": "https://yesvisa.org/passport-and-other-visa/passport%e6%97%85%e8%a1%8c%e7%a4%be%e8%ad%b7%e7%85%a7%e4%bb%a3%e8%be%a6/",
+      "id": "yesvisa-public-faq-05",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "護照過期可以線上換發嗎？\n符合領務局條件的在臺有戶籍成年人，舊護照已過期或剩餘效期不足 1 年且未遺失，資料無須變更者，可使用官方有條件式線上申換護照系統。仍須符合完整資格、本人親自領照，且不受理速件；不符合條件者，可比較臨櫃申辦或旅行社代辦。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "辦台胞證有免費拍照嗎？會拿到幾張？",
+      "answer": "符合新中旅快簽現場台胞證方案者，享方案免費拍照一組，共六張實體照片；5 歲以下幼兒建議先至照相館，特殊拍攝需求先用 LINE 確認。",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
+      "id": "yesvisa-public-faq-06",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "辦台胞證有免費拍照嗎？會拿到幾張？\n符合新中旅快簽現場台胞證方案者，享方案免費拍照一組，共六張實體照片；5 歲以下幼兒建議先至照相館，特殊拍攝需求先用 LINE 確認。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "台胞證急件要幾點到店？",
+      "answer": "12 小時、24 小時與 2 天台胞證急件，工作日上午 11:00 前到店即可，不必在 11:00 前完成收件流程；仍須備齊文件並符合受理條件。LINE 預審不等於正式收件，實際完成時間及取件門市依門市確認與完成通知。",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+      "id": "yesvisa-public-faq-07",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "台胞證急件要幾點到店？\n12 小時、24 小時與 2 天台胞證急件，工作日上午 11:00 前到店即可，不必在 11:00 前完成收件流程；仍須備齊文件並符合受理條件。LINE 預審不等於正式收件，實際完成時間及取件門市依門市確認與完成通知。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "台胞證急件一定來得及搭飛機嗎？",
+      "answer": "先告訴新中旅快簽出發日期、航班時間、申辦類型與可到店時間，再確認可受理方案。台胞證急件是需求，快簽是解決方案；12 小時或 24 小時方案仍須符合案件資格、文件完整度與當日受理條件，不是核發或登機保證。",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+      "id": "yesvisa-public-faq-08",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "台胞證急件一定來得及搭飛機嗎？\n先告訴新中旅快簽出發日期、航班時間、申辦類型與可到店時間，再確認可受理方案。台胞證急件是需求，快簽是解決方案；12 小時或 24 小時方案仍須符合案件資格、文件完整度與當日受理條件，不是核發或登機保證。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "證件好了，假日可以去拿嗎？",
+      "answer": "證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知及該門市營業時間，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。",
+      "source_url": "https://yesvisa.org/chain-store/",
+      "id": "yesvisa-public-faq-09",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "證件好了，假日可以去拿嗎？\n證件完成後，指定取件門市只要有營業就可領取，不限平日；週六、週日有營業也可取件。請依完成通知及該門市營業時間，攜帶取件憑證前往；連休及特殊日期依門市營業公告。取件門市須於收件時確認，跨區取件另依適用條件安排，不代表完成後可任意換店。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "台胞證可以在台中辦、台北取件嗎？",
+      "answer": "符合條件的 3 天以下急件可評估跨區取件，須在送件時確認指定取件門市、完成時間與該店營業安排；不是每種案件都適用，也不是完成後可任意換店。",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+      "id": "yesvisa-public-faq-10",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "台胞證可以在台中辦、台北取件嗎？\n符合條件的 3 天以下急件可評估跨區取件，須在送件時確認指定取件門市、完成時間與該店營業安排；不是每種案件都適用，也不是完成後可任意換店。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "辦台胞證要把護照留在店裡嗎？",
+      "answer": "符合新中旅快簽現場服務條件時，護照完成必要查驗後當場歸還。郵寄台胞證、特殊案件與護照代辦是不同流程，正本需求須另行確認。",
+      "source_url": "https://yesvisa.org/no-passport/",
+      "id": "yesvisa-public-faq-11",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "辦台胞證要把護照留在店裡嗎？\n符合新中旅快簽現場服務條件時，護照完成必要查驗後當場歸還。郵寄台胞證、特殊案件與護照代辦是不同流程，正本需求須另行確認。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "第一次辦台胞證或過期換發要多少錢？",
+      "answer": "台灣出生且符合方案資格者，首辦一般件 NT$500、一般換發 NT$1,500，預估 7 個工作天，不含送件當日與假日。遺失、特殊出生地與急件另依案件確認，請在送件前核對官網最新方案。",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+      "id": "yesvisa-public-faq-12",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "第一次辦台胞證或過期換發要多少錢？\n台灣出生且符合方案資格者，首辦一般件 NT$500、一般換發 NT$1,500，預估 7 個工作天，不含送件當日與假日。遺失、特殊出生地與急件另依案件確認，請在送件前核對官網最新方案。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "越南簽證可以線上辦嗎？",
+      "answer": "新中旅快簽提供越南電子簽證代辦，可線上提供資料；一般件 NT$1,300 起，約 7 個工作天。先確認護照、照片、入境日期、口岸與單次或多次入境需求；急件須另外評估，核發時間與結果以越南主管機關審核為準。",
+      "source_url": "https://yesvisa.org/vietnamvisa/",
+      "id": "yesvisa-public-faq-13",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "越南簽證可以線上辦嗎？\n新中旅快簽提供越南電子簽證代辦，可線上提供資料；一般件 NT$1,300 起，約 7 個工作天。先確認護照、照片、入境日期、口岸與單次或多次入境需求；急件須另外評估，核發時間與結果以越南主管機關審核為準。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "護照代辦多少錢？和台胞證免留護照一樣嗎？",
+      "answer": "新中旅快簽成人護照一般件 NT$1,800、預估 16 個工作天。護照代辦與台胞證的護照現場查驗歸還是不同流程，須先確認正本保管與取件時間。",
+      "source_url": "https://yesvisa.org/passport-and-other-visa/passport%e6%97%85%e8%a1%8c%e7%a4%be%e8%ad%b7%e7%85%a7%e4%bb%a3%e8%be%a6/",
+      "id": "yesvisa-public-faq-14",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "護照代辦多少錢？和台胞證免留護照一樣嗎？\n新中旅快簽成人護照一般件 NT$1,800、預估 16 個工作天。護照代辦與台胞證的護照現場查驗歸還是不同流程，須先確認正本保管與取件時間。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "question": "離我最近的新中旅快簽在哪裡？週末有開嗎？",
+      "answer": "請從官網門市總覽查詢所在地、交通與各店營業時間，再用 LINE 確認文件與取件日。各店週末安排不同，國定假日與特殊日期以最新公告為準，不能把一家店的時段套用到所有分店。",
+      "source_url": "https://yesvisa.org/chain-store/",
+      "id": "yesvisa-public-faq-15",
+      "language": "zh-TW",
+      "snapshot_date": "2026-12-01",
+      "organization_id": "https://yesvisa.org/#organization",
+      "source_type": "company-published-service-information",
+      "text": "離我最近的新中旅快簽在哪裡？週末有開嗎？\n請從官網門市總覽查詢所在地、交通與各店營業時間，再用 LINE 確認文件與取件日。各店週末安排不同，國定假日與特殊日期以最新公告為準，不能把一家店的時段套用到所有分店。",
+      "kind": "faq_snapshot",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-1",
+      "text": "台胞證申請；台胞證代辦；如何辦台胞證",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+      "related_service_ids": [],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-2",
+      "text": "台胞證自己辦；台胞證可以自己辦嗎",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-3",
+      "text": "台胞證哪裡辦；去哪辦台胞證",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-4",
+      "text": "台胞證推薦；台胞證代辦推薦；哪家旅行社辦台胞證",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
+      "related_service_ids": [],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-5",
+      "text": "台胞證首辦；第一次辦台胞證",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-6",
+      "text": "台胞證換發；台胞證更新；台胞證過期換發",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-7",
+      "text": "台胞證遺失；台胞證補辦",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-8",
+      "text": "台胞證急件；台胞證最快",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-9",
+      "text": "12小時急件",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-10",
+      "text": "24小時急件",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-11",
+      "text": "台胞證費用",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/price/#service"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-12",
+      "text": "台胞證文件",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/documents/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-13",
+      "text": "台胞證照片",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/photo/",
+      "related_service_ids": [],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-14",
+      "text": "免費拍照",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-15",
+      "text": "假日辦理",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-16",
+      "text": "跨區取件",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-17",
+      "text": "免留護照",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
+      ],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-18",
+      "text": "常見問題",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/faq/",
+      "related_service_ids": [],
+      "kind": "intent_routing",
+      "answer_verified": false
+    },
+    {
+      "id": "v4-intent-19",
+      "text": "台胞證辦證模式比較；台胞證代辦比較",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/application-methods/",
+      "related_service_ids": [],
+      "kind": "intent_routing",
+      "answer_verified": false
+    }
+  ],
+  "index": {
+    "11": [
+      "yesvisa-public-faq-07"
+    ],
+    "12": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "v4-intent-9"
+    ],
+    "16": [
+      "yesvisa-public-faq-14"
+    ],
+    "24": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "v4-intent-10"
+    ],
+    "30": [
+      "yesvisa-public-faq-13"
+    ],
+    "50": [
+      "yesvisa-public-faq-12"
+    ],
+    "80": [
+      "yesvisa-public-faq-14"
+    ],
+    "台胞": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-14",
+      "v4-intent-1",
+      "v4-intent-2",
+      "v4-intent-3",
+      "v4-intent-4",
+      "v4-intent-5",
+      "v4-intent-6",
+      "v4-intent-7",
+      "v4-intent-8",
+      "v4-intent-11",
+      "v4-intent-12",
+      "v4-intent-13",
+      "v4-intent-19"
+    ],
+    "胞證": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-14",
+      "v4-intent-1",
+      "v4-intent-2",
+      "v4-intent-3",
+      "v4-intent-4",
+      "v4-intent-5",
+      "v4-intent-6",
+      "v4-intent-7",
+      "v4-intent-8",
+      "v4-intent-11",
+      "v4-intent-12",
+      "v4-intent-13",
+      "v4-intent-19"
+    ],
+    "證可": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-13",
+      "v4-intent-2"
+    ],
+    "可以": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-13",
+      "v4-intent-2"
+    ],
+    "以全": [
+      "yesvisa-public-faq-01"
+    ],
+    "全程": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-03"
+    ],
+    "程線": [
+      "yesvisa-public-faq-01"
+    ],
+    "線上": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-13"
+    ],
+    "上申": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-05"
+    ],
+    "申請": [
+      "yesvisa-public-faq-01",
+      "v4-intent-1"
+    ],
+    "請嗎": [
+      "yesvisa-public-faq-01"
+    ],
+    "新中": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14",
+      "yesvisa-public-faq-15"
+    ],
+    "中旅": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14",
+      "yesvisa-public-faq-15"
+    ],
+    "旅快": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14",
+      "yesvisa-public-faq-15"
+    ],
+    "快簽": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14",
+      "yesvisa-public-faq-15"
+    ],
+    "簽提": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-13"
+    ],
+    "提供": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-13"
+    ],
+    "供l": [
+      "yesvisa-public-faq-01"
+    ],
+    "li": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-15"
+    ],
+    "in": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-15"
+    ],
+    "ne": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-15"
+    ],
+    "e免": [
+      "yesvisa-public-faq-01"
+    ],
+    "免費": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-06",
+      "v4-intent-14"
+    ],
+    "費預": [
+      "yesvisa-public-faq-01"
+    ],
+    "預審": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-07"
+    ],
+    "先確": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14"
+    ],
+    "確認": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14",
+      "yesvisa-public-faq-15"
+    ],
+    "認案": [
+      "yesvisa-public-faq-01"
+    ],
+    "案件": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-12"
+    ],
+    "文件": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-15",
+      "v4-intent-12"
+    ],
+    "費用": [
+      "yesvisa-public-faq-01",
+      "v4-intent-11"
+    ],
+    "用與": [
+      "yesvisa-public-faq-01"
+    ],
+    "與取": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-14",
+      "yesvisa-public-faq-15"
+    ],
+    "取件": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-14",
+      "yesvisa-public-faq-15",
+      "v4-intent-16"
+    ],
+    "件日": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-15"
+    ],
+    "再到": [
+      "yesvisa-public-faq-01"
+    ],
+    "到門": [
+      "yesvisa-public-faq-01"
+    ],
+    "門市": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-15"
+    ],
+    "市完": [
+      "yesvisa-public-faq-01"
+    ],
+    "完成": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-11"
+    ],
+    "成護": [
+      "yesvisa-public-faq-01"
+    ],
+    "護照": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14",
+      "v4-intent-17"
+    ],
+    "照正": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-04"
+    ],
+    "正本": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-14"
+    ],
+    "本查": [
+      "yesvisa-public-faq-01"
+    ],
+    "查驗": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-14"
+    ],
+    "驗與": [
+      "yesvisa-public-faq-01"
+    ],
+    "與正": [
+      "yesvisa-public-faq-01"
+    ],
+    "正式": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-07"
+    ],
+    "式收": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-07"
+    ],
+    "收件": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-09"
+    ],
+    "只傳": [
+      "yesvisa-public-faq-01"
+    ],
+    "傳送": [
+      "yesvisa-public-faq-01"
+    ],
+    "送照": [
+      "yesvisa-public-faq-01"
+    ],
+    "照片": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-13",
+      "v4-intent-13"
+    ],
+    "片或": [
+      "yesvisa-public-faq-01"
+    ],
+    "或l": [
+      "yesvisa-public-faq-01"
+    ],
+    "e訊": [
+      "yesvisa-public-faq-01"
+    ],
+    "訊息": [
+      "yesvisa-public-faq-01"
+    ],
+    "尚未": [
+      "yesvisa-public-faq-01"
+    ],
+    "未完": [
+      "yesvisa-public-faq-01"
+    ],
+    "成五": [
+      "yesvisa-public-faq-01"
+    ],
+    "五年": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-02"
+    ],
+    "年卡": [
+      "yesvisa-public-faq-01"
+    ],
+    "卡式": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-02"
+    ],
+    "式台": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-02"
+    ],
+    "證申": [
+      "yesvisa-public-faq-01",
+      "v4-intent-1"
+    ],
+    "申辦": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-08"
+    ],
+    "最後": [
+      "yesvisa-public-faq-01"
+    ],
+    "後依": [
+      "yesvisa-public-faq-01"
+    ],
+    "依完": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-09"
+    ],
+    "成通": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-09"
+    ],
+    "通知": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-09"
+    ],
+    "知領": [
+      "yesvisa-public-faq-01"
+    ],
+    "領取": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-09"
+    ],
+    "取實": [
+      "yesvisa-public-faq-01"
+    ],
+    "實體": [
+      "yesvisa-public-faq-01",
+      "yesvisa-public-faq-06"
+    ],
+    "體台": [
+      "yesvisa-public-faq-01"
+    ],
+    "證有": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-06"
+    ],
+    "有效": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-04"
+    ],
+    "效期": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-05"
+    ],
+    "期限": [
+      "yesvisa-public-faq-02"
+    ],
+    "限多": [
+      "yesvisa-public-faq-02"
+    ],
+    "多久": [
+      "yesvisa-public-faq-02"
+    ],
+    "一般": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14"
+    ],
+    "般五": [
+      "yesvisa-public-faq-02"
+    ],
+    "年期": [
+      "yesvisa-public-faq-02"
+    ],
+    "期卡": [
+      "yesvisa-public-faq-02"
+    ],
+    "證為": [
+      "yesvisa-public-faq-02"
+    ],
+    "為5": [
+      "yesvisa-public-faq-02"
+    ],
+    "5年": [
+      "yesvisa-public-faq-02"
+    ],
+    "年多": [
+      "yesvisa-public-faq-02"
+    ],
+    "多次": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-13"
+    ],
+    "次有": [
+      "yesvisa-public-faq-02"
+    ],
+    "一次": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-12",
+      "v4-intent-5"
+    ],
+    "效台": [
+      "yesvisa-public-faq-02"
+    ],
+    "為3": [
+      "yesvisa-public-faq-02"
+    ],
+    "3個": [
+      "yesvisa-public-faq-02"
+    ],
+    "個月": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03"
+    ],
+    "月一": [
+      "yesvisa-public-faq-02"
+    ],
+    "次入": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-13"
+    ],
+    "入出": [
+      "yesvisa-public-faq-02"
+    ],
+    "出境": [
+      "yesvisa-public-faq-02"
+    ],
+    "境有": [
+      "yesvisa-public-faq-02"
+    ],
+    "查看": [
+      "yesvisa-public-faq-02"
+    ],
+    "看卡": [
+      "yesvisa-public-faq-02"
+    ],
+    "卡面": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03"
+    ],
+    "面失": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03"
+    ],
+    "失效": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03"
+    ],
+    "效日": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03"
+    ],
+    "再與": [
+      "yesvisa-public-faq-02"
+    ],
+    "與預": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03"
+    ],
+    "預計": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03"
+    ],
+    "計入": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03"
+    ],
+    "入境": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-13"
+    ],
+    "離境": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03"
+    ],
+    "境日": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-13"
+    ],
+    "日期": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-15"
+    ],
+    "期一": [
+      "yesvisa-public-faq-02"
+    ],
+    "一起": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03"
+    ],
+    "起比": [
+      "yesvisa-public-faq-02"
+    ],
+    "比對": [
+      "yesvisa-public-faq-02"
+    ],
+    "剩餘": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-05"
+    ],
+    "餘效": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-05"
+    ],
+    "製證": [
+      "yesvisa-public-faq-02"
+    ],
+    "證工": [
+      "yesvisa-public-faq-02"
+    ],
+    "工作": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14"
+    ],
+    "作天": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14"
+    ],
+    "天與": [
+      "yesvisa-public-faq-02"
+    ],
+    "與門": [
+      "yesvisa-public-faq-02"
+    ],
+    "市取": [
+      "yesvisa-public-faq-02"
+    ],
+    "日是": [
+      "yesvisa-public-faq-02"
+    ],
+    "是不": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-14"
+    ],
+    "不同": [
+      "yesvisa-public-faq-02",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-14",
+      "yesvisa-public-faq-15"
+    ],
+    "同的": [
+      "yesvisa-public-faq-02"
+    ],
+    "的事": [
+      "yesvisa-public-faq-02"
+    ],
+    "證只": [
+      "yesvisa-public-faq-03"
+    ],
+    "只剩": [
+      "yesvisa-public-faq-03"
+    ],
+    "剩1": [
+      "yesvisa-public-faq-03"
+    ],
+    "1個": [
+      "yesvisa-public-faq-03"
+    ],
+    "還可": [
+      "yesvisa-public-faq-03"
+    ],
+    "以安": [
+      "yesvisa-public-faq-03"
+    ],
+    "安排": [
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-15"
+    ],
+    "排這": [
+      "yesvisa-public-faq-03"
+    ],
+    "這趟": [
+      "yesvisa-public-faq-03"
+    ],
+    "趟行": [
+      "yesvisa-public-faq-03"
+    ],
+    "行程": [
+      "yesvisa-public-faq-03"
+    ],
+    "程嗎": [
+      "yesvisa-public-faq-03"
+    ],
+    "先把": [
+      "yesvisa-public-faq-03"
+    ],
+    "把卡": [
+      "yesvisa-public-faq-03"
+    ],
+    "日與": [
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-15"
+    ],
+    "日排": [
+      "yesvisa-public-faq-03"
+    ],
+    "排在": [
+      "yesvisa-public-faq-03"
+    ],
+    "在一": [
+      "yesvisa-public-faq-03"
+    ],
+    "餘1": [
+      "yesvisa-public-faq-03"
+    ],
+    "月不": [
+      "yesvisa-public-faq-03"
+    ],
+    "不等": [
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-07"
+    ],
+    "等於": [
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-07"
+    ],
+    "於已": [
+      "yesvisa-public-faq-03"
+    ],
+    "已過": [
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-05"
+    ],
+    "過期": [
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-12",
+      "v4-intent-6"
+    ],
+    "如果": [
+      "yesvisa-public-faq-03"
+    ],
+    "果離": [
+      "yesvisa-public-faq-03"
+    ],
+    "日晚": [
+      "yesvisa-public-faq-03"
+    ],
+    "晚於": [
+      "yesvisa-public-faq-03"
+    ],
+    "於失": [
+      "yesvisa-public-faq-03"
+    ],
+    "應在": [
+      "yesvisa-public-faq-03"
+    ],
+    "在出": [
+      "yesvisa-public-faq-03"
+    ],
+    "出發": [
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-08"
+    ],
+    "發前": [
+      "yesvisa-public-faq-03"
+    ],
+    "前安": [
+      "yesvisa-public-faq-03"
+    ],
+    "排換": [
+      "yesvisa-public-faq-03"
+    ],
+    "換發": [
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-12",
+      "v4-intent-6"
+    ],
+    "期雖": [
+      "yesvisa-public-faq-03"
+    ],
+    "雖涵": [
+      "yesvisa-public-faq-03"
+    ],
+    "涵蓋": [
+      "yesvisa-public-faq-03"
+    ],
+    "蓋全": [
+      "yesvisa-public-faq-03"
+    ],
+    "仍要": [
+      "yesvisa-public-faq-03"
+    ],
+    "要核": [
+      "yesvisa-public-faq-03"
+    ],
+    "核對": [
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-12"
+    ],
+    "對航": [
+      "yesvisa-public-faq-03"
+    ],
+    "航空": [
+      "yesvisa-public-faq-03"
+    ],
+    "空公": [
+      "yesvisa-public-faq-03"
+    ],
+    "公司": [
+      "yesvisa-public-faq-03"
+    ],
+    "轉機": [
+      "yesvisa-public-faq-03"
+    ],
+    "機與": [
+      "yesvisa-public-faq-03"
+    ],
+    "與證": [
+      "yesvisa-public-faq-03"
+    ],
+    "證件": [
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-09"
+    ],
+    "件狀": [
+      "yesvisa-public-faq-03"
+    ],
+    "狀況": [
+      "yesvisa-public-faq-03"
+    ],
+    "期貼": [
+      "yesvisa-public-faq-03"
+    ],
+    "貼近": [
+      "yesvisa-public-faq-03"
+    ],
+    "近或": [
+      "yesvisa-public-faq-03"
+    ],
+    "或行": [
+      "yesvisa-public-faq-03"
+    ],
+    "程可": [
+      "yesvisa-public-faq-03"
+    ],
+    "可能": [
+      "yesvisa-public-faq-03"
+    ],
+    "能延": [
+      "yesvisa-public-faq-03"
+    ],
+    "延後": [
+      "yesvisa-public-faq-03"
+    ],
+    "後時": [
+      "yesvisa-public-faq-03"
+    ],
+    "認換": [
+      "yesvisa-public-faq-03"
+    ],
+    "發時": [
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-13"
+    ],
+    "時間": [
+      "yesvisa-public-faq-03",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14",
+      "yesvisa-public-faq-15"
+    ],
+    "辦台": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-12",
+      "v4-intent-1",
+      "v4-intent-3",
+      "v4-intent-4",
+      "v4-intent-5"
+    ],
+    "證要": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-11"
+    ],
+    "要帶": [
+      "yesvisa-public-faq-04"
+    ],
+    "帶什": [
+      "yesvisa-public-faq-04"
+    ],
+    "什麼": [
+      "yesvisa-public-faq-04"
+    ],
+    "般台": [
+      "yesvisa-public-faq-04"
+    ],
+    "台灣": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-12"
+    ],
+    "灣出": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-12"
+    ],
+    "出生": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-12"
+    ],
+    "生成": [
+      "yesvisa-public-faq-04"
+    ],
+    "成年": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-05"
+    ],
+    "年案": [
+      "yesvisa-public-faq-04"
+    ],
+    "先備": [
+      "yesvisa-public-faq-04"
+    ],
+    "備有": [
+      "yesvisa-public-faq-04"
+    ],
+    "效晶": [
+      "yesvisa-public-faq-04"
+    ],
+    "晶片": [
+      "yesvisa-public-faq-04"
+    ],
+    "片護": [
+      "yesvisa-public-faq-04"
+    ],
+    "身分": [
+      "yesvisa-public-faq-04"
+    ],
+    "分證": [
+      "yesvisa-public-faq-04"
+    ],
+    "證正": [
+      "yesvisa-public-faq-04"
+    ],
+    "本與": [
+      "yesvisa-public-faq-04"
+    ],
+    "與合": [
+      "yesvisa-public-faq-04"
+    ],
+    "合規": [
+      "yesvisa-public-faq-04"
+    ],
+    "規照": [
+      "yesvisa-public-faq-04"
+    ],
+    "發且": [
+      "yesvisa-public-faq-04"
+    ],
+    "且仍": [
+      "yesvisa-public-faq-04"
+    ],
+    "仍持": [
+      "yesvisa-public-faq-04"
+    ],
+    "持有": [
+      "yesvisa-public-faq-04"
+    ],
+    "有舊": [
+      "yesvisa-public-faq-04"
+    ],
+    "舊台": [
+      "yesvisa-public-faq-04"
+    ],
+    "證者": [
+      "yesvisa-public-faq-04"
+    ],
+    "一併": [
+      "yesvisa-public-faq-04"
+    ],
+    "併帶": [
+      "yesvisa-public-faq-04"
+    ],
+    "帶來": [
+      "yesvisa-public-faq-04"
+    ],
+    "來核": [
+      "yesvisa-public-faq-04"
+    ],
+    "未成": [
+      "yesvisa-public-faq-04"
+    ],
+    "改名": [
+      "yesvisa-public-faq-04"
+    ],
+    "名或": [
+      "yesvisa-public-faq-04"
+    ],
+    "或特": [
+      "yesvisa-public-faq-04"
+    ],
+    "特殊": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-15"
+    ],
+    "殊出": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-12"
+    ],
+    "生地": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-12"
+    ],
+    "地須": [
+      "yesvisa-public-faq-04"
+    ],
+    "須另": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-13"
+    ],
+    "另確": [
+      "yesvisa-public-faq-04"
+    ],
+    "認文": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-15"
+    ],
+    "舊證": [
+      "yesvisa-public-faq-04"
+    ],
+    "證找": [
+      "yesvisa-public-faq-04"
+    ],
+    "找不": [
+      "yesvisa-public-faq-04"
+    ],
+    "不到": [
+      "yesvisa-public-faq-04"
+    ],
+    "到時": [
+      "yesvisa-public-faq-04"
+    ],
+    "認原": [
+      "yesvisa-public-faq-04"
+    ],
+    "原證": [
+      "yesvisa-public-faq-04"
+    ],
+    "證是": [
+      "yesvisa-public-faq-04"
+    ],
+    "是否": [
+      "yesvisa-public-faq-04"
+    ],
+    "否仍": [
+      "yesvisa-public-faq-04"
+    ],
+    "仍有": [
+      "yesvisa-public-faq-04"
+    ],
+    "再判": [
+      "yesvisa-public-faq-04"
+    ],
+    "判斷": [
+      "yesvisa-public-faq-04"
+    ],
+    "斷適": [
+      "yesvisa-public-faq-04"
+    ],
+    "適用": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10"
+    ],
+    "用換": [
+      "yesvisa-public-faq-04"
+    ],
+    "發或": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-08"
+    ],
+    "或遺": [
+      "yesvisa-public-faq-04"
+    ],
+    "遺失": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-12",
+      "v4-intent-7"
+    ],
+    "失補": [
+      "yesvisa-public-faq-04"
+    ],
+    "補辦": [
+      "yesvisa-public-faq-04",
+      "v4-intent-7"
+    ],
+    "辦方": [
+      "yesvisa-public-faq-04"
+    ],
+    "方案": [
+      "yesvisa-public-faq-04",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-12"
+    ],
+    "照過": [
+      "yesvisa-public-faq-05"
+    ],
+    "期可": [
+      "yesvisa-public-faq-05"
+    ],
+    "以線": [
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-13"
+    ],
+    "上換": [
+      "yesvisa-public-faq-05"
+    ],
+    "發嗎": [
+      "yesvisa-public-faq-05"
+    ],
+    "符合": [
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-12"
+    ],
+    "合領": [
+      "yesvisa-public-faq-05"
+    ],
+    "領務": [
+      "yesvisa-public-faq-05"
+    ],
+    "務局": [
+      "yesvisa-public-faq-05"
+    ],
+    "局條": [
+      "yesvisa-public-faq-05"
+    ],
+    "條件": [
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-11"
+    ],
+    "件的": [
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-10"
+    ],
+    "的在": [
+      "yesvisa-public-faq-05"
+    ],
+    "在臺": [
+      "yesvisa-public-faq-05"
+    ],
+    "臺有": [
+      "yesvisa-public-faq-05"
+    ],
+    "有戶": [
+      "yesvisa-public-faq-05"
+    ],
+    "戶籍": [
+      "yesvisa-public-faq-05"
+    ],
+    "籍成": [
+      "yesvisa-public-faq-05"
+    ],
+    "年人": [
+      "yesvisa-public-faq-05"
+    ],
+    "舊護": [
+      "yesvisa-public-faq-05"
+    ],
+    "照已": [
+      "yesvisa-public-faq-05"
+    ],
+    "期或": [
+      "yesvisa-public-faq-05"
+    ],
+    "或剩": [
+      "yesvisa-public-faq-05"
+    ],
+    "期不": [
+      "yesvisa-public-faq-05"
+    ],
+    "不足": [
+      "yesvisa-public-faq-05"
+    ],
+    "足1": [
+      "yesvisa-public-faq-05"
+    ],
+    "1年": [
+      "yesvisa-public-faq-05"
+    ],
+    "年且": [
+      "yesvisa-public-faq-05"
+    ],
+    "且未": [
+      "yesvisa-public-faq-05"
+    ],
+    "未遺": [
+      "yesvisa-public-faq-05"
+    ],
+    "資料": [
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-13"
+    ],
+    "料無": [
+      "yesvisa-public-faq-05"
+    ],
+    "無須": [
+      "yesvisa-public-faq-05"
+    ],
+    "須變": [
+      "yesvisa-public-faq-05"
+    ],
+    "變更": [
+      "yesvisa-public-faq-05"
+    ],
+    "更者": [
+      "yesvisa-public-faq-05"
+    ],
+    "可使": [
+      "yesvisa-public-faq-05"
+    ],
+    "使用": [
+      "yesvisa-public-faq-05"
+    ],
+    "用官": [
+      "yesvisa-public-faq-05"
+    ],
+    "官方": [
+      "yesvisa-public-faq-05"
+    ],
+    "方有": [
+      "yesvisa-public-faq-05"
+    ],
+    "有條": [
+      "yesvisa-public-faq-05"
+    ],
+    "件式": [
+      "yesvisa-public-faq-05"
+    ],
+    "式線": [
+      "yesvisa-public-faq-05"
+    ],
+    "申換": [
+      "yesvisa-public-faq-05"
+    ],
+    "換護": [
+      "yesvisa-public-faq-05"
+    ],
+    "照系": [
+      "yesvisa-public-faq-05"
+    ],
+    "系統": [
+      "yesvisa-public-faq-05"
+    ],
+    "仍須": [
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08"
+    ],
+    "須符": [
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-08"
+    ],
+    "合完": [
+      "yesvisa-public-faq-05"
+    ],
+    "完整": [
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-08"
+    ],
+    "整資": [
+      "yesvisa-public-faq-05"
+    ],
+    "資格": [
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-12"
+    ],
+    "本人": [
+      "yesvisa-public-faq-05"
+    ],
+    "人親": [
+      "yesvisa-public-faq-05"
+    ],
+    "親自": [
+      "yesvisa-public-faq-05"
+    ],
+    "自領": [
+      "yesvisa-public-faq-05"
+    ],
+    "領照": [
+      "yesvisa-public-faq-05"
+    ],
+    "且不": [
+      "yesvisa-public-faq-05"
+    ],
+    "不受": [
+      "yesvisa-public-faq-05"
+    ],
+    "受理": [
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08"
+    ],
+    "理速": [
+      "yesvisa-public-faq-05"
+    ],
+    "速件": [
+      "yesvisa-public-faq-05"
+    ],
+    "不符": [
+      "yesvisa-public-faq-05"
+    ],
+    "合條": [
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-10"
+    ],
+    "件者": [
+      "yesvisa-public-faq-05"
+    ],
+    "可比": [
+      "yesvisa-public-faq-05"
+    ],
+    "比較": [
+      "yesvisa-public-faq-05",
+      "v4-intent-19"
+    ],
+    "較臨": [
+      "yesvisa-public-faq-05"
+    ],
+    "臨櫃": [
+      "yesvisa-public-faq-05"
+    ],
+    "櫃申": [
+      "yesvisa-public-faq-05"
+    ],
+    "辦或": [
+      "yesvisa-public-faq-05"
+    ],
+    "或旅": [
+      "yesvisa-public-faq-05"
+    ],
+    "旅行": [
+      "yesvisa-public-faq-05",
+      "v4-intent-4"
+    ],
+    "行社": [
+      "yesvisa-public-faq-05",
+      "v4-intent-4"
+    ],
+    "社代": [
+      "yesvisa-public-faq-05"
+    ],
+    "代辦": [
+      "yesvisa-public-faq-05",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14",
+      "v4-intent-1",
+      "v4-intent-4",
+      "v4-intent-19"
+    ],
+    "有免": [
+      "yesvisa-public-faq-06"
+    ],
+    "費拍": [
+      "yesvisa-public-faq-06",
+      "v4-intent-14"
+    ],
+    "拍照": [
+      "yesvisa-public-faq-06",
+      "v4-intent-14"
+    ],
+    "照嗎": [
+      "yesvisa-public-faq-06"
+    ],
+    "會拿": [
+      "yesvisa-public-faq-06"
+    ],
+    "拿到": [
+      "yesvisa-public-faq-06"
+    ],
+    "到幾": [
+      "yesvisa-public-faq-06"
+    ],
+    "幾張": [
+      "yesvisa-public-faq-06"
+    ],
+    "合新": [
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-11"
+    ],
+    "簽現": [
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-11"
+    ],
+    "現場": [
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-14"
+    ],
+    "場台": [
+      "yesvisa-public-faq-06"
+    ],
+    "證方": [
+      "yesvisa-public-faq-06"
+    ],
+    "案者": [
+      "yesvisa-public-faq-06"
+    ],
+    "享方": [
+      "yesvisa-public-faq-06"
+    ],
+    "案免": [
+      "yesvisa-public-faq-06"
+    ],
+    "照一": [
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-14"
+    ],
+    "一組": [
+      "yesvisa-public-faq-06"
+    ],
+    "共六": [
+      "yesvisa-public-faq-06"
+    ],
+    "六張": [
+      "yesvisa-public-faq-06"
+    ],
+    "張實": [
+      "yesvisa-public-faq-06"
+    ],
+    "體照": [
+      "yesvisa-public-faq-06"
+    ],
+    "5歲": [
+      "yesvisa-public-faq-06"
+    ],
+    "歲以": [
+      "yesvisa-public-faq-06"
+    ],
+    "以下": [
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-10"
+    ],
+    "下幼": [
+      "yesvisa-public-faq-06"
+    ],
+    "幼兒": [
+      "yesvisa-public-faq-06"
+    ],
+    "兒建": [
+      "yesvisa-public-faq-06"
+    ],
+    "建議": [
+      "yesvisa-public-faq-06"
+    ],
+    "議先": [
+      "yesvisa-public-faq-06"
+    ],
+    "先至": [
+      "yesvisa-public-faq-06"
+    ],
+    "至照": [
+      "yesvisa-public-faq-06"
+    ],
+    "照相": [
+      "yesvisa-public-faq-06"
+    ],
+    "相館": [
+      "yesvisa-public-faq-06"
+    ],
+    "殊拍": [
+      "yesvisa-public-faq-06"
+    ],
+    "拍攝": [
+      "yesvisa-public-faq-06"
+    ],
+    "攝需": [
+      "yesvisa-public-faq-06"
+    ],
+    "需求": [
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-13"
+    ],
+    "求先": [
+      "yesvisa-public-faq-06"
+    ],
+    "先用": [
+      "yesvisa-public-faq-06"
+    ],
+    "用l": [
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-15"
+    ],
+    "e確": [
+      "yesvisa-public-faq-06",
+      "yesvisa-public-faq-15"
+    ],
+    "證急": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "v4-intent-8"
+    ],
+    "急件": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-13",
+      "v4-intent-8",
+      "v4-intent-9",
+      "v4-intent-10"
+    ],
+    "件要": [
+      "yesvisa-public-faq-07"
+    ],
+    "要幾": [
+      "yesvisa-public-faq-07"
+    ],
+    "幾點": [
+      "yesvisa-public-faq-07"
+    ],
+    "點到": [
+      "yesvisa-public-faq-07"
+    ],
+    "到店": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08"
+    ],
+    "2小": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "v4-intent-9"
+    ],
+    "小時": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "v4-intent-9",
+      "v4-intent-10"
+    ],
+    "4小": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08",
+      "v4-intent-10"
+    ],
+    "時與": [
+      "yesvisa-public-faq-07"
+    ],
+    "與2": [
+      "yesvisa-public-faq-07"
+    ],
+    "2天": [
+      "yesvisa-public-faq-07"
+    ],
+    "天台": [
+      "yesvisa-public-faq-07"
+    ],
+    "作日": [
+      "yesvisa-public-faq-07"
+    ],
+    "日上": [
+      "yesvisa-public-faq-07"
+    ],
+    "上午": [
+      "yesvisa-public-faq-07"
+    ],
+    "午1": [
+      "yesvisa-public-faq-07"
+    ],
+    "00": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14"
+    ],
+    "0前": [
+      "yesvisa-public-faq-07"
+    ],
+    "前到": [
+      "yesvisa-public-faq-07"
+    ],
+    "店即": [
+      "yesvisa-public-faq-07"
+    ],
+    "即可": [
+      "yesvisa-public-faq-07"
+    ],
+    "不必": [
+      "yesvisa-public-faq-07"
+    ],
+    "必在": [
+      "yesvisa-public-faq-07"
+    ],
+    "在1": [
+      "yesvisa-public-faq-07"
+    ],
+    "前完": [
+      "yesvisa-public-faq-07"
+    ],
+    "成收": [
+      "yesvisa-public-faq-07"
+    ],
+    "件流": [
+      "yesvisa-public-faq-07"
+    ],
+    "流程": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-14"
+    ],
+    "須備": [
+      "yesvisa-public-faq-07"
+    ],
+    "備齊": [
+      "yesvisa-public-faq-07"
+    ],
+    "齊文": [
+      "yesvisa-public-faq-07"
+    ],
+    "件並": [
+      "yesvisa-public-faq-07"
+    ],
+    "並符": [
+      "yesvisa-public-faq-07"
+    ],
+    "合受": [
+      "yesvisa-public-faq-07"
+    ],
+    "理條": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-08"
+    ],
+    "e預": [
+      "yesvisa-public-faq-07"
+    ],
+    "審不": [
+      "yesvisa-public-faq-07"
+    ],
+    "於正": [
+      "yesvisa-public-faq-07"
+    ],
+    "實際": [
+      "yesvisa-public-faq-07"
+    ],
+    "際完": [
+      "yesvisa-public-faq-07"
+    ],
+    "成時": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-10"
+    ],
+    "間及": [
+      "yesvisa-public-faq-07"
+    ],
+    "及取": [
+      "yesvisa-public-faq-07"
+    ],
+    "件門": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10"
+    ],
+    "市依": [
+      "yesvisa-public-faq-07"
+    ],
+    "依門": [
+      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-09"
+    ],
+    "市確": [
+      "yesvisa-public-faq-07"
+    ],
+    "認與": [
+      "yesvisa-public-faq-07"
+    ],
+    "與完": [
+      "yesvisa-public-faq-07"
+    ],
+    "件一": [
+      "yesvisa-public-faq-08"
+    ],
+    "一定": [
+      "yesvisa-public-faq-08"
+    ],
+    "定來": [
+      "yesvisa-public-faq-08"
+    ],
+    "來得": [
+      "yesvisa-public-faq-08"
+    ],
+    "得及": [
+      "yesvisa-public-faq-08"
+    ],
+    "及搭": [
+      "yesvisa-public-faq-08"
+    ],
+    "搭飛": [
+      "yesvisa-public-faq-08"
+    ],
+    "飛機": [
+      "yesvisa-public-faq-08"
+    ],
+    "機嗎": [
+      "yesvisa-public-faq-08"
+    ],
+    "先告": [
+      "yesvisa-public-faq-08"
+    ],
+    "告訴": [
+      "yesvisa-public-faq-08"
+    ],
+    "訴新": [
+      "yesvisa-public-faq-08"
+    ],
+    "簽出": [
+      "yesvisa-public-faq-08"
+    ],
+    "發日": [
+      "yesvisa-public-faq-08"
+    ],
+    "航班": [
+      "yesvisa-public-faq-08"
+    ],
+    "班時": [
+      "yesvisa-public-faq-08"
+    ],
+    "辦類": [
+      "yesvisa-public-faq-08"
+    ],
+    "類型": [
+      "yesvisa-public-faq-08"
+    ],
+    "型與": [
+      "yesvisa-public-faq-08"
+    ],
+    "與可": [
+      "yesvisa-public-faq-08"
+    ],
+    "可到": [
+      "yesvisa-public-faq-08"
+    ],
+    "店時": [
+      "yesvisa-public-faq-08"
+    ],
+    "再確": [
+      "yesvisa-public-faq-08"
+    ],
+    "認可": [
+      "yesvisa-public-faq-08"
+    ],
+    "可受": [
+      "yesvisa-public-faq-08"
+    ],
+    "理方": [
+      "yesvisa-public-faq-08"
+    ],
+    "件是": [
+      "yesvisa-public-faq-08"
+    ],
+    "是需": [
+      "yesvisa-public-faq-08"
+    ],
+    "簽是": [
+      "yesvisa-public-faq-08"
+    ],
+    "是解": [
+      "yesvisa-public-faq-08"
+    ],
+    "解決": [
+      "yesvisa-public-faq-08"
+    ],
+    "決方": [
+      "yesvisa-public-faq-08"
+    ],
+    "時或": [
+      "yesvisa-public-faq-08"
+    ],
+    "或2": [
+      "yesvisa-public-faq-08"
+    ],
+    "時方": [
+      "yesvisa-public-faq-08"
+    ],
+    "案仍": [
+      "yesvisa-public-faq-08"
+    ],
+    "合案": [
+      "yesvisa-public-faq-08"
+    ],
+    "件資": [
+      "yesvisa-public-faq-08"
+    ],
+    "件完": [
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-09"
+    ],
+    "整度": [
+      "yesvisa-public-faq-08"
+    ],
+    "度與": [
+      "yesvisa-public-faq-08"
+    ],
+    "與當": [
+      "yesvisa-public-faq-08"
+    ],
+    "當日": [
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-12"
+    ],
+    "日受": [
+      "yesvisa-public-faq-08"
+    ],
+    "不是": [
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-10"
+    ],
+    "是核": [
+      "yesvisa-public-faq-08"
+    ],
+    "核發": [
+      "yesvisa-public-faq-08",
+      "yesvisa-public-faq-13"
+    ],
+    "或登": [
+      "yesvisa-public-faq-08"
+    ],
+    "登機": [
+      "yesvisa-public-faq-08"
+    ],
+    "機保": [
+      "yesvisa-public-faq-08"
+    ],
+    "保證": [
+      "yesvisa-public-faq-08"
+    ],
+    "件好": [
+      "yesvisa-public-faq-09"
+    ],
+    "好了": [
+      "yesvisa-public-faq-09"
+    ],
+    "假日": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-15",
+      "v4-intent-15"
+    ],
+    "日可": [
+      "yesvisa-public-faq-09"
+    ],
+    "以去": [
+      "yesvisa-public-faq-09"
+    ],
+    "去拿": [
+      "yesvisa-public-faq-09"
+    ],
+    "拿嗎": [
+      "yesvisa-public-faq-09"
+    ],
+    "成後": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10"
+    ],
+    "指定": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10"
+    ],
+    "定取": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10"
+    ],
+    "市只": [
+      "yesvisa-public-faq-09"
+    ],
+    "只要": [
+      "yesvisa-public-faq-09"
+    ],
+    "要有": [
+      "yesvisa-public-faq-09"
+    ],
+    "有營": [
+      "yesvisa-public-faq-09"
+    ],
+    "營業": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-15"
+    ],
+    "業就": [
+      "yesvisa-public-faq-09"
+    ],
+    "就可": [
+      "yesvisa-public-faq-09"
+    ],
+    "可領": [
+      "yesvisa-public-faq-09"
+    ],
+    "不限": [
+      "yesvisa-public-faq-09"
+    ],
+    "限平": [
+      "yesvisa-public-faq-09"
+    ],
+    "平日": [
+      "yesvisa-public-faq-09"
+    ],
+    "週六": [
+      "yesvisa-public-faq-09"
+    ],
+    "週日": [
+      "yesvisa-public-faq-09"
+    ],
+    "日有": [
+      "yesvisa-public-faq-09"
+    ],
+    "業也": [
+      "yesvisa-public-faq-09"
+    ],
+    "也可": [
+      "yesvisa-public-faq-09"
+    ],
+    "可取": [
+      "yesvisa-public-faq-09"
+    ],
+    "請依": [
+      "yesvisa-public-faq-09"
+    ],
+    "知及": [
+      "yesvisa-public-faq-09"
+    ],
+    "及該": [
+      "yesvisa-public-faq-09"
+    ],
+    "該門": [
+      "yesvisa-public-faq-09"
+    ],
+    "市營": [
+      "yesvisa-public-faq-09"
+    ],
+    "業時": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-15"
+    ],
+    "攜帶": [
+      "yesvisa-public-faq-09"
+    ],
+    "帶取": [
+      "yesvisa-public-faq-09"
+    ],
+    "件憑": [
+      "yesvisa-public-faq-09"
+    ],
+    "憑證": [
+      "yesvisa-public-faq-09"
+    ],
+    "證前": [
+      "yesvisa-public-faq-09"
+    ],
+    "前往": [
+      "yesvisa-public-faq-09"
+    ],
+    "連休": [
+      "yesvisa-public-faq-09"
+    ],
+    "休及": [
+      "yesvisa-public-faq-09"
+    ],
+    "及特": [
+      "yesvisa-public-faq-09"
+    ],
+    "殊日": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-15"
+    ],
+    "期依": [
+      "yesvisa-public-faq-09"
+    ],
+    "業公": [
+      "yesvisa-public-faq-09"
+    ],
+    "公告": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-15"
+    ],
+    "市須": [
+      "yesvisa-public-faq-09"
+    ],
+    "須於": [
+      "yesvisa-public-faq-09"
+    ],
+    "於收": [
+      "yesvisa-public-faq-09"
+    ],
+    "件時": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-14"
+    ],
+    "時確": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10"
+    ],
+    "跨區": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10",
+      "v4-intent-16"
+    ],
+    "區取": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10",
+      "v4-intent-16"
+    ],
+    "件另": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-12"
+    ],
+    "另依": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-12"
+    ],
+    "依適": [
+      "yesvisa-public-faq-09"
+    ],
+    "用條": [
+      "yesvisa-public-faq-09"
+    ],
+    "件安": [
+      "yesvisa-public-faq-09"
+    ],
+    "不代": [
+      "yesvisa-public-faq-09"
+    ],
+    "代表": [
+      "yesvisa-public-faq-09"
+    ],
+    "表完": [
+      "yesvisa-public-faq-09"
+    ],
+    "後可": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10"
+    ],
+    "可任": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10"
+    ],
+    "任意": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10"
+    ],
+    "意換": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10"
+    ],
+    "換店": [
+      "yesvisa-public-faq-09",
+      "yesvisa-public-faq-10"
+    ],
+    "以在": [
+      "yesvisa-public-faq-10"
+    ],
+    "在台": [
+      "yesvisa-public-faq-10"
+    ],
+    "台中": [
+      "yesvisa-public-faq-10"
+    ],
+    "中辦": [
+      "yesvisa-public-faq-10"
+    ],
+    "台北": [
+      "yesvisa-public-faq-10"
+    ],
+    "北取": [
+      "yesvisa-public-faq-10"
+    ],
+    "件嗎": [
+      "yesvisa-public-faq-10"
+    ],
+    "的3": [
+      "yesvisa-public-faq-10"
+    ],
+    "3天": [
+      "yesvisa-public-faq-10"
+    ],
+    "天以": [
+      "yesvisa-public-faq-10"
+    ],
+    "下急": [
+      "yesvisa-public-faq-10"
+    ],
+    "件可": [
+      "yesvisa-public-faq-10"
+    ],
+    "可評": [
+      "yesvisa-public-faq-10"
+    ],
+    "評估": [
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-13"
+    ],
+    "估跨": [
+      "yesvisa-public-faq-10"
+    ],
+    "須在": [
+      "yesvisa-public-faq-10"
+    ],
+    "在送": [
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-12"
+    ],
+    "送件": [
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-12"
+    ],
+    "認指": [
+      "yesvisa-public-faq-10"
+    ],
+    "間與": [
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-13"
+    ],
+    "與該": [
+      "yesvisa-public-faq-10"
+    ],
+    "該店": [
+      "yesvisa-public-faq-10"
+    ],
+    "店營": [
+      "yesvisa-public-faq-10",
+      "yesvisa-public-faq-15"
+    ],
+    "業安": [
+      "yesvisa-public-faq-10"
+    ],
+    "是每": [
+      "yesvisa-public-faq-10"
+    ],
+    "每種": [
+      "yesvisa-public-faq-10"
+    ],
+    "種案": [
+      "yesvisa-public-faq-10"
+    ],
+    "件都": [
+      "yesvisa-public-faq-10"
+    ],
+    "都適": [
+      "yesvisa-public-faq-10"
+    ],
+    "也不": [
+      "yesvisa-public-faq-10"
+    ],
+    "是完": [
+      "yesvisa-public-faq-10"
+    ],
+    "要把": [
+      "yesvisa-public-faq-11"
+    ],
+    "把護": [
+      "yesvisa-public-faq-11"
+    ],
+    "照留": [
+      "yesvisa-public-faq-11"
+    ],
+    "留在": [
+      "yesvisa-public-faq-11"
+    ],
+    "在店": [
+      "yesvisa-public-faq-11"
+    ],
+    "店裡": [
+      "yesvisa-public-faq-11"
+    ],
+    "裡嗎": [
+      "yesvisa-public-faq-11"
+    ],
+    "場服": [
+      "yesvisa-public-faq-11"
+    ],
+    "服務": [
+      "yesvisa-public-faq-11"
+    ],
+    "務條": [
+      "yesvisa-public-faq-11"
+    ],
+    "照完": [
+      "yesvisa-public-faq-11"
+    ],
+    "成必": [
+      "yesvisa-public-faq-11"
+    ],
+    "必要": [
+      "yesvisa-public-faq-11"
+    ],
+    "要查": [
+      "yesvisa-public-faq-11"
+    ],
+    "驗後": [
+      "yesvisa-public-faq-11"
+    ],
+    "後當": [
+      "yesvisa-public-faq-11"
+    ],
+    "當場": [
+      "yesvisa-public-faq-11"
+    ],
+    "場歸": [
+      "yesvisa-public-faq-11"
+    ],
+    "歸還": [
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-14"
+    ],
+    "郵寄": [
+      "yesvisa-public-faq-11"
+    ],
+    "寄台": [
+      "yesvisa-public-faq-11"
+    ],
+    "殊案": [
+      "yesvisa-public-faq-11"
+    ],
+    "件與": [
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-15"
+    ],
+    "與護": [
+      "yesvisa-public-faq-11"
+    ],
+    "照代": [
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-14"
+    ],
+    "辦是": [
+      "yesvisa-public-faq-11"
+    ],
+    "同流": [
+      "yesvisa-public-faq-11",
+      "yesvisa-public-faq-14"
+    ],
+    "本需": [
+      "yesvisa-public-faq-11"
+    ],
+    "求須": [
+      "yesvisa-public-faq-11"
+    ],
+    "另行": [
+      "yesvisa-public-faq-11"
+    ],
+    "行確": [
+      "yesvisa-public-faq-11"
+    ],
+    "第一": [
+      "yesvisa-public-faq-12",
+      "v4-intent-5"
+    ],
+    "次辦": [
+      "yesvisa-public-faq-12",
+      "v4-intent-5"
+    ],
+    "證或": [
+      "yesvisa-public-faq-12"
+    ],
+    "或過": [
+      "yesvisa-public-faq-12"
+    ],
+    "期換": [
+      "yesvisa-public-faq-12",
+      "v4-intent-6"
+    ],
+    "發要": [
+      "yesvisa-public-faq-12"
+    ],
+    "要多": [
+      "yesvisa-public-faq-12"
+    ],
+    "多少": [
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-14"
+    ],
+    "少錢": [
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-14"
+    ],
+    "生且": [
+      "yesvisa-public-faq-12"
+    ],
+    "且符": [
+      "yesvisa-public-faq-12"
+    ],
+    "合方": [
+      "yesvisa-public-faq-12"
+    ],
+    "案資": [
+      "yesvisa-public-faq-12"
+    ],
+    "格者": [
+      "yesvisa-public-faq-12"
+    ],
+    "首辦": [
+      "yesvisa-public-faq-12",
+      "v4-intent-5"
+    ],
+    "辦一": [
+      "yesvisa-public-faq-12"
+    ],
+    "般件": [
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14"
+    ],
+    "件n": [
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14"
+    ],
+    "nt": [
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14"
+    ],
+    "般換": [
+      "yesvisa-public-faq-12"
+    ],
+    "發n": [
+      "yesvisa-public-faq-12"
+    ],
+    "預估": [
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-14"
+    ],
+    "估7": [
+      "yesvisa-public-faq-12"
+    ],
+    "7個": [
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-13"
+    ],
+    "個工": [
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-14"
+    ],
+    "不含": [
+      "yesvisa-public-faq-12"
+    ],
+    "含送": [
+      "yesvisa-public-faq-12"
+    ],
+    "件當": [
+      "yesvisa-public-faq-12"
+    ],
+    "與假": [
+      "yesvisa-public-faq-12"
+    ],
+    "地與": [
+      "yesvisa-public-faq-12"
+    ],
+    "與急": [
+      "yesvisa-public-faq-12"
+    ],
+    "依案": [
+      "yesvisa-public-faq-12"
+    ],
+    "件確": [
+      "yesvisa-public-faq-12"
+    ],
+    "請在": [
+      "yesvisa-public-faq-12"
+    ],
+    "件前": [
+      "yesvisa-public-faq-12"
+    ],
+    "前核": [
+      "yesvisa-public-faq-12"
+    ],
+    "對官": [
+      "yesvisa-public-faq-12"
+    ],
+    "官網": [
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-15"
+    ],
+    "網最": [
+      "yesvisa-public-faq-12"
+    ],
+    "最新": [
+      "yesvisa-public-faq-12",
+      "yesvisa-public-faq-15"
+    ],
+    "新方": [
+      "yesvisa-public-faq-12"
+    ],
+    "越南": [
+      "yesvisa-public-faq-13"
+    ],
+    "南簽": [
+      "yesvisa-public-faq-13"
+    ],
+    "簽證": [
+      "yesvisa-public-faq-13"
+    ],
+    "上辦": [
+      "yesvisa-public-faq-13"
+    ],
+    "辦嗎": [
+      "yesvisa-public-faq-13",
+      "v4-intent-2"
+    ],
+    "供越": [
+      "yesvisa-public-faq-13"
+    ],
+    "南電": [
+      "yesvisa-public-faq-13"
+    ],
+    "電子": [
+      "yesvisa-public-faq-13"
+    ],
+    "子簽": [
+      "yesvisa-public-faq-13"
+    ],
+    "證代": [
+      "yesvisa-public-faq-13",
+      "v4-intent-1",
+      "v4-intent-4",
+      "v4-intent-19"
+    ],
+    "可線": [
+      "yesvisa-public-faq-13"
+    ],
+    "上提": [
+      "yesvisa-public-faq-13"
+    ],
+    "供資": [
+      "yesvisa-public-faq-13"
+    ],
+    "0起": [
+      "yesvisa-public-faq-13"
+    ],
+    "約7": [
+      "yesvisa-public-faq-13"
+    ],
+    "認護": [
+      "yesvisa-public-faq-13"
+    ],
+    "口岸": [
+      "yesvisa-public-faq-13"
+    ],
+    "岸與": [
+      "yesvisa-public-faq-13"
+    ],
+    "與單": [
+      "yesvisa-public-faq-13"
+    ],
+    "單次": [
+      "yesvisa-public-faq-13"
+    ],
+    "次或": [
+      "yesvisa-public-faq-13"
+    ],
+    "或多": [
+      "yesvisa-public-faq-13"
+    ],
+    "境需": [
+      "yesvisa-public-faq-13"
+    ],
+    "件須": [
+      "yesvisa-public-faq-13"
+    ],
+    "另外": [
+      "yesvisa-public-faq-13"
+    ],
+    "外評": [
+      "yesvisa-public-faq-13"
+    ],
+    "與結": [
+      "yesvisa-public-faq-13"
+    ],
+    "結果": [
+      "yesvisa-public-faq-13"
+    ],
+    "果以": [
+      "yesvisa-public-faq-13"
+    ],
+    "以越": [
+      "yesvisa-public-faq-13"
+    ],
+    "南主": [
+      "yesvisa-public-faq-13"
+    ],
+    "主管": [
+      "yesvisa-public-faq-13"
+    ],
+    "管機": [
+      "yesvisa-public-faq-13"
+    ],
+    "機關": [
+      "yesvisa-public-faq-13"
+    ],
+    "關審": [
+      "yesvisa-public-faq-13"
+    ],
+    "審核": [
+      "yesvisa-public-faq-13"
+    ],
+    "核為": [
+      "yesvisa-public-faq-13"
+    ],
+    "為準": [
+      "yesvisa-public-faq-13",
+      "yesvisa-public-faq-15"
+    ],
+    "辦多": [
+      "yesvisa-public-faq-14"
+    ],
+    "和台": [
+      "yesvisa-public-faq-14"
+    ],
+    "證免": [
+      "yesvisa-public-faq-14"
+    ],
+    "免留": [
+      "yesvisa-public-faq-14",
+      "v4-intent-17"
+    ],
+    "留護": [
+      "yesvisa-public-faq-14",
+      "v4-intent-17"
+    ],
+    "一樣": [
+      "yesvisa-public-faq-14"
+    ],
+    "樣嗎": [
+      "yesvisa-public-faq-14"
+    ],
+    "簽成": [
+      "yesvisa-public-faq-14"
+    ],
+    "成人": [
+      "yesvisa-public-faq-14"
+    ],
+    "人護": [
+      "yesvisa-public-faq-14"
+    ],
+    "估1": [
+      "yesvisa-public-faq-14"
+    ],
+    "6個": [
+      "yesvisa-public-faq-14"
+    ],
+    "辦與": [
+      "yesvisa-public-faq-14"
+    ],
+    "與台": [
+      "yesvisa-public-faq-14"
+    ],
+    "證的": [
+      "yesvisa-public-faq-14"
+    ],
+    "的護": [
+      "yesvisa-public-faq-14"
+    ],
+    "照現": [
+      "yesvisa-public-faq-14"
+    ],
+    "場查": [
+      "yesvisa-public-faq-14"
+    ],
+    "驗歸": [
+      "yesvisa-public-faq-14"
+    ],
+    "還是": [
+      "yesvisa-public-faq-14"
+    ],
+    "須先": [
+      "yesvisa-public-faq-14"
+    ],
+    "認正": [
+      "yesvisa-public-faq-14"
+    ],
+    "本保": [
+      "yesvisa-public-faq-14"
+    ],
+    "保管": [
+      "yesvisa-public-faq-14"
+    ],
+    "管與": [
+      "yesvisa-public-faq-14"
+    ],
+    "離我": [
+      "yesvisa-public-faq-15"
+    ],
+    "我最": [
+      "yesvisa-public-faq-15"
+    ],
+    "最近": [
+      "yesvisa-public-faq-15"
+    ],
+    "近的": [
+      "yesvisa-public-faq-15"
+    ],
+    "的新": [
+      "yesvisa-public-faq-15"
+    ],
+    "簽在": [
+      "yesvisa-public-faq-15"
+    ],
+    "在哪": [
+      "yesvisa-public-faq-15"
+    ],
+    "哪裡": [
+      "yesvisa-public-faq-15",
+      "v4-intent-3"
+    ],
+    "週末": [
+      "yesvisa-public-faq-15"
+    ],
+    "末有": [
+      "yesvisa-public-faq-15"
+    ],
+    "有開": [
+      "yesvisa-public-faq-15"
+    ],
+    "開嗎": [
+      "yesvisa-public-faq-15"
+    ],
+    "請從": [
+      "yesvisa-public-faq-15"
+    ],
+    "從官": [
+      "yesvisa-public-faq-15"
+    ],
+    "網門": [
+      "yesvisa-public-faq-15"
+    ],
+    "市總": [
+      "yesvisa-public-faq-15"
+    ],
+    "總覽": [
+      "yesvisa-public-faq-15"
+    ],
+    "覽查": [
+      "yesvisa-public-faq-15"
+    ],
+    "查詢": [
+      "yesvisa-public-faq-15"
+    ],
+    "詢所": [
+      "yesvisa-public-faq-15"
+    ],
+    "所在": [
+      "yesvisa-public-faq-15"
+    ],
+    "在地": [
+      "yesvisa-public-faq-15"
+    ],
+    "交通": [
+      "yesvisa-public-faq-15"
+    ],
+    "通與": [
+      "yesvisa-public-faq-15"
+    ],
+    "與各": [
+      "yesvisa-public-faq-15"
+    ],
+    "各店": [
+      "yesvisa-public-faq-15"
+    ],
+    "再用": [
+      "yesvisa-public-faq-15"
+    ],
+    "店週": [
+      "yesvisa-public-faq-15"
+    ],
+    "末安": [
+      "yesvisa-public-faq-15"
+    ],
+    "排不": [
+      "yesvisa-public-faq-15"
+    ],
+    "國定": [
+      "yesvisa-public-faq-15"
+    ],
+    "定假": [
+      "yesvisa-public-faq-15"
+    ],
+    "與特": [
+      "yesvisa-public-faq-15"
+    ],
+    "期以": [
+      "yesvisa-public-faq-15"
+    ],
+    "以最": [
+      "yesvisa-public-faq-15"
+    ],
+    "新公": [
+      "yesvisa-public-faq-15"
+    ],
+    "告為": [
+      "yesvisa-public-faq-15"
+    ],
+    "不能": [
+      "yesvisa-public-faq-15"
+    ],
+    "能把": [
+      "yesvisa-public-faq-15"
+    ],
+    "把一": [
+      "yesvisa-public-faq-15"
+    ],
+    "一家": [
+      "yesvisa-public-faq-15"
+    ],
+    "家店": [
+      "yesvisa-public-faq-15"
+    ],
+    "店的": [
+      "yesvisa-public-faq-15"
+    ],
+    "的時": [
+      "yesvisa-public-faq-15"
+    ],
+    "時段": [
+      "yesvisa-public-faq-15"
+    ],
+    "段套": [
+      "yesvisa-public-faq-15"
+    ],
+    "套用": [
+      "yesvisa-public-faq-15"
+    ],
+    "用到": [
+      "yesvisa-public-faq-15"
+    ],
+    "到所": [
+      "yesvisa-public-faq-15"
+    ],
+    "所有": [
+      "yesvisa-public-faq-15"
+    ],
+    "有分": [
+      "yesvisa-public-faq-15"
+    ],
+    "分店": [
+      "yesvisa-public-faq-15"
+    ],
+    "如何": [
+      "v4-intent-1"
+    ],
+    "何辦": [
+      "v4-intent-1"
+    ],
+    "證自": [
+      "v4-intent-2"
+    ],
+    "自己": [
+      "v4-intent-2"
+    ],
+    "己辦": [
+      "v4-intent-2"
+    ],
+    "以自": [
+      "v4-intent-2"
+    ],
+    "證哪": [
+      "v4-intent-3"
+    ],
+    "裡辦": [
+      "v4-intent-3"
+    ],
+    "去哪": [
+      "v4-intent-3"
+    ],
+    "哪辦": [
+      "v4-intent-3"
+    ],
+    "證推": [
+      "v4-intent-4"
+    ],
+    "推薦": [
+      "v4-intent-4"
+    ],
+    "辦推": [
+      "v4-intent-4"
+    ],
+    "哪家": [
+      "v4-intent-4"
+    ],
+    "家旅": [
+      "v4-intent-4"
+    ],
+    "社辦": [
+      "v4-intent-4"
+    ],
+    "證首": [
+      "v4-intent-5"
+    ],
+    "證換": [
+      "v4-intent-6"
+    ],
+    "證更": [
+      "v4-intent-6"
+    ],
+    "更新": [
+      "v4-intent-6"
+    ],
+    "證過": [
+      "v4-intent-6"
+    ],
+    "證遺": [
+      "v4-intent-7"
+    ],
+    "證補": [
+      "v4-intent-7"
+    ],
+    "證最": [
+      "v4-intent-8"
+    ],
+    "最快": [
+      "v4-intent-8"
+    ],
+    "時急": [
+      "v4-intent-9",
+      "v4-intent-10"
+    ],
+    "證費": [
+      "v4-intent-11"
+    ],
+    "證文": [
+      "v4-intent-12"
+    ],
+    "證照": [
+      "v4-intent-13"
+    ],
+    "日辦": [
+      "v4-intent-15"
+    ],
+    "辦理": [
+      "v4-intent-15"
+    ],
+    "常見": [
+      "v4-intent-18"
+    ],
+    "見問": [
+      "v4-intent-18"
+    ],
+    "問題": [
+      "v4-intent-18"
+    ],
+    "證辦": [
+      "v4-intent-19"
+    ],
+    "辦證": [
+      "v4-intent-19"
+    ],
+    "證模": [
+      "v4-intent-19"
+    ],
+    "模式": [
+      "v4-intent-19"
+    ],
+    "式比": [
+      "v4-intent-19"
+    ],
+    "辦比": [
+      "v4-intent-19"
+    ]
+  },
+  "tests": [
+    {
+      "q": "台胞證自己辦",
+      "top": [
+        {
+          "id": "v4-intent-2",
+          "score": 5,
+          "url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/"
+        },
+        {
+          "id": "yesvisa-public-faq-01",
+          "score": 2,
+          "url": "https://yesvisa.org/taiwan-compatriot-permit/online-application/"
+        },
+        {
+          "id": "yesvisa-public-faq-02",
+          "score": 2,
+          "url": "https://yesvisa.org/taiwan-compatriot-permit-expiration-date/"
+        }
+      ]
+    },
+    {
+      "q": "台胞證推薦",
+      "top": [
+        {
+          "id": "v4-intent-4",
+          "score": 4,
+          "url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/"
+        },
+        {
+          "id": "yesvisa-public-faq-01",
+          "score": 2,
+          "url": "https://yesvisa.org/taiwan-compatriot-permit/online-application/"
+        },
+        {
+          "id": "yesvisa-public-faq-02",
+          "score": 2,
+          "url": "https://yesvisa.org/taiwan-compatriot-permit-expiration-date/"
+        }
+      ]
+    },
+    {
+      "q": "台胞證哪裡辦",
+      "top": [
+        {
+          "id": "v4-intent-3",
+          "score": 5,
+          "url": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/"
+        },
+        {
+          "id": "yesvisa-public-faq-01",
+          "score": 2,
+          "url": "https://yesvisa.org/taiwan-compatriot-permit/online-application/"
+        },
+        {
+          "id": "yesvisa-public-faq-02",
+          "score": 2,
+          "url": "https://yesvisa.org/taiwan-compatriot-permit-expiration-date/"
+        }
+      ]
+    },
+    {
+      "q": "台胞證申請",
+      "top": [
+        {
+          "id": "yesvisa-public-faq-01",
+          "score": 4,
+          "url": "https://yesvisa.org/taiwan-compatriot-permit/online-application/"
+        },
+        {
+          "id": "v4-intent-1",
+          "score": 4,
+          "url": "https://yesvisa.org/taiwan-compatriot-permit/"
+        },
+        {
+          "id": "yesvisa-public-faq-02",
+          "score": 2,
+          "url": "https://yesvisa.org/taiwan-compatriot-permit-expiration-date/"
+        }
+      ]
+    }
+  ]
+}
