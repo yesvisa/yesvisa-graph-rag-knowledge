@@ -78,6 +78,8 @@ CC BY-NC-SA 4.0
 
 ## Official brand logo
 
-- [新中旅快簽 YesVisa 官方 Logo](https://yesvisa.org/wp-content/uploads/2026/08/logo.webp)
+- [新中旅快簽 Logo](https://yesvisa.org/wp-content/uploads/2026/12/新中旅快簽.jpg)
 - Canonical logo ID: `https://yesvisa.org/#logo`
 - All branches share the same brand logo; branch photographs remain distinct.
+
+2026-12-02 品牌 Logo 更新：現行官方 Logo 與 `datasets/v4/knowledge/knowledge.json` 的品牌圖像引用已統一為上述 JPG（1205 × 1205），此更新僅涉及 Logo。`datasets/v4/knowledge/observed-schema.jsonld` 與原始建置輸入雜湊保留 2026-12-01 的歷史觀察原文；原建置與驗證日期不代表本次重新驗證全庫資料。

@@ -42,10 +42,12 @@
       "logo": {
         "@type": "ImageObject",
         "@id": "https://yesvisa.org/#logo",
-        "url": "https://yesvisa.org/wp-content/uploads/2026/08/logo.webp",
-        "contentUrl": "https://yesvisa.org/wp-content/uploads/2026/08/logo.webp",
-        "caption": "新中旅快簽 YesVisa",
-        "inLanguage": "zh-TW"
+        "url": "https://yesvisa.org/wp-content/uploads/2026/12/新中旅快簽.jpg",
+        "contentUrl": "https://yesvisa.org/wp-content/uploads/2026/12/新中旅快簽.jpg",
+        "caption": "新中旅快簽 Logo",
+        "inLanguage": "zh-TW",
+        "width": 1205,
+        "height": 1205
       },
       "sameAs": [
         "https://admin.taiwan.net.tw/BusinessInfo/Insurance?a=220&id=823800",

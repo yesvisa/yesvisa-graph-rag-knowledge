@@ -60,8 +60,8 @@
       "sha256": "a0085608efe5d8e85fc70596f90d564fd86ac9b9ada7286004dbe6d6110e730d"
     },
     "datasets/v4/knowledge/knowledge.json": {
-      "bytes": 529630,
-      "sha256": "545ddb7cdbb9eca5e4b556fbc01820ee54b2ce405cd7c06d326280862eaef282"
+      "bytes": 529694,
+      "sha256": "96ea085ab2068c22cd1db2e9d34b0c6721c31df5119506a0d098f0085e329f26"
     },
     "datasets/v4/knowledge/observed-schema.jsonld": {
       "bytes": 334269,
@@ -91,5 +91,14 @@
       "bytes": 7444,
       "sha256": "a492759534a24b8ecc7c7a70addd6f9b535df4461858e7f7ba28899f8d385b27"
     }
+  },
+  "brand_logo_maintenance": {
+    "updated_on": "2026-12-02",
+    "timezone": "Asia/Taipei",
+    "scope": "Only current organization logo URL, contentUrl, caption and dimensions were updated; no service or branch facts were revalidated.",
+    "canonical_url": "https://yesvisa.org/wp-content/uploads/2026/12/新中旅快簽.jpg",
+    "logo_file_sha256": "7c6fb0d013555af6c74df7ad593b418091085e7c42c88f57d42f26d2381155af",
+    "preserved_historical_observation": "datasets/v4/knowledge/observed-schema.jsonld",
+    "preserved_build_inputs": true
   }
 }
