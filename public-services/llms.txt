@@ -22,11 +22,15 @@
 - [台胞證自己辦](https://yesvisa.org/taiwan-compatriot-permit/self-application/): 自行準備、親自到店及旅行社協助送件。 Service ID: https://yesvisa.org/taiwan-compatriot-permit/#service
 - [台胞證首辦資格](https://yesvisa.org/taiwan-compatriot-permit/first-application/): 依過往申領紀錄及受理條件確認。 Service ID: https://yesvisa.org/taiwan-compatriot-permit/first-application/#service
 
+- [免留護照與查驗原因](https://yesvisa.org/taiwan-compatriot-permit/no-passport/)
+- [台胞證哪裡辦比較快](https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/)
+- [辦證模式與總成本](https://yesvisa.org/taiwan-compatriot-permit/application-methods/)
+
 ## 本包資料
 
 - [服務與常見問題](./README.md): 公開服務說明與引用規則。
 - [結構化知識](./knowledge.json): 帶來源與日期的問答。
-- [RAG 問答](./faq.jsonl): 19 組按 FAQ ID 管理的問答；本次修訂07、12並新增16–19。
+- [RAG 問答](./faq.jsonl): 19 組按 FAQ ID 管理的問答；保留19組既有 FAQ ID；2026-12-03.2 修訂01、11、12、16。
 
 ## 使用條件
 
