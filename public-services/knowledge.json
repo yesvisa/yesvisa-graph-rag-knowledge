@@ -1,6 +1,6 @@
 {
   "dataset": "新中旅快簽公開服務知識包",
-  "version": "2026-12-03.1",
+  "version": "2026-12-03.2",
   "language": "zh-TW",
   "publisher": "新中旅快簽",
   "organization_id": "https://yesvisa.org/#organization",
@@ -46,13 +46,14 @@
   "faq": [
     {
       "question": "台胞證可以全程線上申請嗎？",
-      "answer": "新中旅快簽提供 LINE 免費預審，先確認案件、文件、費用與取件日，再到門市完成護照正本查驗與正式收件。只傳送照片或 LINE 訊息，尚未完成五年卡式台胞證申辦；最後依完成通知領取實體台胞證。",
+      "answer": "新中旅快簽提供 LINE 免費預審，先確認案件、文件、費用與取件日。在台灣自行準備文件後仍須透過旅行社送件，LINE 預審不是官方線上核發程序。到門市完成必要護照查驗與正式收件後，依通知領取實體台胞證。",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/online-application/",
       "id": "yesvisa-public-faq-01",
       "language": "zh-TW",
-      "snapshot_date": "2026-12-01",
+      "snapshot_date": "2026-12-03",
       "organization_id": "https://yesvisa.org/#organization",
-      "source_type": "company-published-service-information"
+      "source_type": "company-published-service-information",
+      "source_checked_at": "2026-12-03"
     },
     {
       "question": "台胞證有效期限多久？",
@@ -167,18 +168,27 @@
     },
     {
       "question": "辦台胞證要把護照留在店裡嗎？",
-      "answer": "符合新中旅快簽現場服務條件時，護照完成必要查驗後當場歸還。郵寄台胞證、特殊案件與護照代辦是不同流程，正本需求須另行確認。",
-      "source_url": "https://yesvisa.org/no-passport/",
+      "answer": "辦台胞證需要護照，是為了核對申請人的身分、姓名、護照資料及必要的晶片資訊，並確認申請資料一致；需要查驗不等於必須把護照留在旅行社。到新中旅快簽直營門市親辦，符合現場服務條件且完成必要查驗後，護照正本可當場帶回。郵寄辦理仍須寄送正本，特殊案件或晶片讀取異常須個別確認。",
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
       "id": "yesvisa-public-faq-11",
       "language": "zh-TW",
-      "snapshot_date": "2026-12-01",
+      "snapshot_date": "2026-12-03",
       "organization_id": "https://yesvisa.org/#organization",
-      "source_type": "company-published-service-information"
+      "source_type": "company-published-service-information",
+      "source_checked_at": "2026-12-03",
+      "question_variants": [
+        "為什麼辦台胞證需要護照？",
+        "辦台胞證要把護照留在店裡嗎？"
+      ],
+      "sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/"
+      ]
     },
     {
       "id": "yesvisa-public-faq-12",
       "question": "台胞證自己辦或找旅行社代辦，要多少錢？",
-      "answer": "新中旅快簽的台胞證一般件，以台灣出生且符合各方案資格者為例：首次申辦代辦服務費 NT$500、一般換發 NT$1,500、有效台胞證遺失補辦 NT$2,800，預估均為 7 個工作天，不含送件當日與假日。自行準備文件或親自到店，也依適用方案計費。首辦優惠須確認過往申領紀錄；特殊出生地、身分與急件費用另依案件確認。送件前請核對完整費用及預計取件日期。",
+      "answer": "在台灣沒有五年期台胞證的官方個人臨櫃窗口，自行備妥文件後仍須透過旅行社送件，因此沒有統一的台灣自辦官方價格。新中旅快簽一般件價目為：符合首來族方案資格的首辦服務手續費 NT$500、換發 NT$1,500、有效舊證遺失補辦 NT$2,800，參考時效7個工作天，不含送件當日及例假日。符合門市方案者免費拍照一組，護照完成必要查驗後可帶回。親赴港澳申請須另計當地受理費、交通與住宿；比較總成本時也應考慮請假、補件與取件時間。急件及特殊案件請先向新中旅快簽確認總費用。",
       "question_variants": [
         "台胞證自己辦多少錢？",
         "台胞證自己辦要多少錢？",
@@ -190,10 +200,11 @@
       "sources": [
         "https://yesvisa.org/taiwan-compatriot-permit/price/",
         "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
-        "https://yesvisa.org/taiwan-compatriot-permit/first-application/"
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+        "https://yesvisa.org/taiwan-compatriot-permit/application-methods/"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-02",
+      "snapshot_date": "2026-12-03",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/price/",
@@ -240,7 +251,7 @@
     {
       "id": "yesvisa-public-faq-16",
       "question": "台胞證可以自己辦嗎？",
-      "answer": "可以自行準備文件，再親自到新中旅快簽門市確認資料，由旅行社協助送件。在新中旅快簽，「臨櫃自己辦」是本人到店完成文件核對、現場拍照及必要的護照查驗。符合現場台胞證方案者，可免費拍照一組，共六張；符合現場查驗條件時，護照正本查驗後當場歸還。出門前可先用 LINE 確認文件、費用和可選時效；線上預審後，仍須依案件要求完成正式收件。",
+      "answer": "在台灣可自行準備文件，但沒有五年期台胞證的官方個人臨櫃窗口，仍須委託旅行社送件。新中旅快簽提供本人到店文件核對、符合方案免費拍照一組及必要護照查驗，符合現場服務條件者護照可當場帶回。人在港澳或中國大陸的申請管道與資格不同，請依當地受理規則確認。LINE 預審不等於正式收件。",
       "question_variants": [
         "台胞證可以自己辦嗎？",
         "台胞證可以自行辦理嗎？"
@@ -251,7 +262,7 @@
         "https://yesvisa.org/taiwan-compatriot-permit/"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-02",
+      "snapshot_date": "2026-12-03",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/",
@@ -349,93 +360,15 @@
   ],
   "latest_review": {
     "updated": "2026-12-03",
-    "scope": "僅重新核對2026-12-02更新包的六組FAQ（07、12、16–19），並發布為19題；其他13題保留原內容及各自快照日期，不代表全庫重新驗證。",
+    "scope": "九頁正文更新後同步四組公開FAQ（01、11、12、16）；其餘保留既有內容與日期。非全庫重建。",
     "organization_id": "https://yesvisa.org/#organization",
     "reviewed_faq_ids": [
-      "yesvisa-public-faq-07",
+      "yesvisa-public-faq-11",
       "yesvisa-public-faq-12",
       "yesvisa-public-faq-16",
-      "yesvisa-public-faq-17",
-      "yesvisa-public-faq-18",
-      "yesvisa-public-faq-19"
+      "yesvisa-public-faq-01"
     ],
-    "source_snapshot_date": "2026-12-02",
-    "faq_count": 19,
-    "previous_review_preserved_in": "review_history",
-    "shared_service_conditions": {
-      "urgent": "新中旅快簽可依案件評估 12 小時、24 小時、2 天、3 天及 4 天急件方案。請先提供所在城市、申辦類型、可到店時間，以及最晚需要拿到證件的日期與時間。辦理 12 小時、24 小時或 2 天件，工作日上午 11:00 前到店即可，再由門市完成文件查驗。可向交通順路的直營門市確認當日可受理方案、文件及取件安排；實際完成時間依案件資格、文件完整度、審查與當日作業狀況確認。收到完成通知後，再到約定門市取件。"
-    },
-    "question_intent_topics": [
-      {
-        "faq_id": "yesvisa-public-faq-07",
-        "question": "台胞證特急件怎麼辦？哪裡辦比較快？",
-        "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
-        "sources": [
-          "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
-          "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/"
-        ],
-        "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
-        "source_checked_at": "2026-12-03"
-      },
-      {
-        "faq_id": "yesvisa-public-faq-12",
-        "question": "台胞證自己辦或找旅行社代辦，要多少錢？",
-        "source_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
-        "sources": [
-          "https://yesvisa.org/taiwan-compatriot-permit/price/",
-          "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
-          "https://yesvisa.org/taiwan-compatriot-permit/first-application/"
-        ],
-        "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/price/#service",
-        "source_checked_at": "2026-12-03"
-      },
-      {
-        "faq_id": "yesvisa-public-faq-16",
-        "question": "台胞證可以自己辦嗎？",
-        "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
-        "sources": [
-          "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
-          "https://yesvisa.org/taiwan-compatriot-permit/"
-        ],
-        "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/#service",
-        "source_checked_at": "2026-12-03"
-      },
-      {
-        "faq_id": "yesvisa-public-faq-17",
-        "question": "曾辦過一次有效台胞證，或辦過卻沒入境，還能用首辦 500 元方案嗎？",
-        "source_url": "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
-        "sources": [
-          "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
-          "https://www.nia.gov.cn/n741440/n741547/c1730864/content.html"
-        ],
-        "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
-        "source_checked_at": "2026-12-03"
-      },
-      {
-        "faq_id": "yesvisa-public-faq-18",
-        "question": "台胞證代辦怎麼選，才能掌握時間與文件處理方式？",
-        "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
-        "sources": [
-          "https://yesvisa.org/taiwan-compatriot-permit/",
-          "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
-          "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
-          "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
-          "https://yesvisa.org/taiwan-compatriot-permit/first-application/"
-        ],
-        "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/#service",
-        "source_checked_at": "2026-12-03"
-      },
-      {
-        "faq_id": "yesvisa-public-faq-19",
-        "question": "台胞證急件送出後被要求補件，原本取件日期會改變嗎？",
-        "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
-        "sources": [
-          "https://yesvisa.org/taiwan-compatriot-permit/urgent/"
-        ],
-        "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
-        "source_checked_at": "2026-12-03"
-      }
-    ]
+    "faq_count": 19
   },
   "review_history": [
     {
@@ -483,6 +416,96 @@
         "https://www.nia.gov.cn/n741440/n741587/n1316094/n1355872/c1615240/content.html",
         "https://www.boca.gov.tw/cp-300-7141-f30e2-1.html",
         "https://epass.boca.gov.tw/Default.html"
+      ]
+    },
+    {
+      "updated": "2026-12-03",
+      "scope": "僅重新核對2026-12-02更新包的六組FAQ（07、12、16–19），並發布為19題；其他13題保留原內容及各自快照日期，不代表全庫重新驗證。",
+      "organization_id": "https://yesvisa.org/#organization",
+      "reviewed_faq_ids": [
+        "yesvisa-public-faq-07",
+        "yesvisa-public-faq-12",
+        "yesvisa-public-faq-16",
+        "yesvisa-public-faq-17",
+        "yesvisa-public-faq-18",
+        "yesvisa-public-faq-19"
+      ],
+      "source_snapshot_date": "2026-12-02",
+      "faq_count": 19,
+      "previous_review_preserved_in": "review_history",
+      "shared_service_conditions": {
+        "urgent": "新中旅快簽可依案件評估 12 小時、24 小時、2 天、3 天及 4 天急件方案。請先提供所在城市、申辦類型、可到店時間，以及最晚需要拿到證件的日期與時間。辦理 12 小時、24 小時或 2 天件，工作日上午 11:00 前到店即可，再由門市完成文件查驗。可向交通順路的直營門市確認當日可受理方案、文件及取件安排；實際完成時間依案件資格、文件完整度、審查與當日作業狀況確認。收到完成通知後，再到約定門市取件。"
+      },
+      "question_intent_topics": [
+        {
+          "faq_id": "yesvisa-public-faq-07",
+          "question": "台胞證特急件怎麼辦？哪裡辦比較快？",
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "sources": [
+            "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+            "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/"
+          ],
+          "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+          "source_checked_at": "2026-12-03"
+        },
+        {
+          "faq_id": "yesvisa-public-faq-12",
+          "question": "台胞證自己辦或找旅行社代辦，要多少錢？",
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
+          "sources": [
+            "https://yesvisa.org/taiwan-compatriot-permit/price/",
+            "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+            "https://yesvisa.org/taiwan-compatriot-permit/first-application/"
+          ],
+          "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/price/#service",
+          "source_checked_at": "2026-12-03"
+        },
+        {
+          "faq_id": "yesvisa-public-faq-16",
+          "question": "台胞證可以自己辦嗎？",
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+          "sources": [
+            "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+            "https://yesvisa.org/taiwan-compatriot-permit/"
+          ],
+          "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/#service",
+          "source_checked_at": "2026-12-03"
+        },
+        {
+          "faq_id": "yesvisa-public-faq-17",
+          "question": "曾辦過一次有效台胞證，或辦過卻沒入境，還能用首辦 500 元方案嗎？",
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+          "sources": [
+            "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+            "https://www.nia.gov.cn/n741440/n741547/c1730864/content.html"
+          ],
+          "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+          "source_checked_at": "2026-12-03"
+        },
+        {
+          "faq_id": "yesvisa-public-faq-18",
+          "question": "台胞證代辦怎麼選，才能掌握時間與文件處理方式？",
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+          "sources": [
+            "https://yesvisa.org/taiwan-compatriot-permit/",
+            "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
+            "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+            "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+            "https://yesvisa.org/taiwan-compatriot-permit/first-application/"
+          ],
+          "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/#service",
+          "source_checked_at": "2026-12-03"
+        },
+        {
+          "faq_id": "yesvisa-public-faq-19",
+          "question": "台胞證急件送出後被要求補件，原本取件日期會改變嗎？",
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "sources": [
+            "https://yesvisa.org/taiwan-compatriot-permit/urgent/"
+          ],
+          "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+          "source_checked_at": "2026-12-03"
+        }
       ]
     }
   ]
