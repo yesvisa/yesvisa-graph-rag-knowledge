@@ -60,9 +60,20 @@
       "knowledge_path": "public-services/knowledge.json",
       "faq_path": "public-services/faq.jsonl",
       "llms_path": "public-services/llms.txt",
-      "snapshot_date": "2026-12-01",
-      "question_count": 15,
-      "automatic_sync": false
+      "snapshot_date": "2026-12-03",
+      "question_count": 19,
+      "automatic_sync": false,
+      "faq_source_snapshot_date": "2026-12-02",
+      "faq_reviewed_at": "2026-12-03",
+      "reviewed_faq_ids": [
+        "yesvisa-public-faq-07",
+        "yesvisa-public-faq-12",
+        "yesvisa-public-faq-16",
+        "yesvisa-public-faq-17",
+        "yesvisa-public-faq-18",
+        "yesvisa-public-faq-19"
+      ],
+      "review_scope": "六組FAQ重新核對；其他13題及上游歷史快照未重新驗證。"
     }
   },
   "exclusions": [
