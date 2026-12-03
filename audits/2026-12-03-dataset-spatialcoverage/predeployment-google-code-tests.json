@@ -21,7 +21,7 @@
   "gsc_persistence_or_clearance_verified": false,
   "v4_draft_google_test": {
     "status": "valid_with_one_optional_license_warning",
-    "artifact": "../../datasets/v4/metadata/dataset.jsonld",
+    "artifact": "v4-metadata-at-initial-publication.jsonld",
     "artifact_sha256": "711940e8d4c5229d18d85837f1ff70ee9628f0f0061e75932392704c516e169c",
     "url": "https://search.google.com/test/rich-results/result/r%2Fdatasets?id=0jvY2axICPA8ivVEALGjXQ",
     "valid_datasets": 1,

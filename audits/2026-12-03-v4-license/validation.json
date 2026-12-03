@@ -1,0 +1,59 @@
+{
+  "status": "passed_captured_license_update_validation",
+  "evidence_date": "2026-12-03",
+  "scope": "Local comparison of captured WordPress content, metadata, visible terms and fixed release references. No Google test, remote recrawl, source-rights audit, downloaded asset verification or AI visibility conclusion is performed by this script.",
+  "metadata_changes": [
+    {
+      "path": "/license",
+      "kind": "added",
+      "after": {
+        "@type": "CreativeWork",
+        "name": "新中旅快簽 RAG V4 分來源授權條款（2026-12-03 版）",
+        "url": "https://yesvisa.org/ai/#rag-v4-license-20261203"
+      }
+    }
+  ],
+  "all_existing_metadata_values_preserved": true,
+  "canonical_metadata_equals_captured_after": true,
+  "initial_metadata_snapshot_byte_identical": true,
+  "dataset_id": "https://yesvisa.org/ai/#rag-v4-dataset",
+  "dataset_version": "4.0",
+  "organization_id": "https://yesvisa.org/#organization",
+  "release_revision": "da29f1bd4da8e7caea5b1598a3ce5116496dcbed",
+  "source_manifest_revision": "a105651b493c462a45e092541af526b6d0ec1916",
+  "distribution_urls_preserved": [
+    "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/da29f1bd4da8e7caea5b1598a3ce5116496dcbed/yesvisa_rag_v4_chunks.jsonl",
+    "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/da29f1bd4da8e7caea5b1598a3ce5116496dcbed/yesvisa_rag_v4_index.faiss",
+    "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/da29f1bd4da8e7caea5b1598a3ce5116496dcbed/yesvisa_rag_v4_index_manifest.json",
+    "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/da29f1bd4da8e7caea5b1598a3ce5116496dcbed/yesvisa_rag_v4_intents.jsonl"
+  ],
+  "source_statistics_preserved": {
+    "captured_source_records": 287,
+    "retained_documents": 259,
+    "text_chunks": 4096,
+    "embedding_dimensions": 1024
+  },
+  "original_build_date_preserved": "2026-12-01",
+  "jsonld_script_count_preserved": 3,
+  "all_existing_jsonld_id_occurrences_preserved": 15,
+  "unrelated_jsonld_scripts_byte_identical": true,
+  "faq_content_identical": true,
+  "faq_question_count": 28,
+  "visible_license_section_added_once": true,
+  "license_url_matches_visible_anchor": true,
+  "all_other_html_byte_identical_after_reversing_expected_changes": true,
+  "html_capture_sha256": {
+    "before": "7a68f835c3ff782389481c611a4fccc1daa15a13d01ef936d7b22bfa6860b04f",
+    "after": "aac177032c90965856b7f1061b038279c5e8c472bd38f9867e77d25df24bfa7c"
+  },
+  "artifact_sha256": {
+    "audits/2026-12-03-v4-license/validate.py": "b0c72af8c6428665cd3ec397f0c2fa808d2bc9bdd42229a74f7779aa5b28a271",
+    "audits/2026-12-03-v4-license/metadata-before.jsonld": "711940e8d4c5229d18d85837f1ff70ee9628f0f0061e75932392704c516e169c",
+    "audits/2026-12-03-v4-license/metadata-after.jsonld": "a5626c693a132bb1df2f71424f109885cd7c663916c133dbbea01877d2159cea",
+    "audits/2026-12-03-v4-license/license-section.html": "02a57771492efc96d9fab3c15d37547120ee9380fd8a741dc5e74cfc47064570",
+    "datasets/v4/metadata/dataset.jsonld": "a5626c693a132bb1df2f71424f109885cd7c663916c133dbbea01877d2159cea",
+    "datasets/v4/metadata/LICENSE-20261203.md": "5d09ab73f67a8f39951696b2c26780d7b013ae3741548b0c40e4ff29b8007b0a",
+    "audits/2026-12-03-dataset-spatialcoverage/v4-metadata-at-initial-publication.jsonld": "711940e8d4c5229d18d85837f1ff70ee9628f0f0061e75932392704c516e169c"
+  },
+  "reproduce": "Run validate.py with --before-html and --after-html pointing to the saved WordPress content captures; their hashes must match this record."
+}

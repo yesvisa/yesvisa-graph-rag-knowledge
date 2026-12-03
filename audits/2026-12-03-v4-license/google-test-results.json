@@ -1,0 +1,85 @@
+{
+  "evidence_date": "2026-12-03",
+  "timezone": "Asia/Taipei",
+  "dataset_id": "https://yesvisa.org/ai/#rag-v4-dataset",
+  "canonical_url": "https://yesvisa.org/ai/",
+  "schema_code_test": {
+    "result_url": "https://search.google.com/test/rich-results/result/r%2Fdatasets?id=eI6QPWCTngBvyoGJ2nq34A",
+    "observed_at": "2026-12-03T10:46:00+08:00",
+    "observed_at_precision": "minute",
+    "input": "V4 Dataset extracted from the updated official-page inline JSON-LD, serialized inside an application/ld+json script",
+    "equivalent_metadata_artifact": "metadata-after.jsonld",
+    "valid_dataset_items": 1,
+    "critical_issues": 0,
+    "noncritical_issues": 0,
+    "license_recognized": {
+      "type": "CreativeWork",
+      "name": "新中旅快簽 RAG V4 分來源授權條款（2026-12-03 版）",
+      "url": "https://yesvisa.org/ai/#rag-v4-license-20261203"
+    },
+    "limits": "Code validation confirms the supplied metadata format; it does not prove the canonical URL cache has refreshed, that the page is indexed, or that Google will cite it."
+  },
+  "canonical_url_tests": [
+    {
+      "result_url": "https://search.google.com/test/rich-results/result/r%2Fdatasets?id=6AazV7OgKzO8Piv3rroLAA",
+      "google_crawl_time": "2026-12-03T10:32:26+08:00",
+      "valid_dataset_items": 1,
+      "critical_issues": 0,
+      "noncritical_issues": 1,
+      "warning": "license missing (optional)",
+      "tested_html_v4_license_present": false,
+      "tested_html_visible_license_anchor_present": false,
+      "http_response": {
+        "status": 200,
+        "date": "Thu, 03 Dec 2026 02:32:25 GMT",
+        "server": "nginx",
+        "age_seconds": 2932,
+        "x_cache": "HIT"
+      }
+    },
+    {
+      "result_url": "https://search.google.com/test/rich-results/result/r%2Fdatasets?id=KVd62nX7gxCrZKXZKXQZEg",
+      "google_crawl_time": "2026-12-03T10:41:46+08:00",
+      "valid_dataset_items": 1,
+      "noncritical_issues": 1,
+      "note": "Same canonical URL retested; noncritical issue remained."
+    },
+    {
+      "result_url": "https://search.google.com/test/rich-results/result?id=pHSEKz_wHoe8331vKrV9fA",
+      "google_crawl_time": "2026-12-03T10:43:36+08:00",
+      "valid_dataset_items": 1,
+      "noncritical_issues": 1,
+      "http_response": {
+        "status": 200,
+        "date": "Thu, 03 Dec 2026 02:43:35 GMT",
+        "server": "nginx",
+        "age_seconds": 3602,
+        "x_cache": "HIT"
+      },
+      "note": "Canonical URL still returned a cached response. This is not a zero-warning URL result."
+    }
+  ],
+  "cache_investigation": {
+    "wpvibe_targeted_purge": "No supported page-cache plugin detected; nothing purged.",
+    "wp_optimize_page_cache_enabled": false,
+    "cache_settings_changed": false,
+    "cache_purge_performed": false,
+    "remaining": "Host response cache must refresh before the new canonical HTML can be confirmed by Google URL testing. No working host-cache purge control was available through the inspected WordPress controls."
+  },
+  "deployment": {
+    "wordpress_page_id": 15992,
+    "wordpress_modified_local": "2026-12-03T10:31:25+08:00",
+    "wordpress_exact_readback_matches_expected": true,
+    "github_terms_commit": "415a895f7b058c7b873011237ae52ec55add4194",
+    "huggingface_metadata_commit": "ab093f140fe1b1b593d91c4ca7009dc6794716a1",
+    "huggingface_readme_commit": "0c6b2ea7c5d07350865e6267895c3236e7fc8554",
+    "huggingface_metadata_readback_matches": true
+  },
+  "search_console_validation": {
+    "issue": "Dataset spatialCoverage invalid object type",
+    "started_date": "2026-12-03",
+    "previously_submitted": true,
+    "submitted_again_for_license": false,
+    "final_pass_confirmed": false
+  }
+}

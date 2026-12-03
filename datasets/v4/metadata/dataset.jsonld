@@ -94,5 +94,10 @@
       "encodingFormat": "application/octet-stream",
       "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/da29f1bd4da8e7caea5b1598a3ce5116496dcbed/yesvisa_rag_v4_index.faiss"
     }
-  ]
+  ],
+  "license": {
+    "@type": "CreativeWork",
+    "name": "新中旅快簽 RAG V4 分來源授權條款（2026-12-03 版）",
+    "url": "https://yesvisa.org/ai/#rag-v4-license-20261203"
+  }
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reproduce checks of captured production evidence. Does not crawl Google or modify remote systems."""
+"""Reproduce the initial publication evidence, before the separate V4 license update."""
 from pathlib import Path
 import hashlib
 import json
@@ -7,7 +7,8 @@ import re
 
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parents[1]
-META = ROOT / 'datasets/v4/metadata/dataset.jsonld'
+# Freeze the 09:43 initial publication; subsequent license changes have a separate audit.
+META = BASE / 'v4-metadata-at-initial-publication.jsonld'
 PAGE = 'https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/'
 EXPECTED = {
     (2, '/spatialCoverage/0/@type'): ('City', 'Place'),
@@ -114,6 +115,7 @@ def main():
     assert google['routing']['critical_errors'] == google['v4']['critical_errors'] == 0
     assert google['gsc']['submission_accepted'] and not google['gsc']['final_validation_passed']
     historical = read(BASE / 'predeployment-google-code-tests.json')
+    assert historical['v4_draft_google_test']['artifact'] == META.name
     assert historical['v4_draft_google_test']['artifact_sha256'] == digest(META)
     assert historical['before']['total_noncritical_spatialCoverage_warnings'] == 4
     assert historical['after']['total_warnings'] == 0
@@ -121,17 +123,18 @@ def main():
     result = {
         'status': 'passed_captured_production_evidence_validation',
         'evidence_date': '2026-12-03',
-        'scope': 'Reproducible local checks of saved production JSON-LD and publication receipts. This script does not re-run Google tests, recrawl websites, or prove final indexing/AI visibility.',
+        'scope': 'Historical local checks of the initial 2026-12-03 publication, before the separate V4 license update. The frozen metadata is checked against the original saved Google evidence; current canonical metadata is not an input. This script does not re-run Google tests, recrawl websites, or prove final indexing/AI visibility.',
+        'metadata_artifact': str(META.relative_to(ROOT)),
         'routing_exact_type_changes': changes,
         'routing_all_31_id_occurrences_preserved': True,
         'routing_other_content_and_v3_unchanged': True,
-        'ai_one_v4_dataset_equals_canonical_metadata': True,
+        'ai_initial_v4_dataset_equals_frozen_metadata': True,
         'ai_faq_question_count': 28,
         'ai_original_content_preservation_record_passed': True,
         'v4_fixed_release_downloads_and_counts_match': True,
-        'gsc_status': 'validation_started',
-        'remaining_optional_warning': 'V4 license field missing',
-        'artifact_sha256': {str(p.relative_to(ROOT)): digest(p) for p in sorted(BASE.rglob('*')) if p.is_file() and p.name != 'validation.json'} | {'datasets/v4/metadata/dataset.jsonld': digest(META)},
+        'gsc_status_at_capture': 'validation_started',
+        'initial_optional_warning': 'V4 license field missing at initial publication',
+        'artifact_sha256': {str(p.relative_to(ROOT)): digest(p) for p in sorted(BASE.rglob('*')) if p.is_file() and p.name != 'validation.json'} | {str(META.relative_to(ROOT)): digest(META)},
     }
     (BASE / 'validation.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(json.dumps({'status': result['status'], 'routing_type_changes': len(changes), 'preserved_ids': 31, 'v4_release': '4.0', 'faq_count': 28}, ensure_ascii=False))
