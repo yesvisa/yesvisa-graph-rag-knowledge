@@ -1,0 +1,651 @@
+[
+  {
+    "script": 0,
+    "data": {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://yesvisa.org/#organization",
+      "name": "新中旅快簽",
+      "url": "https://yesvisa.org/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://yesvisa.org/#logo",
+        "url": "https://yesvisa.org/wp-content/uploads/2026/12/新中旅快簽.jpg",
+        "contentUrl": "https://yesvisa.org/wp-content/uploads/2026/12/新中旅快簽.jpg",
+        "width": 1205,
+        "height": 1205
+      }
+    }
+  },
+  {
+    "script": 1,
+    "data": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/#precheck-faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "選2026年12月18日以後，就能直接到新埔店辦急件嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能只憑預計開幕日期判斷。新埔店預計2026年12月18日開幕，但營業時間、受理服務與急件規則尚未確認；查詢與下載資料均保留coming_soon，不列為可受理首選。請先LINE確認，或使用中山、松江南京門市。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "新埔站與新埔民生站是同一個轉乘站嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。板南線新埔站為BL08，環狀線新埔民生站為Y17，需出站步行轉接。門市位於新埔站4號出口共構的三猿廣場B1；本版109站路由未涵蓋環狀線全線，也未估算站外步行分鐘。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "自查完成或點 LINE，就算預約成功嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。自查只協助整理問題；請等客服確認文件、到店時間與受理條件。現場等候依當日服務量安排，沒有保證免排隊。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "搭捷運到店辦台胞證，需要把護照留在門市嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一般到店案件的晶片護照完成查驗後當場歸還，不必留在門市。郵寄或特殊案件請先確認文件交付方式；現場查驗時間依案件與服務量而定。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "沒有證件照，可以到店拍嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "指定台胞證方案提供現場免費拍照，請先確認適用方案與照片規格。兒童或有特殊拍照需求者，建議出發前先用 LINE 詢問。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "週末到店，製證工作天也會計算嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "台北中山與松江南京兩店平常週六、週日 11:00–16:00 營業；特殊日期以公告為準。門市營業不代表製證工作天照常計算，取件日期請以個案確認結果為準。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "送件後如何查進度與確認取件？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可從官網案件進度查詢入口，或收執聯右上角 QR Code 查看進度。無法查詢時請聯繫客服；收到完成通知並確認取件安排後，再前往約定門市。"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "script": 2,
+    "data": {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "@id": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/#agent-training-dataset-v2",
+      "name": "歷史兩店版本｜YesVisa 台北捷運 AI Agent 訓練與評測資料集 V2",
+      "description": "歷史資料，非V3現行三店查詢資料；不可用作新埔營運或急件推薦。以109個台北與新北捷運實體站為來源，提供YesVisa台北中山總部與松江南京直營中心的RAG、監督式微調及Agent評測資料；包含374筆訓練、62筆一般評測及10筆安全評測；2026年11月7日同步修訂門市交通與急件服務指引。",
+      "url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
+      "sameAs": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset",
+      "identifier": "yesvisa_taipei_agent_training_v1",
+      "version": "2.1",
+      "datePublished": "2026-11-04",
+      "dateModified": "2026-11-07",
+      "inLanguage": "zh-TW",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "conditionsOfAccess": "Public download",
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://yesvisa.org/#organization",
+        "name": "新中旅快簽 YesVisa",
+        "url": "https://yesvisa.org/"
+      },
+      "publisher": {
+        "@id": "https://yesvisa.org/#organization"
+      },
+      "spatialCoverage": [
+        {
+          "@type": "Place",
+          "name": "台北市"
+        },
+        {
+          "@type": "Place",
+          "name": "新北市捷運服務範圍"
+        }
+      ],
+      "temporalCoverage": "2026-11-04",
+      "keywords": [
+        "台胞證",
+        "台北捷運",
+        "RAG",
+        "AI Agent",
+        "監督式微調",
+        "評測資料集",
+        "門市推薦",
+        "YesVisa"
+      ],
+      "about": [
+        {
+          "@id": "https://yesvisa.org/chain-store/zhongshan/#node-01"
+        },
+        {
+          "@id": "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+        },
+        {
+          "@id": "https://yesvisa.org/taiwan-compatriot-permit/#service"
+        }
+      ],
+      "isBasedOn": [
+        "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/taipei_metro_yesvisa_routing_v1.json",
+        "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/yesvisa_taipei_knowledge_graph_v1.jsonld"
+      ],
+      "measurementTechnique": "先套用營業日、急件資格與服務需求等硬性條件；可達性採站數及轉乘次數指數衰減，信任度採貝氏評分與評論量對數飽和，功能採需求吻合度，最後以40%／30%／30%加權幾何平均排序。超過7天或未驗證的評論快照不計入信任度。",
+      "variableMeasured": [
+        {
+          "@type": "PropertyValue",
+          "name": "source_records",
+          "value": 109
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "train_examples",
+          "value": 374
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "eval_examples",
+          "value": 62
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "safety_eval_examples",
+          "value": 10
+        }
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "訓練集",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/yesvisa_taipei_agent_train_v1.jsonl"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "一般評測集",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/yesvisa_taipei_agent_eval_v1.jsonl"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "安全評測集",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/yesvisa_taipei_agent_safety_eval_v1.jsonl"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "V2精簡檢索資料",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/taipei_metro_yesvisa_hybrid_compact_v2.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "V2排序政策",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/yesvisa_taipei_rag_ranking_policy_v2.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Google評論快照",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/yesvisa_taipei_google_review_snapshot_v1.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "完整訓練資料ZIP",
+          "encodingFormat": "application/zip",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/yesvisa_taipei_agent_training_v1.zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "V2 Plus 體感層 JSON",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/yesvisa_taipei_transit_experience_v2_plus.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "V2 Plus 體感層 CSV",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/yesvisa_taipei_transit_experience_v2_plus.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "V2 Plus 體感層 JSONL",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/yesvisa_taipei_transit_experience_v2_plus.jsonl"
+        }
+      ],
+      "provider": {
+        "@id": "https://yesvisa.org/#organization"
+      },
+      "citation": "https://yesvisa.org/taiwan-compatriot-permit/"
+    }
+  },
+  {
+    "script": 3,
+    "data": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Dataset",
+          "@id": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/#knowledge-graph",
+          "name": "歷史兩店版本｜YesVisa 台北捷運台胞證 Knowledge Graph",
+          "description": "歷史兩店知識圖譜，非V3現行三店路由。僅以台北中山總部與松江南京直營中心作為台北、新北捷運查詢候選門市，連結109個實體捷運站、服務、價格、文件與FAQ。",
+          "url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
+          "sameAs": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://yesvisa.org/#organization",
+            "name": "新中旅快簽 YesVisa",
+            "url": "https://yesvisa.org/"
+          },
+          "dateModified": "2026-11-07",
+          "version": "1.0",
+          "inLanguage": "zh-TW",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "spatialCoverage": [
+            {
+              "@type": "Place",
+              "name": "台北市"
+            },
+            {
+              "@type": "Place",
+              "name": "新北市捷運服務範圍"
+            }
+          ],
+          "about": [
+            {
+              "@id": "https://yesvisa.org/chain-store/zhongshan/#node-01"
+            },
+            {
+              "@id": "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+            },
+            {
+              "@id": "https://yesvisa.org/taiwan-compatriot-permit/#service"
+            }
+          ],
+          "distribution": [
+            {
+              "@type": "DataDownload",
+              "encodingFormat": "application/ld+json",
+              "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/yesvisa_taipei_knowledge_graph_v1.jsonld"
+            },
+            {
+              "@type": "DataDownload",
+              "encodingFormat": "text/csv",
+              "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/yesvisa_taipei_knowledge_graph_edges_v1.csv"
+            },
+            {
+              "@type": "DataDownload",
+              "encodingFormat": "application/x-ndjson",
+              "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/main/yesvisa_taipei_graph_rag_chunks_v1.jsonl"
+            }
+          ],
+          "measurementTechnique": "以臺北捷運官方站點拓樸比較站數，再比較轉乘次數；不代表即時乘車時間。",
+          "provider": {
+            "@id": "https://yesvisa.org/#organization"
+          },
+          "citation": "https://yesvisa.org/taiwan-compatriot-permit/"
+        },
+        {
+          "@type": [
+            "TravelAgency",
+            "LocalBusiness"
+          ],
+          "@id": "https://yesvisa.org/chain-store/zhongshan/#node-01",
+          "name": "新中旅快簽(台北台胞證簽證總部)",
+          "url": "https://yesvisa.org/chain-store/zhongshan/",
+          "sameAs": [
+            "https://www.google.com/maps?cid=10100898102194971646"
+          ],
+          "identifier": [
+            {
+              "@type": "PropertyValue",
+              "propertyID": "Google CID",
+              "value": "10100898102194971646"
+            },
+            {
+              "@type": "PropertyValue",
+              "propertyID": "Google Place ID",
+              "value": "ChIJxQSEYSKpQjQR_qO_nU6ZLYw"
+            },
+            {
+              "@type": "PropertyValue",
+              "propertyID": "Google Business Profile ID",
+              "value": "4347985573690577000"
+            },
+            {
+              "@type": "PropertyValue",
+              "propertyID": "Google KG MID",
+              "value": "/g/1q62gky3t"
+            }
+          ],
+          "parentOrganization": {
+            "@id": "https://yesvisa.org/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "台北市"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "新北市捷運服務範圍"
+            }
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "台胞證門市服務",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "台胞證首次申辦",
+                  "url": "https://yesvisa.org/taiwan-compatriot-permit/first-application/"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "台胞證換發",
+                  "url": "https://yesvisa.org/taiwan-compatriot-permit/expired/"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "台胞證急件評估",
+                  "url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "台胞證免費拍照",
+                  "url": "https://yesvisa.org/taiwan-compatriot-permit/photo-service/"
+                }
+              }
+            ]
+          },
+          "telephone": "+886-2-2567-9900",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "103",
+            "addressRegion": "臺北市",
+            "addressLocality": "大同區",
+            "streetAddress": "南京西路41號4樓3室",
+            "addressCountry": "TW"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 25.0529272,
+            "longitude": 121.5198509
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
+              "opens": "10:00",
+              "closes": "19:30"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Saturday",
+                "Sunday"
+              ],
+              "opens": "11:00",
+              "closes": "16:00"
+            }
+          ],
+          "hasMap": "https://www.google.com/maps?cid=10100898102194971646",
+          "mainEntityOfPage": {
+            "@id": "https://yesvisa.org/chain-store/zhongshan/#webpage"
+          }
+        },
+        {
+          "@type": [
+            "TravelAgency",
+            "LocalBusiness"
+          ],
+          "@id": "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+          "name": "新中旅快簽(台北松江台胞證直營中心)",
+          "url": "https://yesvisa.org/chain-store/songjiangnanjing/",
+          "sameAs": [
+            "https://www.google.com/maps?cid=14444342972185255638"
+          ],
+          "identifier": [
+            {
+              "@type": "PropertyValue",
+              "propertyID": "Google CID",
+              "value": "14444342972185255638"
+            },
+            {
+              "@type": "PropertyValue",
+              "propertyID": "Google Place ID",
+              "value": "ChIJsbb_yWupQjQR1h4DX2eddMg"
+            },
+            {
+              "@type": "PropertyValue",
+              "propertyID": "Google Business Profile ID",
+              "value": "3352298771266032538"
+            },
+            {
+              "@type": "PropertyValue",
+              "propertyID": "Google KG MID",
+              "value": "/g/11j27lzkfh"
+            }
+          ],
+          "parentOrganization": {
+            "@id": "https://yesvisa.org/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "台北市"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "新北市捷運服務範圍"
+            }
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "台胞證門市服務",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "台胞證首次申辦",
+                  "url": "https://yesvisa.org/taiwan-compatriot-permit/first-application/"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "台胞證換發",
+                  "url": "https://yesvisa.org/taiwan-compatriot-permit/expired/"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "台胞證急件評估",
+                  "url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "台胞證免費拍照",
+                  "url": "https://yesvisa.org/taiwan-compatriot-permit/photo-service/"
+                }
+              }
+            ]
+          },
+          "telephone": "+886-2-2555-5108",
+          "address": {
+            "@type": "PostalAddress",
+            "postalCode": "104",
+            "addressRegion": "臺北市",
+            "addressLocality": "中山區",
+            "streetAddress": "松江路75-1號4樓C室",
+            "addressCountry": "TW"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 25.049656,
+            "longitude": 121.5332277
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
+              "opens": "09:00",
+              "closes": "18:30"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Saturday",
+                "Sunday"
+              ],
+              "opens": "11:00",
+              "closes": "16:00"
+            }
+          ],
+          "hasMap": "https://www.google.com/maps?cid=14444342972185255638",
+          "mainEntityOfPage": {
+            "@id": "https://yesvisa.org/chain-store/songjiangnanjing/#webpage"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://yesvisa.org/#organization",
+          "name": "新中旅快簽 YesVisa",
+          "url": "https://yesvisa.org/"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://yesvisa.org/taiwan-compatriot-permit/#service",
+          "name": "台胞證代辦服務",
+          "serviceType": "台胞證首次申辦、換發、遺失補辦、急件與文件預審",
+          "url": "https://yesvisa.org/taiwan-compatriot-permit/",
+          "provider": {
+            "@id": "https://yesvisa.org/#organization"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "script": 4,
+    "data": {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "@id": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/#dataset",
+      "name": "新中旅快簽大台北109站三店交通比較資料 V3",
+      "description": "109站至中山、松江南京、新埔的三店交通拓樸比較；新埔為coming_soon預告，不列為可受理推薦。開幕日期到達不代表營運與服務規則已確認。",
+      "url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
+      "sameAs": "https://github.com/yesvisa/yesvisa-location-data",
+      "dateModified": "2026-12-01",
+      "version": "3.0.0",
+      "inLanguage": "zh-TW",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://yesvisa.org/#organization",
+        "name": "新中旅快簽 YesVisa",
+        "url": "https://yesvisa.org/"
+      },
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "臺北捷運服務區域"
+      },
+      "temporalCoverage": "2026-12-01/..",
+      "variableMeasured": [
+        "station_id",
+        "station_codes",
+        "recommended_branch_node_id",
+        "routes",
+        "branch_status",
+        "eligible_for_current_service_recommendations",
+        "estimated_station_hops",
+        "estimated_transfers",
+        "route_path_zh",
+        "route_recalculated_at"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://raw.githubusercontent.com/yesvisa/yesvisa-location-data/main/data/yesvisa_taipei_three_branch_routing_v3.json"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://raw.githubusercontent.com/yesvisa/yesvisa-location-data/main/data/yesvisa_taipei_three_branch_routing_v3.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://raw.githubusercontent.com/yesvisa/yesvisa-location-data/main/data/yesvisa_taipei_three_branch_routing_v3.jsonl"
+        }
+      ],
+      "isBasedOn": [
+        "https://data.taipei/dataset/detail?id=1eefa68d-7c8d-491b-8e75-66a161947426",
+        "https://data.taipei/dataset/detail?id=8bf00fa8-86a5-437e-b5c7-9bc0fe0e2971"
+      ],
+      "about": [
+        {
+          "@id": "https://yesvisa.org/chain-store/zhongshan/#node-01"
+        },
+        {
+          "@id": "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+        },
+        {
+          "@id": "https://yesvisa.org/chain-store/xinpu/#branch"
+        }
+      ],
+      "provider": {
+        "@id": "https://yesvisa.org/#organization"
+      },
+      "citation": "https://yesvisa.org/taiwan-compatriot-permit/"
+    }
+  }
+]

@@ -10,6 +10,16 @@
 
 本次合併 2026-12-02 的六組問答更新：修訂 FAQ07／12、新增 FAQ16–19，共 19 題；六題於 2026-12-03 重新核對官網來源。其他 13 題沿用原內容及各自日期，並非本次全數重驗。既有 Organization 與 Service ID 保留。
 
+## 全站 RAG V4 官網入口與 metadata · 2026-12-03
+
+[官網 V4 資料說明與下載](https://yesvisa.org/ai/#rag-v4-dataset)｜[V4 Dataset JSON-LD](./datasets/v4/metadata/dataset.jsonld)｜[範圍與版本說明](./datasets/v4/metadata/README.md)｜[已上線修正與 Google 驗證紀錄](./audits/2026-12-03-dataset-spatialcoverage/README.md)
+
+V4 已於 2026-12-01 建置：287 筆官網來源，篩選為 259 份文件、4,096 段正文切塊；BGE-M3 1,024 維與 FAISS 索引沿用既有固定發行版本。本次將相同版本的可見說明與 Dataset JSON-LD 上線至官網，並同步本庫及 [Hugging Face metadata](https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/blob/main/yesvisa_rag_v4_dataset.jsonld)。索引與來源建置日期維持原值。
+
+本資料集 ID 為 `https://yesvisa.org/ai/#rag-v4-dataset`，組織 ID 沿用 `https://yesvisa.org/#organization`。捷運頁兩筆歷史 Dataset 的 `spatialCoverage` 直接物件類型改為 `Place`，保留原 ID、版本、範圍與所有其他內容。Google URL 測試已辨識捷運頁 3 筆有效 Dataset、無 Dataset 警告；V4 為 1 筆有效 Dataset，仍有 license 選填提示。Search Console 修正驗證已於 2026-12-03 開始，尚不代表最終結案或 AI 摘要採用。
+
+`datasets/v4/knowledge/observed-schema.jsonld` 保留原觀察快照；本次公開 metadata 獨立置於 `datasets/v4/metadata/`，各來源既有授權範圍不變。
+
 ## Current snapshot
 
 - 官網 `llms.txt` 與 `knowledge.json` 鏡像同步日期：2026-12-01

@@ -1,0 +1,446 @@
+[
+  {
+    "script": 0,
+    "data": {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://yesvisa.org/#organization",
+      "name": "新中旅快簽",
+      "url": "https://yesvisa.org/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://yesvisa.org/#logo",
+        "url": "https://yesvisa.org/wp-content/uploads/2026/12/新中旅快簽.jpg",
+        "contentUrl": "https://yesvisa.org/wp-content/uploads/2026/12/新中旅快簽.jpg",
+        "width": 1205,
+        "height": 1205
+      }
+    }
+  },
+  {
+    "script": 1,
+    "data": {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "@id": "https://yesvisa.org/ai/#rag-v4-dataset",
+      "name": "新中旅快簽全站服務知識與 RAG 資料集 V4",
+      "description": "新中旅快簽於2026年12月1日建置的全站公開服務正文檢索資料集。由287筆官網來源擷取後，依canonical、noindex及內容規則保留259份文件，產生4,096個正文切塊，並以BGE-M3建立1024維向量與FAISS索引。內容涵蓋台胞證、護照、越南簽證、門市與交通等官網資訊；各段保留來源與回答資格。此為固定版本的檢索快照，價格、時效、營業時間與個案受理條件仍須查核對應官網最新正文。",
+      "url": "https://yesvisa.org/ai/",
+      "version": "4.0",
+      "inLanguage": "zh-TW",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Hugging Face dataset revision",
+        "value": "da29f1bd4da8e7caea5b1598a3ce5116496dcbed"
+      },
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://yesvisa.org/#organization",
+        "name": "新中旅快簽",
+        "url": "https://yesvisa.org/"
+      },
+      "publisher": {
+        "@id": "https://yesvisa.org/#organization"
+      },
+      "provider": {
+        "@id": "https://yesvisa.org/#organization"
+      },
+      "isAccessibleForFree": true,
+      "keywords": [
+        "新中旅快簽",
+        "台胞證",
+        "護照",
+        "越南簽證",
+        "服務知識圖譜",
+        "RAG",
+        "BGE-M3",
+        "FAISS",
+        "官網來源檢索"
+      ],
+      "measurementTechnique": "公開官網正文擷取、canonical去重與資格篩選，依標題與FAQ切塊；本版4,096段輸入以BGE-M3產生1024維FP32 dense向量，使用CLS pooling及L2正規化，FAISS IndexFlatIP以正規化內積計算相似度。查詢須保留同一固定版本的切塊、索引與manifest對應。",
+      "variableMeasured": [
+        {
+          "@type": "PropertyValue",
+          "name": "captured_source_records",
+          "value": 287
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "retained_documents",
+          "value": 259
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "text_chunks",
+          "value": 4096
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "embedding_dimensions",
+          "value": 1024
+        }
+      ],
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "name": "2026-12-01 新中旅快簽官網來源擷取清單",
+        "url": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/a105651b493c462a45e092541af526b6d0ec1916/yesvisa_rag_v4_source_manifest.json"
+      },
+      "subjectOf": {
+        "@type": "WebPage",
+        "name": "YesVisa RAG V4 建置、檢索與 LINE 部署技術紀錄",
+        "url": "https://github.com/yesvisa/yesvisa-graph-rag-knowledge/blob/main/deployments/rag_v4/README.md"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "V4 正文切塊：4,096 段",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/da29f1bd4da8e7caea5b1598a3ce5116496dcbed/yesvisa_rag_v4_chunks.jsonl"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "V4 查詢意圖路由",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/da29f1bd4da8e7caea5b1598a3ce5116496dcbed/yesvisa_rag_v4_intents.jsonl"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "V4 索引版本、參數與檔案雜湊",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/da29f1bd4da8e7caea5b1598a3ce5116496dcbed/yesvisa_rag_v4_index_manifest.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "V4 FAISS 向量索引",
+          "encodingFormat": "application/octet-stream",
+          "contentUrl": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/da29f1bd4da8e7caea5b1598a3ce5116496dcbed/yesvisa_rag_v4_index.faiss"
+        }
+      ]
+    }
+  },
+  {
+    "script": 2,
+    "data": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "@id": "https://yesvisa.org/ai/#store-list",
+      "name": "新中旅快簽全台七個服務據點",
+      "numberOfItems": 7,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "台北中山總部",
+          "item": {
+            "@id": "https://yesvisa.org/#node-01"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "台北松江南京店",
+          "item": {
+            "@id": "https://yesvisa.org/#node-02"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "桃園直營中心",
+          "item": {
+            "@id": "https://yesvisa.org/#node-03"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "中壢直營中心",
+          "item": {
+            "@id": "https://yesvisa.org/#node-04"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "台中台灣大道店",
+          "item": {
+            "@id": "https://yesvisa.org/#node-05"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "中捷北屯店",
+          "item": {
+            "@id": "https://yesvisa.org/#node-06"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "南崁服務點",
+          "item": {
+            "@id": "https://yesvisa.org/#node-07"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "script": 3,
+    "data": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://yesvisa.org/ai/#webpage",
+          "url": "https://yesvisa.org/ai/",
+          "name": "台胞證常見問題與辦理指南",
+          "inLanguage": "zh-TW",
+          "about": {
+            "@id": "https://yesvisa.org/#organization"
+          },
+          "speakable": {
+            "@type": "SpeakableSpecification",
+            "cssSelector": [
+              ".ai-tldr",
+              ".ai-conclusion"
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://yesvisa.org/ai/#faq",
+          "url": "https://yesvisa.org/ai/",
+          "inLanguage": "zh-TW",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "2027 台胞證照片有哪些規定？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "照片須符合台胞證的尺寸、白底、五官清楚及近期拍攝等要求；不確定時可到門市免費拍攝證件照一組（共六張）。 <a href=\"https://yesvisa.org/taiwan-compatriot-permit/photo/\">查看台胞證照片完整規定</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "辦台胞證要留護照正本嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "申辦仍須核對護照資料；符合新中旅快簽現場查驗流程的案件，護照完成晶片查驗後可當場帶回。 <a href=\"https://yesvisa.org/taiwan-compatriot-permit/no-passport/\">查看免留護照辦理方式</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "辦台胞證會收走身分證正本嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "身分證正本主要用於現場核驗，原則上不會留置；特殊案件仍依預審結果準備。 <a href=\"https://yesvisa.org/ai/taiwan-compatriot-permit-id-card-original/\">查看身分證查驗流程</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "第一次辦台胞證要帶什麼？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "一般要準備有效護照、身分證及合格照片；未成年、特殊出生地或改名案件會增加文件。 <a href=\"https://yesvisa.org/taiwan-compatriot-permit/first-application/\">查看首次申辦文件清單</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "台胞證過期如何換發？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "通常需準備護照、身分證、舊台胞證與照片；舊證是否繳回及其他文件要依案件確認。 <a href=\"https://yesvisa.org/taiwan-compatriot-permit/expired/\">查看過期換發完整說明</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "台胞證效期剩不到半年可以提前換嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "可以評估提前換發，尤其近期有行程時更應預留工作天；剩不到半年不等於一定不能入境。 <a href=\"https://yesvisa.org/ai/renew-taiwan-compatriot-permit-under-six-months/\">查看提前換發條件</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "台胞證照片可以用手機拍嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "可以自行拍攝，但背景、光線、尺寸與臉部比例都要合格；不想承擔退件風險可到門市免費拍攝證件照一組（共六張）。 <a href=\"https://yesvisa.org/ai/taiwan-compatriot-permit-phone-photo/\">查看手機拍照注意事項</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "未成年與嬰兒辦台胞證要帶什麼？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "文件會依年齡、出生地與監護人狀況不同，常見包含護照、戶口名簿或戶籍謄本及監護人資料。 <a href=\"https://yesvisa.org/ai/minor-infant-taiwan-compatriot-permit/\">查看未成年申辦文件</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "父母離婚後如何替未成年子女辦台胞證？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "應先確認監護權及戶籍記事，並依個案準備監護人身分與關係證明，避免到場後補件。 <a href=\"https://yesvisa.org/ai/divorced-parents-minor-permit/\">查看監護權文件說明</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "改過名字如何辦台胞證？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "姓名變更後通常要用戶籍謄本記事欄佐證，並確認身分證、護照與申請資料一致。 <a href=\"https://yesvisa.org/ai/name-change-taiwan-compatriot-permit/\">查看改名申辦文件</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "雙重國籍可以辦台胞證嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "要依台灣戶籍、身分狀態及使用的護照判斷，不能只憑持有外國護照直接認定。 <a href=\"https://yesvisa.org/ai/dual-nationality-taiwan-compatriot-permit/\">查看雙重國籍申辦規定</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "役男與國軍人員可以辦台胞證嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "申辦台胞證與能否出境是兩件事；仍須另外確認役男或軍職人員適用的出境規定。 <a href=\"https://yesvisa.org/ai/military-service-taiwan-compatriot-permit/\">查看役男與軍職提醒</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "出生地在大陸如何第一次辦台胞證？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "通常需依年齡與戶籍狀況準備註銷、未落戶或其他公安證明，建議送件前先預審。 <a href=\"https://yesvisa.org/ai/mainland-born-first-permit/\">查看大陸出生首辦文件</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "原住民辦台胞證要注意什麼？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "重點是姓名、羅馬拼音及各證件資料一致；姓名形式特殊時應先比對護照與戶籍資料。 <a href=\"https://yesvisa.org/ai/indigenous-name-taiwan-compatriot-permit/\">查看姓名拼音注意事項</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "台胞證遺失怎麼補辦？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "新中旅快簽受理的台灣遺失案件可填公司專用表，不必另附報案單；仍須準備身分與護照資料。 <a href=\"https://yesvisa.org/taiwan-compatriot-permit/lost/\">查看遺失補辦流程</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "在大陸遺失台胞證怎麼辦？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "應儘快向當地出入境管理單位確認補辦或一次性出境文件，並同步聯絡航空公司確認返台文件。 <a href=\"https://yesvisa.org/ai/lost-permit-in-mainland-china/\">查看在大陸遺失處理方式</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "到機場才發現台胞證過期怎麼辦？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "過期證件通常不能正常通關，應立即確認航班能否更改並評估急件；是否來得及仍要看文件與時間。 <a href=\"https://yesvisa.org/ai/expired-permit-at-airport/\">查看機場發現過期的補救方式</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "台胞證效期不到半年可以入境嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "效期不足半年不代表證件立即失效，但仍要確認行程期間有效、卡片可讀及航空公司查驗要求。 <a href=\"https://yesvisa.org/ai/permit-validity-under-six-months-entry/\">查看不足半年入境說明</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "台胞證12小時急件怎麼辦？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "12小時件須先確認文件完整、當日收件時間與案件資格，核准與實際取件時間仍以受理結果為準。 <a href=\"https://yesvisa.org/ai/taiwan-compatriot-permit-12-hour-express/\">查看12小時急件條件</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "台胞證24小時急件怎麼算？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "24小時件通常依收件時間計算隔日取件，1天急件原則上有上午11點截止時間，應先確認當日安排。 <a href=\"https://yesvisa.org/ai/taiwan-compatriot-permit-24-hour-express/\">查看24小時急件算法</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "辦理台胞證需要幾個工作天？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "工作天通常不含送件當天與假日；實際可選一般件或急件，並應依出發日期倒推。 <a href=\"https://yesvisa.org/ai/taiwan-compatriot-permit-processing-time/\">查看工作天計算方式</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "2027 台胞證費用多少？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "費用依首辦、換發、遺失、出生地及速度不同；台灣出生首辦7天方案目前為NT$500。 <a href=\"https://yesvisa.org/taiwan-compatriot-permit/price/\">查看完整費用表</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "週末與假日可以辦台胞證嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "新中旅快簽部分門市週六或週日營業，各店時間不同；出發前應先查門市當日營業資訊。 <a href=\"https://yesvisa.org/taiwan-compatriot-permit/holiday-service/\">查看週末營業門市</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "台胞證可以跨店取件嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "符合條件的3天以下案件可安排跨區取件，仍須在送件前確認取件門市與物流時間。 <a href=\"https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/\">查看跨店取件條件</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "台胞證可以郵寄辦理嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "可以先用LINE完成文件與照片預審，再依專員指示掛號寄送；工作天不包含雙向郵寄時間。 <a href=\"https://yesvisa.org/ai/mail-application-taiwan-compatriot-permit/\">查看郵寄辦理流程</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "台胞證可以請親友代辦或代領嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "一般案件可請親友協助送件或憑實體取件憑證代領；特殊案件與收據遺失時需另外核對。 <a href=\"https://yesvisa.org/ai/proxy-application-pickup-taiwan-compatriot-permit/\">查看代辦與代領規定</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "台胞證效期是幾年，換發後號碼會改嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "五年期卡式台胞證通常有效5年；換發、改名或遺失補辦後，核心8位號碼原則上不變。 <a href=\"https://yesvisa.org/ai/taiwan-compatriot-permit-validity-number/\">查看效期與號碼規則</a>"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "持台胞證可以去香港或澳門嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "持有效台胞證可依香港、澳門現行規定辦理入境，通常可獲最多30天停留；最終仍由當地入境機關決定。 <a href=\"https://yesvisa.org/ai/taiwan-compatriot-permit-hong-kong-macau/\">查看港澳入境與轉機說明</a>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

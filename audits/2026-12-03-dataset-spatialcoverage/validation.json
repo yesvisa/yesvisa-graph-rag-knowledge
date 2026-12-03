@@ -1,0 +1,66 @@
+{
+  "status": "passed_captured_production_evidence_validation",
+  "evidence_date": "2026-12-03",
+  "scope": "Reproducible local checks of saved production JSON-LD and publication receipts. This script does not re-run Google tests, recrawl websites, or prove final indexing/AI visibility.",
+  "routing_exact_type_changes": [
+    {
+      "script": 2,
+      "path": "/spatialCoverage/0/@type",
+      "before": "City",
+      "after": "Place",
+      "kind": "scalar"
+    },
+    {
+      "script": 2,
+      "path": "/spatialCoverage/1/@type",
+      "before": "AdministrativeArea",
+      "after": "Place",
+      "kind": "scalar"
+    },
+    {
+      "script": 3,
+      "path": "/@graph/0/spatialCoverage/0/@type",
+      "before": "City",
+      "after": "Place",
+      "kind": "scalar"
+    },
+    {
+      "script": 3,
+      "path": "/@graph/0/spatialCoverage/1/@type",
+      "before": "AdministrativeArea",
+      "after": "Place",
+      "kind": "scalar"
+    }
+  ],
+  "routing_all_31_id_occurrences_preserved": true,
+  "routing_other_content_and_v3_unchanged": true,
+  "ai_one_v4_dataset_equals_canonical_metadata": true,
+  "ai_faq_question_count": 28,
+  "ai_original_content_preservation_record_passed": true,
+  "v4_fixed_release_downloads_and_counts_match": true,
+  "gsc_status": "validation_started",
+  "remaining_optional_warning": "V4 license field missing",
+  "artifact_sha256": {
+    "audits/2026-12-03-dataset-spatialcoverage/README.md": "f1f8da8ba500f498d27019801c534ef3740ac196271d1211a3af930167deb284",
+    "audits/2026-12-03-dataset-spatialcoverage/baseline/baseline-manifest.json": "b5ba3de2af6e5f476d21f76db28fefd6aa6cdcd8addfe64d7e176e8a6361b0fb",
+    "audits/2026-12-03-dataset-spatialcoverage/baseline/live-script-0.jsonld": "eceebf7bcedb88552aeff40d08651d5e945e4c6a7fb90e7f4dd81b65302f0db7",
+    "audits/2026-12-03-dataset-spatialcoverage/baseline/live-script-1.jsonld": "3ac0dfac2c235d1ac965abfeab57db66c39882ad405af1473ab4dcfe900fff0d",
+    "audits/2026-12-03-dataset-spatialcoverage/baseline/live-script-2.jsonld": "b4c49582fdab2a3c2cfe6e75fdef8ae61e9a91c9530e07c3854ff5c6dae28e41",
+    "audits/2026-12-03-dataset-spatialcoverage/baseline/live-script-3.jsonld": "86ca34df141e38c211f191652269af345d55b60de6d65f159e4d57bf98fbb7e1",
+    "audits/2026-12-03-dataset-spatialcoverage/baseline/live-script-4.jsonld": "39485f7564752d2bd3f4c08c0ad64df9a6e8413a40ee29e89feeda09ed10916e",
+    "audits/2026-12-03-dataset-spatialcoverage/content-preservation.json": "4ca06595713b2116ce785fc0d96dfb5459d2bd889a764918a72af08717377623",
+    "audits/2026-12-03-dataset-spatialcoverage/deployment-status.json": "91d8818c7b5ef3eed923f89b8be999a3cfaa05adb87f713d90f789ebd7baa41a",
+    "audits/2026-12-03-dataset-spatialcoverage/google-live-test-results.json": "8a50605f33ac44c9fe4d37edf4e452b31de2fbcd9170f94654ecedf039610e99",
+    "audits/2026-12-03-dataset-spatialcoverage/independent-live-validation.json": "d13592c0518d7ec425fc9cc30e2005fd739c378ad50f9a1a49325e58ed1b90a9",
+    "audits/2026-12-03-dataset-spatialcoverage/live-ai-scripts.json": "171afe77f8157493343134e0b4096f9f0ee7b21bbe8413780e69157c988b5895",
+    "audits/2026-12-03-dataset-spatialcoverage/live-routing-scripts.json": "9ee3fca2bb7995d6c70e2d2149a0c9c0bf59e70d9c444c5fdf3548ceb54d7d41",
+    "audits/2026-12-03-dataset-spatialcoverage/predeployment-google-code-tests.json": "51636ff5bbed3102004afc4dd050fd0017a3b40a2d4465630cf87a9fb7012157",
+    "audits/2026-12-03-dataset-spatialcoverage/replacement-script-2.jsonld": "fc26af057593f4406124c5dd4f58eb2e6f50e3026fe551a9cff4da265e9b7b09",
+    "audits/2026-12-03-dataset-spatialcoverage/replacement-script-3.jsonld": "ff1cc9772373582c9eceda1831c34025e16731e3c377e5082d98962274b22be9",
+    "audits/2026-12-03-dataset-spatialcoverage/replacement-scripts.html": "d0d5e4fcf5bf615cb69568b729bd135417e300d665d31fc44effa7e674fdb435",
+    "audits/2026-12-03-dataset-spatialcoverage/v4-published-section.html": "06a9b1a58f253f3fa93def1b4a82de68fb6aa89dc201c30aa95ebc4f057c0de3",
+    "audits/2026-12-03-dataset-spatialcoverage/v4-release-evidence.json": "f3f39a53848493b1bf621f0bb1b8c34b45821c8cbe3b74cdb2e96d6d5512b431",
+    "audits/2026-12-03-dataset-spatialcoverage/validate.py": "afcf7586bc4fe1a512147d36cb51e262a6e33907976600d1c43121b430c010a3",
+    "datasets/v4/metadata/dataset.jsonld": "711940e8d4c5229d18d85837f1ff70ee9628f0f0061e75932392704c516e169c"
+  }
+}

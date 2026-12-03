@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checked_date": "2026-12-03",
+  "method": "Exact UTF-8 post_content comparison of authenticated WordPress reads before and after publication.",
+  "original_content_preserved": true,
+  "only_changes": [
+    "Append the V4 section and Dataset script after the unique existing conclusion paragraph",
+    "Add scroll-margin-top:130px on the new section"
+  ],
+  "v4_section_count": 1,
+  "original_faq_count": 28,
+  "original_faq_object_unchanged": true,
+  "before_sha256": "0556f0fc8165168f0eff7459640104066058682c40717069c36bec3f2e5e5348",
+  "after_sha256": "7a68f835c3ff782389481c611a4fccc1daa15a13d01ef936d7b22bfa6860b04f",
+  "public_evidence": "independent-live-validation.json",
+  "note": "Raw page backups and WordPress revision history remain available for rollback. Raw backups are not needed to reproduce the public JSON-LD checks."
+}

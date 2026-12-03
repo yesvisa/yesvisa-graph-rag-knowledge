@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "date": "2026-12-03",
+  "method": "Independent comparison of root-saved live JSON-LD evidence with captured baseline and approved local artifacts. No remote calls, browser use, or remote mutations in this audit.",
+  "checks": {
+    "routing_script_count_five": true,
+    "routing_exact_four_scalar_type_changes": true,
+    "routing_all_id_paths_values_unchanged": true,
+    "routing_scripts_0_1_4_unchanged": true,
+    "routing_script_2_matches_approved_replacement": true,
+    "routing_script_3_matches_approved_replacement": true,
+    "routing_graph_siblings_unchanged": true,
+    "routing_v3_dataset_unique_and_unchanged": true,
+    "ai_v4_dataset_unique": true,
+    "ai_v4_matches_reviewed_metadata": true,
+    "ai_faq_page_unique": true,
+    "ai_faq_question_count_28": true,
+    "ai_existing_faq_content_unchanged": true
+  },
+  "routing": {
+    "changes": [
+      {
+        "script": 2,
+        "path": "/spatialCoverage/0/@type",
+        "before": "City",
+        "after": "Place",
+        "kind": "scalar"
+      },
+      {
+        "script": 2,
+        "path": "/spatialCoverage/1/@type",
+        "before": "AdministrativeArea",
+        "after": "Place",
+        "kind": "scalar"
+      },
+      {
+        "script": 3,
+        "path": "/@graph/0/spatialCoverage/0/@type",
+        "before": "City",
+        "after": "Place",
+        "kind": "scalar"
+      },
+      {
+        "script": 3,
+        "path": "/@graph/0/spatialCoverage/1/@type",
+        "before": "AdministrativeArea",
+        "after": "Place",
+        "kind": "scalar"
+      }
+    ],
+    "unexpected_differences": [],
+    "id_occurrence_count": 31,
+    "v3_id": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/#dataset",
+    "v3_canonical_json_sha256": "42c144e6a2149342ce872db2ef4a790d120664017574709de94c837c20f971ef"
+  },
+  "ai": {
+    "v4_id": "https://yesvisa.org/ai/#rag-v4-dataset",
+    "v4_canonical_json_sha256": "fb0446104c50331114f5fe93e0481ebb2079b22de4a7a22e4e2913212bb1aa44",
+    "reviewed_draft_file_sha256": "711940e8d4c5229d18d85837f1ff70ee9628f0f0061e75932392704c516e169c",
+    "faq_ids": [
+      "https://yesvisa.org/ai/#faq"
+    ],
+    "faq_question_counts": [
+      28
+    ],
+    "faq_canonical_json_sha256": "a0ce7c0f4e78f2c03029e50e2adaae6ccb407132f2ee655c631c2f107da39f1e"
+  },
+  "input_file_sha256": {
+    "deployment/live-routing-scripts.json": "9ee3fca2bb7995d6c70e2d2149a0c9c0bf59e70d9c444c5fdf3548ceb54d7d41",
+    "deployment/live-ai-scripts.json": "171afe77f8157493343134e0b4096f9f0ee7b21bbe8413780e69157c988b5895",
+    "deployment/ai-before.html": "0556f0fc8165168f0eff7459640104066058682c40717069c36bec3f2e5e5348",
+    "deliverables/replacement-script-2.jsonld": "fc26af057593f4406124c5dd4f58eb2e6f50e3026fe551a9cff4da265e9b7b09",
+    "deliverables/replacement-script-3.jsonld": "ff1cc9772373582c9eceda1831c34025e16731e3c377e5082d98962274b22be9",
+    "deliverables/current-v4-dataset.jsonld": "711940e8d4c5229d18d85837f1ff70ee9628f0f0061e75932392704c516e169c",
+    "deliverables/baseline/live-script-0.jsonld": "eceebf7bcedb88552aeff40d08651d5e945e4c6a7fb90e7f4dd81b65302f0db7",
+    "deliverables/baseline/live-script-1.jsonld": "3ac0dfac2c235d1ac965abfeab57db66c39882ad405af1473ab4dcfe900fff0d",
+    "deliverables/baseline/live-script-2.jsonld": "b4c49582fdab2a3c2cfe6e75fdef8ae61e9a91c9530e07c3854ff5c6dae28e41",
+    "deliverables/baseline/live-script-3.jsonld": "86ca34df141e38c211f191652269af345d55b60de6d65f159e4d57bf98fbb7e1",
+    "deliverables/baseline/live-script-4.jsonld": "39485f7564752d2bd3f4c08c0ad64df9a6e8413a40ee29e89feeda09ed10916e"
+  },
+  "google_and_gsc_scope_note": "Google public URL test results and GSC validation submission were reported by root and are not independently rechecked by this local-only audit."
+}

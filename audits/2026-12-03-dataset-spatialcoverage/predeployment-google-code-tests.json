@@ -1,0 +1,36 @@
+{
+  "status": "legacy_correction_and_v4_draft_code_tests_verified",
+  "test_date": "2026-12-03",
+  "evidence_reported_by": "root agent, Google Rich Results Test browser observation",
+  "input_scope": "Two isolated Dataset objects extracted from the GSC cached HTML for the 2026-12-01 crawl. These code-mode tests did not include the complete current live page or all sibling graph nodes.",
+  "changed_values": "Only four direct spatialCoverage @type scalar values: City or AdministrativeArea to Place.",
+  "before": {
+    "url": "https://search.google.com/test/rich-results/result/r%2Fdatasets?id=Hl-ExsJKIbwECH_c_2cDhg",
+    "valid_datasets": 2,
+    "noncritical_spatialCoverage_warnings_per_dataset": 2,
+    "total_noncritical_spatialCoverage_warnings": 4
+  },
+  "after": {
+    "url": "https://search.google.com/test/rich-results/result/r%2Fdatasets?id=PIBfUl-PZZvNThj8t9CE4Q",
+    "valid_datasets": 2,
+    "total_warnings": 0
+  },
+  "full_live_page_after_change_tested": false,
+  "production_edited": false,
+  "gsc_validate_fix_submitted": false,
+  "gsc_persistence_or_clearance_verified": false,
+  "v4_draft_google_test": {
+    "status": "valid_with_one_optional_license_warning",
+    "artifact": "../../datasets/v4/metadata/dataset.jsonld",
+    "artifact_sha256": "711940e8d4c5229d18d85837f1ff70ee9628f0f0061e75932392704c516e169c",
+    "url": "https://search.google.com/test/rich-results/result/r%2Fdatasets?id=0jvY2axICPA8ivVEALGjXQ",
+    "valid_datasets": 1,
+    "critical_errors": 0,
+    "noncritical_warnings": 1,
+    "warning": "license field missing (optional)",
+    "spatialCoverage_warnings": 0,
+    "input_scope": "Standalone proposed V4 Dataset JSON-LD in Google code mode; proposed metadata and visible block are not published on the website.",
+    "code_characters": 2832
+  },
+  "record_scope": "Historical predeployment code-mode tests. The false publication flags describe that stage only. See google-live-test-results.json and deployment-status.json for the completed production publication."
+}

@@ -1,0 +1,12 @@
+{
+  "source_page": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
+  "observed_on": "2026-12-03",
+  "source_method": "Root-saved live application/ld+json scripts, read-only capture",
+  "sha256": {
+    "live-script-0.jsonld": "eceebf7bcedb88552aeff40d08651d5e945e4c6a7fb90e7f4dd81b65302f0db7",
+    "live-script-1.jsonld": "3ac0dfac2c235d1ac965abfeab57db66c39882ad405af1473ab4dcfe900fff0d",
+    "live-script-2.jsonld": "b4c49582fdab2a3c2cfe6e75fdef8ae61e9a91c9530e07c3854ff5c6dae28e41",
+    "live-script-3.jsonld": "86ca34df141e38c211f191652269af345d55b60de6d65f159e4d57bf98fbb7e1",
+    "live-script-4.jsonld": "39485f7564752d2bd3f4c08c0ad64df9a6e8413a40ee29e89feeda09ed10916e"
+  }
+}

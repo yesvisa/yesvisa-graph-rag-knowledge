@@ -1,0 +1,36 @@
+{
+  "status": "published",
+  "publication_date": "2026-12-03",
+  "timezone": "Asia/Taipei",
+  "website": {
+    "routing_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
+    "ai_url": "https://yesvisa.org/ai/#rag-v4-dataset",
+    "routing_matched_fields_replaced": 2,
+    "routing_scalar_type_changes": 4,
+    "routing_existing_id_occurrences_preserved": 31,
+    "ai_section_insertions": 1,
+    "original_ai_faq_count": 28,
+    "wordpress_revisions_created": true,
+    "visible_section_and_jsonld_published": true
+  },
+  "hugging_face": {
+    "repo": "yesvisa/taiwan-yesvisa-entity-dataset",
+    "readme_commit": "03575d8dc09f08d61e75e5e1acc27138b663f09d",
+    "metadata_commit": "80fa5d9027a705ed5047b56a215a69950e54361a",
+    "metadata_path": "yesvisa_rag_v4_dataset.jsonld",
+    "metadata_readback_json_equals_live_website": true,
+    "readme_edit_readback_exact_match": true
+  },
+  "github": {
+    "metadata_path": "datasets/v4/metadata/dataset.jsonld",
+    "audit_path": "audits/2026-12-03-dataset-spatialcoverage",
+    "commit_reference": "The Git commit containing this record is the publication receipt.",
+    "observed_schema_snapshot_overwritten": false
+  },
+  "v4_index_rebuilt": false,
+  "v4_release_revision": "da29f1bd4da8e7caea5b1598a3ce5116496dcbed",
+  "gsc_status": "validation_started",
+  "gsc_final_clearance_confirmed": false,
+  "ai_overview_inclusion_confirmed": false,
+  "remaining_optional_warning": "V4 Dataset license missing; source-specific licenses preserved without inventing a blanket grant."
+}

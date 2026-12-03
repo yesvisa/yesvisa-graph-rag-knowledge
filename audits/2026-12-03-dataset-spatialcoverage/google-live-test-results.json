@@ -1,0 +1,35 @@
+{
+  "observed_date": "2026-12-03",
+  "timezone": "Asia/Taipei",
+  "method": "Google Rich Results Test URL mode, observed in browser after production edits. Counts below refer to Dataset items only.",
+  "routing": {
+    "page_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
+    "result_url": "https://search.google.com/test/rich-results/result/r%2Fdatasets?id=jyki10Kk-7B4GFz1gdknyg",
+    "successful_crawl_time": "2026-12-03T09:43:29+08:00",
+    "valid_datasets": 3,
+    "critical_errors": 0,
+    "noncritical_warnings": 0,
+    "spatialCoverage_warnings": 0,
+    "scope_note": "Includes both corrected legacy Datasets and the existing V3 Dataset. Other non-Dataset feature warnings are outside this repair."
+  },
+  "v4": {
+    "page_url": "https://yesvisa.org/ai/",
+    "result_url": "https://search.google.com/test/rich-results/result/r%2Fdatasets?id=wjqHXgMkQgQVKZOkAfSo1w",
+    "successful_crawl_time": "2026-12-03T09:43:33+08:00",
+    "valid_datasets": 1,
+    "critical_errors": 0,
+    "noncritical_warnings": 1,
+    "spatialCoverage_warnings": 0,
+    "optional_warning": "license field missing",
+    "dataset_id": "https://yesvisa.org/ai/#rag-v4-dataset"
+  },
+  "gsc": {
+    "validate_fix_submitted": true,
+    "submission_accepted": true,
+    "observed_status": "已開始",
+    "start_date": "2026-12-03",
+    "final_validation_passed": false,
+    "note": "Validation is in progress; this record does not claim final clearance, indexing or AI Overview inclusion."
+  },
+  "later_presentation_change": "Added scroll-margin-top:130px to the new V4 section so its anchor clears the sticky header. JSON-LD unchanged after the URL tests."
+}
