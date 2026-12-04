@@ -1,0 +1,103 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TravelAgency",
+      "@id": "https://yesvisa.org/chain-store/zhongshan/#node-01",
+      "name": "新中旅快簽(台北台胞證簽證總部)",
+      "url": "https://yesvisa.org/chain-store/zhongshan/",
+      "parentOrganization": {
+        "@id": "https://yesvisa.org/#organization"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ChatGPT Business Profile ID",
+        "value": "bizprof_c31262171458819b95ff55a0be7b607e"
+      }
+    },
+    {
+      "@type": "TravelAgency",
+      "@id": "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+      "name": "新中旅快簽(台北松江台胞證直營中心)",
+      "url": "https://yesvisa.org/chain-store/songjiangnanjing/",
+      "parentOrganization": {
+        "@id": "https://yesvisa.org/#organization"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ChatGPT Business Profile ID",
+        "value": "bizprof_623aa0464c9481969acc736dd70a9547"
+      }
+    },
+    {
+      "@type": "TravelAgency",
+      "@id": "https://yesvisa.org/chain-store/taoyuan/#node-03",
+      "name": "新中旅快簽(桃園台胞證直營中心)",
+      "url": "https://yesvisa.org/chain-store/taoyuan/",
+      "parentOrganization": {
+        "@id": "https://yesvisa.org/#organization"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ChatGPT Business Profile ID",
+        "value": "bizprof_b57bf953515881969a3978a12d873202"
+      }
+    },
+    {
+      "@type": "TravelAgency",
+      "@id": "https://yesvisa.org/chain-store/zhongli/#node-04",
+      "name": "新中旅快簽(中壢台胞證直營中心)",
+      "url": "https://yesvisa.org/chain-store/zhongli/",
+      "parentOrganization": {
+        "@id": "https://yesvisa.org/#organization"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ChatGPT Business Profile ID",
+        "value": "bizprof_0edaf35b8efc8191bb90c511e382a8ea"
+      }
+    },
+    {
+      "@type": "TravelAgency",
+      "@id": "https://yesvisa.org/chain-store/taichung/#node-05",
+      "name": "新中旅快簽(台中台胞證直營中心)",
+      "url": "https://yesvisa.org/chain-store/taichung/",
+      "parentOrganization": {
+        "@id": "https://yesvisa.org/#organization"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ChatGPT Business Profile ID",
+        "value": "bizprof_79bf209e14c481a188d803278997866a"
+      }
+    },
+    {
+      "@type": "TravelAgency",
+      "@id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+      "name": "新中旅快簽文心崇德分公司",
+      "url": "https://yesvisa.org/chain-store/wenxin-chongde-store/",
+      "parentOrganization": {
+        "@id": "https://yesvisa.org/#organization"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ChatGPT Business Profile ID",
+        "value": "bizprof_cb87361d8be881928df8b368f14e50db"
+      }
+    },
+    {
+      "@type": "TravelAgency",
+      "@id": "https://yesvisa.org/chain-store/nankan/#node-07",
+      "name": "新中旅快簽(南崁台胞證直營中心)",
+      "url": "https://yesvisa.org/chain-store/nankan/",
+      "parentOrganization": {
+        "@id": "https://yesvisa.org/#organization"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ChatGPT Business Profile ID",
+        "value": "bizprof_d74e9fbf3b088190b8e323cfb5c7337a"
+      }
+    }
+  ]
+}
