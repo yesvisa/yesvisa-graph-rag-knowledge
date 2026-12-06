@@ -74,7 +74,7 @@ class DirectTests(unittest.TestCase):
         for option in ["日期還沒定","找門市"]:
             self.ask("辦台胞證")
             self.ask(option)
-            self.assertEqual(self.actions()[0]["label"],"台北")
+            self.assertEqual(self.actions()[0]["label"],"台北" if option=="日期還沒定" else "台北中山店")
         n=len(self.fixture.sender.messages)
         self.ask("真人客服")
         self.assertEqual(self.postback(),[{"state":"human_chat"}])
@@ -85,6 +85,21 @@ class DirectTests(unittest.TestCase):
         self.assertEqual(self.postback(selected="2027-02-30"),[])
         self.assertEqual(self.postback(mode="standby"),[])
         self.assertEqual(self.fixture.sender.calls,[])
+
+    def test_reservations_hours_and_store_selection(self):
+        for text in ("要預約嗎？","需要預約嗎","我想預約","線上預約","預約","台胞證要先預約嗎","營業時間","週日有開嗎"):
+            _, body = self.ask(text)
+            self.assertIn("不用預約",body)
+            self.assertIn("台北中山店　10:00–19:30",body)
+            self.assertIn("台北松江南京店　09:00–18:30",body)
+            self.assertIn("台中台灣大道店　09:00–18:00",body)
+            self.assertIn("您想去哪一間門市辦理",body)
+            self.assertEqual(len(self.actions()),8)
+        self.assertIn("5 號出口", self.ask("中山店")[1])
+        self.ask("營業時間")
+        self.assertIn("週日公休",self.ask("南崁店")[1])
+        self.assertIn("同事",self.ask("我想取消預約")[1])
+        self.assertEqual(self.ask("營業時間")[0],"human_chat")
 
     def test_customer_flow(self):
         st,reply=self.ask("我要辦台胞證")
@@ -111,7 +126,7 @@ class DirectTests(unittest.TestCase):
         self.assertEqual(self.ask("查件進度")[0],"silent")
         self.assertEqual(self.ask("繼續")[0],"human_chat")
         self.assertIn("恢復",self.ask("恢復AI客服")[1])
-        self.assertEqual(self.ask("營業時間")[0],"silent")
+        self.assertIn("您想去哪一間",self.ask("營業時間")[1])
         self.ask("private-invite","staff")
         self.assertIn("給同事的草稿",self.ask("擬稿 護照查驗","staff")[1])
         self.assertIn("很簡單",self.ask("辦台胞證","staff")[1])

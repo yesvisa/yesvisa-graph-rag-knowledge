@@ -18,7 +18,7 @@ SPECIAL = re.compile(r"未成年|未滿|小孩|小朋友|孩子|兒童|寶寶|�
 TRAVEL_DATE = re.compile(r"\d{1,2}\s*(?:[/月.-]\s*\d{1,2}|[號日])|明早|明[天晚晨]|後天|[下本這](?:個)?(?:週|周|星期|禮拜)|(?:星期|週|周|禮拜)[一二三四五六日天]|尚未決定|還沒[訂定決]|不確定|未確定|還不確定")
 PERMIT = re.compile(r"台胞[証證]|台包證|首辦|第一次辦|新辦|換[領發]|續[辦期]|補[發辦]|舊證|辦證|辦理文件|準備.{0,4}(資料|文件)|要帶什麼|要準備什麼|^(文件|資料|辦理|需要什麼)$")
 OTHER = re.compile(r"越南|越簽|泰簽|泰國|美簽|澳簽|台灣護照|辦護照|護照換發|換護照|護照代辦|港簽|網卡")
-NATIVE = set("""查件進度 我要辦護照! 各國簽證辦理! 網卡資訊 網卡 時間與地點! 護照委任書 聯繫客服! 聯繫客服 人不在台灣 需要預約嗎 我想預約 預約 線上預約 我要辦護照 營業時間 開到幾點 上班時間 位置 地點 在哪裡 地址 幾號出口 捷運站 電話 聯絡 在哪 那哪 你們在哪裡 請問你們在哪裡 你們在哪個捷運站 地址為何呢 地址為何 靠近哪裡 國外出生 5 美國出生""".split())
+NATIVE = set("""查件進度 我要辦護照! 各國簽證辦理! 網卡資訊 網卡 時間與地點! 護照委任書 聯繫客服! 聯繫客服 人不在台灣 我要辦護照 位置 地點 在哪裡 地址 幾號出口 捷運站 電話 聯絡 在哪 那哪 你們在哪裡 請問你們在哪裡 你們在哪個捷運站 地址為何呢 地址為何 靠近哪裡 國外出生 5 美國出生""".split())
 BRANCHES = {
     "中山": ("zhongshan","台北中山店","到捷運中山站，5 號出口左轉就是中山京鑽大樓。搭電梯到 4 樓 3 室（南京西路 41 號）。"),
     "松江": ("songjiangnanjing","台北松江南京店","到捷運松江南京站，4 號出口直走約 50 公尺，到大華大樓 4 樓 C 室（松江路 75-1 號）。"),
@@ -49,6 +49,29 @@ REGIONS = {
     "桃園": ("桃園", "中壢", "南崁"),
     "台中": ("台灣大道", "崇德"),
 }
+# Standard hours published by the seven operating stores. Holidays use store announcements.
+WEEKDAY_HOURS = {
+    "中山": "10:00–19:30", "松江": "09:00–18:30",
+    "桃園": "10:00–19:00", "中壢": "10:00–18:30", "南崁": "10:00–18:00",
+    "台灣大道": "09:00–18:00", "崇德": "10:00–19:00",
+}
+SUNDAY_CLOSED = {"中壢", "南崁", "台灣大道"}
+WEEKEND_HOURS = "11:00–16:00"
+HOURS_QUERY = re.compile(r"營業時間|上班時間|開到幾點|幾點.{0,3}(?:開門|關門|營業|打烊|下班)|(?:週末|[週周]六|[週周]日|星期[六日天]|禮拜[六日天]).{0,6}(?:有開|營業|有上班|有辦理|可以辦|能辦|有沒有開)")
+def store_hours_text(keys):
+    lines = [f"{BRANCHES[key][1]}　{WEEKDAY_HOURS[key]}" for key in keys]
+    sunday = "、".join(BRANCHES[key][1] for key in keys if key not in SUNDAY_CLOSED)
+    sunday_note = "，其餘公休。" if SUNDAY_CLOSED.intersection(keys) else "。"
+    return ("週一至週五\n" + "\n".join(lines) +
+            f"\n\n週六　各店 {WEEKEND_HOURS}\n週日　{sunday} {WEEKEND_HOURS}{sunday_note}" +
+            "\n國定假日及連假依門市公告。")
+
+def choose_store_reply():
+    return ("不用預約，營業時間內直接到門市就可以了！\n\n" +
+            store_hours_text(tuple(BRANCHES)) +
+            "\n\n您想去哪一間門市辦理？點下方門市，我把地址和交通方式傳給您。",
+            "choose_store", False)
+
 FIND_STORE = "找門市"
 DATE_UNDECIDED = "日期還沒定"
 PICKED_DATE = "我的出國日期是 "
@@ -80,6 +103,8 @@ def quick_reply_actions(query, text, step, kind):
         picker = {"type": "datetimepicker", "label": "選出國日期", "data": DATE_ACTION,
                   "mode": "date", "initial": today, "min": today}
         return [picker, message_action(DATE_UNDECIDED), *(maps or [message_action(FIND_STORE)]), human]
+    if step == "choose_store":
+        return [message_action(name) for _, name, _ in BRANCHES.values()] + [human]
     if step == "location":
         region = query.strip().replace("臺","台")
         if region in REGIONS:
@@ -96,14 +121,16 @@ def line_text_message(text, actions=()):
 def branch_route(q):
     # Exact shop button labels resolve the same way as a typed station name.
     for key, (_, name, _) in BRANCHES.items():
-        if q == name:
+        if q in {name, key + "店"} or (q.startswith(("我想去", "我想在", "我要去")) and name in q):
             q = {"桃園": "桃園站前", "台灣大道": "台灣大道", "中山": "中山站"}.get(key, key)
             break
     for pattern, key, lead in ORIGINS:
         if re.search(pattern,q):
             slug, name, path = BRANCHES[key]
-            text = f"您可以到{name}！{lead}{path}\n營業時間和地圖：{DIRECTORY}{slug}/"
-            if key in {"南崁","中壢","台灣大道"}:
+            weekend = "週六" if key in SUNDAY_CLOSED else "週六、日"
+            text = (f"您可以到{name}！{lead}{path}\n平日 {WEEKDAY_HOURS[key]}，{weekend} {WEEKEND_HOURS}。"
+                    f"\n營業時間和地圖：{DIRECTORY}{slug}/")
+            if key in SUNDAY_CLOSED:
                 alt = BRANCHES["崇德" if key == "台灣大道" else "桃園"]
                 text += f"\n這間週日公休。週日可選{alt[1]}（通常 11:00～16:00）。\n{DIRECTORY}{alt[0]}/"
             return text
@@ -116,10 +143,9 @@ def guidance(query, step):
     if q in NATIVE or (q in {"有人嗎?","有人嗎？"} and (now.hour,now.minute) <= (5,21)):
         return "",step,q.startswith("聯繫客服") or q=="查件進度"
     if q == FIND_STORE:
-        return "您想去哪個地區辦理？也可以直接輸入附近的捷運站或火車站。","location",False
+        return choose_store_reply()
     if q in REGIONS:
-        stores = "、".join(BRANCHES[key][1] for key in REGIONS[q])
-        return f"{q}有{stores}。可點下方門市看走法，也可以告訴我附近的站名。","location",False
+        return store_hours_text(REGIONS[q])+"\n\n您想去哪一間門市辦理？也可以直接告訴我附近的站名。","location",False
     if q == DATE_UNDECIDED or q.startswith(PICKED_DATE) and re.fullmatch(r"\d{4}-\d{2}-\d{2}",q[len(PICKED_DATE):]):
         if q == DATE_UNDECIDED:
             ack = "沒問題，大概確定行程時再告訴我們就好。"
@@ -132,6 +158,11 @@ def guidance(query, step):
         return "",step,False
     if re.search(r"人工|真人|客服人員|退款|客訴|投訴|我的.{0,6}進度|案件進度|保證|一定.{0,10}(登機|拿到)|已[經]?送件|我[已經]*付款|這張照片|合格嗎|改.{0,4}取件",q):
         return "這個問題請由門市同事確認。若有出發期限，請留下日期和起飛時間。","",True
+    if re.search(r"取消.{0,4}預約|更改.{0,4}預約|預約.{0,6}(?:取消|更改|改期)|查.{0,4}我的預約", q):
+        return "請在這裡告訴同事您原本聯繫的門市，讓同事幫您確認。","",True
+    store_visit = not OTHER.search(q) or "台胞" in q or "門市" in q
+    if store_visit and ("預約" in q or HOURS_QUERY.search(q)):
+        return choose_store_reply()
     age_match = re.search(r"(?<!\d)(\d{1,2})\s*歲",q)
     age = int(age_match.group(1)) if age_match else None
     unusual = re.search(r"非台灣出生|不是台灣出生|改[過]?名|雙胞胎|監護權|護照.{0,3}(過期|失效)",q)
@@ -155,7 +186,12 @@ def guidance(query, step):
     # Detailed factual questions belong to the existing V4 index.
     if re.search(r"為[什甚]麼|為何|原因|效期|有效期限|照片規[定格]|照片尺寸|晶片查驗|護照查驗|免留|留護照|自己辦|跨區取件|一次性|落地簽|拍照規|郵寄|雙重國籍|代[領取]|電話|營業時間|幾點[開關]|有[沒無]有?營業|可以.{0,3}轉機",q):
         return None,"",False
-    route = branch_route(q)
+    route_query = q
+    if step == "choose_store":
+        selection = re.fullmatch(r"(?:我想去|我想在|我要去|想去|我要|我選|想在)?(中山|松江南京|松江|桃園站前|中壢站前|中壢|南崁|台灣大道|文心崇德)(?:店|門市)?(?:辦理|辦)?[。！! ]*",q)
+        if selection:
+            route_query = selection.group(1)
+    route = branch_route(route_query)
     dated = bool(TRAVEL_DATE.search(q))
     urgent = bool(URGENT.search(q) or re.search(r"明早|出國|出發|起飛|班機|來得及",q))
     permit = bool(PERMIT.search(q))
@@ -183,6 +219,8 @@ def guidance(query, step):
         return body,("" if route and dated else "departure_known_store" if route else "location" if dated else "departure"),False
     if route:
         return route + ("\n\n"+DEPART if step=="departure" and not dated else ""),("departure_known_store" if step=="departure" and not dated else ""),False
+    if step == "choose_store" and len(q) <= 15 and not permit and not urgent and not dated:
+        return "您可以直接點門市名稱，或告訴我附近的捷運站、火車站或行政區。","choose_store",False
     if dated and step=="departure_known_store":
         return "收到，請帶齊上述文件到剛才那間門市，讓同事按您的行程確認收件與取件時間。","",False
     if (dated and step) or (step.startswith("departure") and re.search(r"還沒|未定|沒買|月底|月初|月中|月[份底]?|\d+[:：點]",q)):
