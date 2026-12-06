@@ -26,6 +26,11 @@ from urllib.parse import urlparse
 import httpx
 from fastapi import FastAPI, HTTPException, Request
 
+try:
+    from yesvisa_line_guidance import guidance
+except ImportError:
+    from .yesvisa_line_guidance import guidance
+
 LOGGER = logging.getLogger("yesvisa.line")
 REPLY_ENDPOINT = "https://api.line.me/v2/bot/message/reply"
 MAX_BODY_BYTES = 1_000_000
@@ -59,6 +64,14 @@ class Settings:
     rag_http_token: str = ""
     retrieval_timeout_seconds: float = 8.0
     min_score: float = 0.0
+    channel_id: str = ""
+    pilot_code: str = ""
+    staff_assist: bool = False
+    direct_customers: bool = False
+
+    @property
+    def credentials_configured(self) -> bool:
+        return bool(self.channel_secret and (self.channel_access_token or self.channel_id))
 
     @classmethod
     def from_env(cls) -> "Settings":
@@ -73,6 +86,11 @@ class Settings:
             rag_http_token=os.environ.get("YESVISA_RAG_HTTP_TOKEN", ""),
             retrieval_timeout_seconds=float(os.environ.get("RAG_TIMEOUT_SECONDS", "8")),
             min_score=float(os.environ.get("RAG_MIN_SCORE", "0")),
+            channel_id=os.environ.get("LINE_CHANNEL_ID", "").strip(),
+            pilot_code=os.environ.get("LINE_PILOT_CODE", "").strip(),
+            direct_customers=os.environ.get("LINE_REPLY_AUDIENCE") == "direct",
+            staff_assist=os.environ.get("LINE_REPLY_AUDIENCE", "staff" if
+                os.environ.get("SPACE_ID") == "yesvisa/yesvisa-gemini-rag" else "normal") == "staff",
         )
 
 
@@ -102,6 +120,43 @@ class EventStore:
                 "CREATE TABLE IF NOT EXISTS line_events ("
                 "event_hash TEXT PRIMARY KEY, state TEXT NOT NULL, updated REAL NOT NULL)"
             )
+            db.execute(
+                "CREATE TABLE IF NOT EXISTS line_conversations ("
+                "user_hash TEXT PRIMARY KEY, pilot INTEGER DEFAULT 0, held INTEGER DEFAULT 0)"
+            )
+
+            db.execute("CREATE TABLE IF NOT EXISTS line_steps (user_hash TEXT PRIMARY KEY, step TEXT, expires REAL)")
+
+    def step(self, key):
+        with self._connection() as db:
+            row = db.execute("SELECT step FROM line_steps WHERE user_hash=? AND expires>?", (key,time.time())).fetchone()
+        return row[0] if row else ""
+
+    def set_step(self, key, step):
+        with self._connection() as db:
+            db.execute("DELETE FROM line_steps WHERE expires<=? OR user_hash=?", (time.time(),key))
+            if step:
+                db.execute("INSERT INTO line_steps VALUES (?,?,?)", (key,step,time.time()+3600))
+
+    def conversation(self, key: str) -> tuple[bool, bool]:
+        with self._connection() as db:
+            row = db.execute("SELECT pilot, held FROM line_conversations WHERE user_hash=?", (key,)).fetchone()
+        return tuple(map(bool, row)) if row else (False, False)
+
+    def enroll(self, key: str, *, single: bool = True) -> bool:
+        with self._connection() as db:
+            db.execute("BEGIN IMMEDIATE")
+            existing = db.execute("SELECT user_hash FROM line_conversations WHERE pilot=1 LIMIT 1").fetchone()
+            if single and existing and existing[0] != key:
+                return False
+            db.execute("INSERT INTO line_conversations(user_hash,pilot) VALUES(?,1) "
+                       "ON CONFLICT(user_hash) DO UPDATE SET pilot=1", (key,))
+            return True
+
+    def set_hold(self, key: str, held: bool) -> None:
+        with self._connection() as db:
+            db.execute("INSERT INTO line_conversations(user_hash,held) VALUES(?,?) "
+                       "ON CONFLICT(user_hash) DO UPDATE SET held=excluded.held", (key, int(held)))
 
     def _connection(self) -> sqlite3.Connection:
         return sqlite3.connect(self.path, timeout=5)
@@ -194,10 +249,26 @@ def needs_human(query: str) -> bool:
     if HUMAN_PATTERN.search(query):
         return True
     q = query.lower()
+    if re.search(r"12\s*(?:h|小時)|十二小時|明早.{0,12}(飛機|飛|出發)", q):
+        return True
     friday = bool(re.search(r"週五|周五|星期五|禮拜五", q))
     next_day = bool(re.search(r"24\s*小時|24\s*h|二十四小時|1\s*天|一天|隔天|次日|翌日", q))
     saturday_pickup = bool(re.search(r"週六|周六|星期六|禮拜六", q)) and bool(re.search(r"取件|拿到|拿證|領件", q))
     return friday and (next_day or saturday_pickup)
+
+
+def staff_draft(query: str, answer: dict[str, Any]) -> dict[str, Any]:
+    """A suggestion is returned to the employee's own LINE conversation."""
+    if answer["kind"] == "source_excerpt":
+        body = answer["text"].removeprefix("新中旅快簽官網資料（節錄）：\n")
+    elif answer["kind"] == "human_required":
+        if re.search(r"急件|12\s*(?:h|小時)|十二小時|明早|24\s*(?:h|小時)", query, re.I):
+            body = "您好，急件要看文件是否齊備及當天的收件情況。請問您預計哪天、幾點出發，方便到哪間門市？"
+        else:
+            body = "您好，我來協助您確認。請問您要洽詢哪項服務？如果已經送件，也請告訴我受理的門市。"
+    else:
+        body = "您好，我可以幫您確認。請問您要辦理哪一種證件？"
+    return {**answer, "text": "【給同事的草稿】\n\n" + body}
 
 
 class Retriever:
@@ -234,15 +305,35 @@ class Retriever:
 
 
 class LineSender:
-    def __init__(self, token: str):
-        self.token = token
+    def __init__(self, token: str, channel_id: str = "", secret: str = ""):
+        self.fixed_token = token
+        self.channel_id = channel_id
+        self.secret = secret
+        self.cached_token = ""
+        self.refresh_at = 0.0
+        self.token_lock = asyncio.Lock()
+
+    async def auth_headers(self, client: httpx.AsyncClient) -> dict[str, str]:
+        if self.fixed_token:
+            return {"Authorization": "Bearer " + self.fixed_token}
+        async with self.token_lock:
+            if not self.cached_token or time.monotonic() >= self.refresh_at:
+                response = await client.post("https://api.line.me/oauth2/v3/token", data={
+                    "grant_type": "client_credentials", "client_id": self.channel_id,
+                    "client_secret": self.secret,
+                })
+                response.raise_for_status()
+                issued = response.json()
+                self.refresh_at = time.monotonic() + max(0, int(issued["expires_in"]) - 60)
+                self.cached_token = issued["access_token"]
+        return {"Authorization": "Bearer " + self.cached_token}
 
     async def reply(self, reply_token: str, text: str) -> str:
         # No retry here: a timeout can mean the message was already accepted.
         async with httpx.AsyncClient(timeout=5.0) as client:
             response = await client.post(
                 REPLY_ENDPOINT,
-                headers={"Authorization": "Bearer " + self.token},
+                headers=await self.auth_headers(client),
                 json={"replyToken": reply_token, "messages": [{"type": "text", "text": text}]},
             )
         if 200 <= response.status_code < 300:
@@ -258,13 +349,15 @@ def create_app(
     sender: Any | None = None,
 ) -> FastAPI:
     settings = settings or Settings.from_env()
-    if settings.live and (not settings.channel_secret or not settings.channel_access_token):
+    if settings.live and not settings.credentials_configured:
         raise RuntimeError("Live mode requires LINE channel secret and channel access token")
     retriever = Retriever(settings, search)
     events = EventStore(settings.database_path)
-    sender = sender or LineSender(settings.channel_access_token)
+    sender = sender or LineSender(settings.channel_access_token, settings.channel_id, settings.channel_secret)
     app = FastAPI(title="YesVisa LINE RAG Adapter", docs_url=None, redoc_url=None, openapi_url=None)
     app.state.settings = settings
+    app.state.pilot_reply_accepted = False
+    app.state.customer_reply_accepted = False
 
     @app.get("/healthz")
     async def healthz() -> dict[str, Any]:
@@ -306,30 +399,90 @@ def create_app(
             source = event.get("source", {})
             if not isinstance(message, dict) or not isinstance(source, dict):
                 continue
-            if message.get("type") != "text" or source.get("type") != "user":
+            attachment = settings.direct_customers and message.get("type") in {"image","file"}
+            if (message.get("type") != "text" and not attachment) or source.get("type") != "user":
                 continue
-            query = message.get("text", "")
+            query = "請客服人員協助確認附件" if attachment else message.get("text", "")
             event_id, reply_token = event.get("webhookEventId"), event.get("replyToken")
             if not isinstance(query, str) or not query.strip() or not isinstance(event_id, str) or not isinstance(reply_token, str):
+                continue
+            user = source.get("userId")
+            if not isinstance(user, str) or not user:
+                continue
+            mode_key = "live:" if settings.live else "test:"
+            if settings.staff_assist or (settings.direct_customers and settings.pilot_code):
+                if not settings.pilot_code:
+                    continue
+                mode_key += "staff:" + settings.pilot_code + ":"
+            user_key = hmac.new(settings.channel_secret.encode(), (mode_key + user).encode(), hashlib.sha256).hexdigest()
+            enrolled, held = events.conversation(user_key)
+            pilot_entry = bool(settings.pilot_code and hmac.compare_digest(
+                query.strip().encode(), settings.pilot_code.encode()))
+            if settings.pilot_code and not settings.direct_customers and not enrolled and not pilot_entry:
                 continue
             if len(query) > MAX_QUERY_CHARS:
                 query = "請客服人員協助"
             if not events.claim(event_id):
                 results.append({"state": "duplicate"})
                 continue
+            resume = query.strip().upper() in {"恢復AI客服", "恢復 AI 客服"}
+            if held and not resume:
+                events.finish(event_id, "human_chat")
+                results.append({"state": "human_chat"})
+                continue
+            if pilot_entry:
+                if not events.enroll(user_key, single=not (settings.staff_assist or settings.direct_customers)):
+                    events.finish(event_id, "ignored")
+                    continue
+                query = "第一次辦台胞證要準備什麼文件？"
+            employee_draft = settings.staff_assist or (settings.direct_customers and
+                (pilot_entry or (enrolled and query.startswith("擬稿"))))
+            if employee_draft and query.startswith("擬稿"):
+                query = query.removeprefix("擬稿").strip(" ：:")
+            next_step = None
             try:
-                if needs_human(query):
-                    hits = []
+                if resume and held:
+                    events.set_hold(user_key, False)
+                    events.set_step(user_key, "")
+                    answer = {"text": "已恢復新中旅快簽 AI 客服。請問您想辦理哪一種證件？",
+                              "kind": "resumed", "source_ids": []}
                 else:
-                    hits = await asyncio.wait_for(retriever.search(query), timeout=settings.retrieval_timeout_seconds)
-                answer = build_reply(query, hits, settings.min_score)
+                    direct = settings.direct_customers and not employee_draft
+                    body, hold = None, False
+                    if direct:
+                        body, next_step, hold = guidance(query, events.step(user_key))
+                    if body == "":
+                        if hold:
+                            events.set_hold(user_key, True)
+                        events.finish(event_id, "silent")
+                        results.append({"state":"silent"})
+                        continue
+                    if body is None:
+                        hits = [] if needs_human(query) else await asyncio.wait_for(
+                            retriever.search(query), timeout=settings.retrieval_timeout_seconds)
+                        answer = build_reply(query, hits, settings.min_score)
+                        if direct and answer["kind"]=="insufficient_evidence":
+                            answer["text"]="我幫您確認。請問您想辦哪種證件，或需要同事協助什麼問題？"
+                    else:
+                        answer = {"text":body, "kind":"human_required" if hold else "customer_guidance", "source_ids":[]}
+                    if employee_draft:
+                        answer = staff_draft(query, answer)
+                    elif answer["kind"] == "human_required":
+                        events.set_hold(user_key, True)
+                        answer["text"] += "\n需要再次使用自動客服時，請輸入「恢復AI客服」。"
             except Exception as exc:
                 events.finish(event_id, "retryable")
                 LOGGER.warning("Retrieval failed: %s", type(exc).__name__)
                 raise HTTPException(503, "Retrieval temporarily unavailable") from None
             if not settings.live:
+                if next_step is not None:
+                    events.set_step(user_key,next_step)
                 events.finish(event_id, "dry_run")
                 results.append({"state": "dry_run", **answer})
+                continue
+            if answer["kind"] not in {"human_required","resumed"} and events.conversation(user_key)[1]:
+                events.finish(event_id, "human_chat")
+                results.append({"state": "human_chat"})
                 continue
             events.finish(event_id, "sending")
             try:
@@ -338,6 +491,12 @@ def create_app(
                 state = "delivery_unknown"
                 LOGGER.warning("LINE reply outcome unknown: %s", type(exc).__name__)
             events.finish(event_id, state)
+            if settings.direct_customers and not employee_draft and state == "sent":
+                app.state.customer_reply_accepted = True
+                if next_step is not None:
+                    events.set_step(user_key,next_step)
+            if pilot_entry and state == "sent" and answer["kind"] == "source_excerpt":
+                app.state.pilot_reply_accepted = True
             results.append({"state": state})
         # LINE URL verification uses a signed request with events: [].
         return {"ok": True, "mode": "live" if settings.live else "dry_run", "results": results}

@@ -6,19 +6,46 @@ yesvisa_line_adapter.py next to the existing Space app.py.
 from __future__ import annotations
 
 from dataclasses import replace
+import asyncio
 import logging
 import os
 from pathlib import Path
 import threading
+import time
 
 import gradio as gr
+import httpx
 
 try:
-    from yesvisa_line_adapter import Settings, create_app
+    from yesvisa_line_adapter import LineSender, Settings, create_app
 except ImportError:
-    from line_adapter.app import Settings, create_app
+    from line_adapter.app import LineSender, Settings, create_app
 
 LOGGER = logging.getLogger("yesvisa.line.mount")
+WEBHOOK = "https://yesvisa-yesvisa-gemini-rag.hf.space/line/webhook"
+
+
+async def verify_line(settings, progress):
+    """Check only this deployment. The LINE test API does not switch the active URL."""
+    sender = LineSender(settings.channel_access_token, settings.channel_id, settings.channel_secret)
+    async with httpx.AsyncClient(timeout=15) as client:
+        headers = await sender.auth_headers(client)
+        bot = await client.get("https://api.line.me/v2/bot/info", headers=headers)
+        bot.raise_for_status()
+        progress["matched_account"] = bot.json().get("basicId") == "@tho4052o"
+        if not progress["matched_account"]:
+            return
+        check = await client.post("https://api.line.me/v2/bot/message/validate/reply",
+                                  headers=headers, json={"messages": [{"type": "text", "text": "新中旅快簽客服測試"}]})
+        check.raise_for_status()
+        progress["reply_format_verified"] = True
+        result = await client.post("https://api.line.me/v2/bot/channel/webhook/test",
+                                   headers=headers, json={"endpoint": WEBHOOK})
+        result.raise_for_status()
+        verification = result.json()
+        progress["webhook_verified"] = verification.get("success") is True and verification.get("statusCode") == 200
+        progress["checked_at"] = verification.get("timestamp")
+        progress["status_code"] = verification.get("statusCode")
 
 
 def _vector_search(query: str, top_k: int = 3):
@@ -39,12 +66,13 @@ def build_space_app(demo, settings=None, retrieval_search=None, retrieval_status
     # An incomplete LINE configuration must not take the existing Gradio app
     # offline. It remains unable to send and the webhook still refuses requests
     # when there is no channel secret.
-    if settings.live and not (settings.channel_secret and settings.channel_access_token):
+    if settings.live and not settings.credentials_configured:
         LOGGER.warning("LINE live mode requested without complete credentials; adapter remains inactive")
         settings = replace(settings, live=False)
     search_fn = retrieval_search or _vector_search
     status_fn = retrieval_status or _vector_status
     parent = create_app(settings=settings, search=search_fn)
+    verification = {"matched_account": False, "reply_format_verified": False, "webhook_verified": False}
 
     @parent.get("/line/status")
     async def line_status():
@@ -52,7 +80,7 @@ def build_space_app(demo, settings=None, retrieval_search=None, retrieval_status
             vector = status_fn()
         except Exception:
             vector = {"status": "unavailable", "ready": False}
-        credentials_ready = bool(settings.channel_secret and settings.channel_access_token)
+        credentials_ready = settings.credentials_configured
         state = "awaiting_credentials" if not credentials_ready else ("live" if settings.live else "dry_run")
         return {
             "adapter": "yesvisa-line-rag-v4",
@@ -61,11 +89,15 @@ def build_space_app(demo, settings=None, retrieval_search=None, retrieval_status
             "live_enabled": settings.live,
             "channel_secret_configured": bool(settings.channel_secret),
             "channel_access_token_configured": bool(settings.channel_access_token),
+            "auth_mode": "fixed_token" if settings.channel_access_token else ("stateless" if settings.channel_id else "unconfigured"),
+            "audience": "staff_assist" if settings.staff_assist else ("staff_pilot" if settings.pilot_code else "all"),
+            "pilot_reply_accepted": parent.state.pilot_reply_accepted,
             "webhook_path": "/line/webhook",
             "vector_status": vector.get("status"),
             "vector_ready": bool(vector.get("ready")),
-            "ready_for_replies": bool(settings.live and credentials_ready and vector.get("ready")),
-            "line_platform_verification": "not_recorded_by_this_status_endpoint",
+            "ready_for_replies": bool(settings.live and credentials_ready and vector.get("ready")
+                                      and (not settings.staff_assist or settings.pilot_code)),
+            "line_platform_verification": dict(verification),
         }
 
     # Gradio's supported mount API installs queue/MCP lifespan handlers. Routes
@@ -77,6 +109,17 @@ def build_space_app(demo, settings=None, retrieval_search=None, retrieval_status
         parent, demo, path="/", server_name="0.0.0.0", server_port=port,
         ssr_mode=False, mcp_server=True, blocked_paths=blocked,
     )
+    if settings.credentials_configured and os.environ.get("SPACE_ID") == "yesvisa/yesvisa-gemini-rag":
+        def verify_after_start():
+            for delay in (2, 12, 30, 60, 60):
+                time.sleep(delay)
+                try:
+                    asyncio.run(verify_line(settings, verification))
+                    if verification["webhook_verified"] or not verification["matched_account"]:
+                        break
+                except (httpx.HTTPError, KeyError, ValueError) as error:
+                    LOGGER.warning("LINE connectivity check: %s", type(error).__name__)
+        threading.Thread(target=verify_after_start, name="line-platform-verify", daemon=True).start()
     if settings.channel_secret and os.environ.get("YESVISA_LINE_WARMUP", "true").lower() == "true" and retrieval_search is None:
         def warmup():
             try:
