@@ -87,7 +87,7 @@ class DirectTests(unittest.TestCase):
         self.assertEqual(self.fixture.sender.calls,[])
 
     def test_reservations_hours_and_store_selection(self):
-        for text in ("要預約嗎？","需要預約嗎","我想預約","線上預約","預約","台胞證要先預約嗎","營業時間","週日有開嗎"):
+        for text in ("要預約嗎？","需要預約嗎","我想預約","線上預約","預約","台胞證要先預約嗎","營業時間"):
             _, body = self.ask(text)
             self.assertIn("不用預約",body)
             self.assertIn("台北中山店　10:00–19:30",body)
@@ -100,6 +100,30 @@ class DirectTests(unittest.TestCase):
         self.assertIn("週日公休",self.ask("南崁店")[1])
         self.assertIn("同事",self.ask("我想取消預約")[1])
         self.assertEqual(self.ask("營業時間")[0],"human_chat")
+
+    def test_sunday_visit_with_two_parallel_travelers(self):
+        a, b = "taipei_guest", "zhongli_guest"
+        self.ask("請問要預約嗎？",a)
+        self.assertEqual(len(self.actions()),8)
+        self.ask("週日有開嗎？",b)
+        self.assertEqual([item["label"] for item in self.actions()],
+                         ["台北中山店","台北松江南京店","桃園站前店","台中文心崇德店","真人客服"])
+        self.assertIn("11:00–16:00",self.ask("桃園",b)[1])
+        self.assertEqual([item["label"] for item in self.actions()],["桃園站前店","真人客服"])
+        msg=self.ask("那中壢呢？",b)[1]
+        self.assertTrue(msg.startswith("中壢站前店週日公休"))
+        self.assertIn("桃園站前店",msg)
+        self.assertEqual(self.actions()[0]["uri"],"https://yesvisa.org/chain-store/taoyuan/")
+        self.ask("真人客服",b)
+        self.assertEqual(self.ask("我下午到",b)[0],"human_chat")
+        self.assertIn("4 號出口",self.ask("台北松江南京店",a)[1])
+        self.assertIn("已恢復",self.ask("恢復AI客服",b)[1])
+
+    def test_sunday_in_same_question_and_change_of_visit_day(self):
+        self.assertTrue(self.ask("南崁店禮拜天有開嗎？")[1].startswith("南崁店週日公休"))
+        self.assertIn("週六 11:00–16:00",self.ask("改星期六去南崁店")[1])
+        self.assertTrue(self.ask("我想週日去中壢")[1].startswith("中壢站前店週日公休"))
+        self.assertTrue(self.ask("台灣大道週日有開嗎")[1].startswith("台中台灣大道店週日公休"))
 
     def test_customer_flow(self):
         st,reply=self.ask("我要辦台胞證")

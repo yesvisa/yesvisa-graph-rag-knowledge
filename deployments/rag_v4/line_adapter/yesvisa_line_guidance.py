@@ -72,6 +72,16 @@ def choose_store_reply():
             "\n\n您想去哪一間門市辦理？點下方門市，我把地址和交通方式傳給您。",
             "choose_store", False)
 
+SUNDAY = re.compile(r"[週周]日|(?:星期|禮拜)[日天]")
+OTHER_VISIT_DAY = re.compile(r"[週周][一二三四五六]|(?:星期|禮拜)[一二三四五六]|平日|工作日|天天|每天")
+
+def sunday_store_menu(region=None):
+    keys = REGIONS.get(region, BRANCHES)
+    names = "、".join(BRANCHES[key][1] for key in keys if key not in SUNDAY_CLOSED)
+    return (f"週日可到{names}辦理，營業時間是 {WEEKEND_HOURS}，一般到店不用預約。"
+            "\n國定假日及連假依門市公告。\n\n您想去哪一間門市辦理？",
+            "choose_sunday_store", False)
+
 FIND_STORE = "找門市"
 DATE_UNDECIDED = "日期還沒定"
 PICKED_DATE = "我的出國日期是 "
@@ -103,6 +113,9 @@ def quick_reply_actions(query, text, step, kind):
         picker = {"type": "datetimepicker", "label": "選出國日期", "data": DATE_ACTION,
                   "mode": "date", "initial": today, "min": today}
         return [picker, message_action(DATE_UNDECIDED), *(maps or [message_action(FIND_STORE)]), human]
+    if step == "choose_sunday_store":
+        keys = REGIONS.get(query.strip().replace("臺","台"), BRANCHES)
+        return [message_action(BRANCHES[key][1]) for key in keys if key not in SUNDAY_CLOSED] + [human]
     if step == "choose_store":
         return [message_action(name) for _, name, _ in BRANCHES.values()] + [human]
     if step == "location":
@@ -118,7 +131,7 @@ def line_text_message(text, actions=()):
         message["quickReply"] = {"items": [{"type": "action", "action": action} for action in actions]}
     return message
 
-def branch_route(q):
+def branch_route(q, sunday=False):
     # Exact shop button labels resolve the same way as a typed station name.
     for key, (_, name, _) in BRANCHES.items():
         if q in {name, key + "店"} or (q.startswith(("我想去", "我想在", "我要去")) and name in q):
@@ -127,6 +140,11 @@ def branch_route(q):
     for pattern, key, lead in ORIGINS:
         if re.search(pattern,q):
             slug, name, path = BRANCHES[key]
+            if sunday and key in SUNDAY_CLOSED:
+                alt_slug, alt_name, alt_path = BRANCHES["崇德" if key == "台灣大道" else "桃園"]
+                return (f"{name}週日公休。您可以改到{alt_name}，週日 {WEEKEND_HOURS} 營業。"
+                        f"\n{alt_path}\n營業時間和地圖：{DIRECTORY}{alt_slug}/")
+
             weekend = "週六" if key in SUNDAY_CLOSED else "週六、日"
             text = (f"您可以到{name}！{lead}{path}\n平日 {WEEKDAY_HOURS[key]}，{weekend} {WEEKEND_HOURS}。"
                     f"\n營業時間和地圖：{DIRECTORY}{slug}/")
@@ -142,9 +160,12 @@ def guidance(query, step):
     now = datetime.now(ZoneInfo("Asia/Taipei"))
     if q in NATIVE or (q in {"有人嗎?","有人嗎？"} and (now.hour,now.minute) <= (5,21)):
         return "",step,q.startswith("聯繫客服") or q=="查件進度"
+    sunday_context = step in {"choose_sunday_store", "sunday_route"} and not OTHER_VISIT_DAY.search(q)
     if q == FIND_STORE:
-        return choose_store_reply()
+        return sunday_store_menu() if sunday_context else choose_store_reply()
     if q in REGIONS:
+        if sunday_context:
+            return sunday_store_menu(q)
         return store_hours_text(REGIONS[q])+"\n\n您想去哪一間門市辦理？也可以直接告訴我附近的站名。","location",False
     if q == DATE_UNDECIDED or q.startswith(PICKED_DATE) and re.fullmatch(r"\d{4}-\d{2}-\d{2}",q[len(PICKED_DATE):]):
         if q == DATE_UNDECIDED:
@@ -161,6 +182,16 @@ def guidance(query, step):
     if re.search(r"取消.{0,4}預約|更改.{0,4}預約|預約.{0,6}(?:取消|更改|改期)|查.{0,4}我的預約", q):
         return "請在這裡告訴同事您原本聯繫的門市，讓同事幫您確認。","",True
     store_visit = not OTHER.search(q) or "台胞" in q or "門市" in q
+    sunday_visit = SUNDAY.search(q) and not OTHER_VISIT_DAY.search(q) and (
+        HOURS_QUERY.search(q) or re.search(r"有沒有開|有開|開嗎|休息|公休|去|到店|想辦|能辦|可以辦|辦理嗎|哪間|哪家|預約",q)
+        or q in {"週日", "星期天", "星期日", "禮拜天", "禮拜日"})
+    if store_visit and (sunday_context or sunday_visit):
+        # A stated flight day is not necessarily the day the traveler visits.
+        route = branch_route(q, sunday=True)
+        if route and not re.search(r"出國|起飛|出發|班機|要飛|機票|多久|多少錢|文件|準備",q):
+            return route, "sunday_route", False
+        if (sunday_visit or HOURS_QUERY.search(q)) and not re.search(r"出國|起飛|出發|班機|要飛|機票",q):
+            return sunday_store_menu()
     if store_visit and ("預約" in q or HOURS_QUERY.search(q)):
         return choose_store_reply()
     age_match = re.search(r"(?<!\d)(\d{1,2})\s*歲",q)
