@@ -70,6 +70,14 @@ class DirectTests(unittest.TestCase):
             self.assertIn(base.HIT["source_url"],self.ask(q)[1])
         self.assertIn("很簡單",self.ask("我想辦理台胞證")[1])
 
+    def test_staff_template_age_and_walk_in_language(self):
+        self.assertIn("身分證", self.ask("台灣出生，14歲的小孩想辦台胞證")[1])
+        self.assertIn("法定代理人", self.ask("台灣出生，14歲的小孩想辦台胞證")[1])
+        self.assertIn("戶口名簿", self.ask("台灣出生的7歲小孩辦台胞證")[1])
+        self.assertNotIn("詳細記事版戶口名簿", self.ask("7歲，非台灣出生辦台胞證")[1])
+        self.assertIn("免預約",self.ask("台灣出生30歲第一次辦台胞證","b")[1])
+        self.assertIn("所在地",self.ask("人在大陸，台胞證遺失了","c")[1])
+
     def test_store_routes_and_topic_change(self):
         for q,slug in [("雙連","zhongshan"),("行天宮","songjiangnanjing"),("桃園站前","taoyuan"),
                        ("內壢","zhongli"),("南崁","nankan"),("台灣大道","taichung"),("北屯","wenxin-chongde-store")]:

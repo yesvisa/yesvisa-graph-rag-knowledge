@@ -7,14 +7,14 @@ DIRECTORY = "https://yesvisa.org/chain-store/"
 DATES = "https://yesvisa.org/taiwan-compatriot-permit/urgent/#yv-urgent-date-board"
 DOCS = "https://yesvisa.org/taiwan-compatriot-permit/documents/"
 PRICE = "https://yesvisa.org/taiwan-compatriot-permit/price/"
-NETWORK = "台北、桃園、台中都有我們的直營門市，一共 7 間，可以選您順路的那一間。"
+NETWORK = "台北、桃園、台中都有我們的直營門市，一共 7 間。一般到店辦理免預約，選您順路的那間就好。"
 LOCATION = "您靠近哪個捷運站、火車站或哪一區？我幫您指路。"
 DEPART = "您最快幾號出國？大概日期就可以。有訂機票的話，也可以告訴我起飛時間。"
-BASE = "辦台胞證很簡單！台灣出生的一般成人，帶有效晶片護照正本、身分證正本就好。"
+BASE = "辦理台胞證很簡單！台灣出生的一般成人，帶有效晶片護照正本、身分證正本就好。"
 PHOTO = "符合方案可在門市免費拍照。"
 DATE_INFO = "急件預估取件日可看這裡，實際時間由門市確認。\n" + DATES
 URGENT = re.compile(r"加急|急件|特急|最快|很趕|趕得[上及]|多久|幾天|何時.{0,4}(拿|取|出國)|什麼時候.{0,4}(拿|取)|取件日|幾號.{0,4}(取|拿)|什麼時候會好|12\s*(?:h|小時)|24\s*(?:h|小時)",re.I)
-SPECIAL = re.compile(r"未成年|未滿|小孩|小朋友|孩子|兒童|寶寶|幼兒|[0-9一二三四五六七八九十]{1,3}\s*[歲歲]|非台灣出生|(?:國外|外國|大陸|中國|香港|港澳|澳門|美國|越南|日本)出生|改[過]?名|雙胞胎|護照.{0,3}(過期|失效)")
+SPECIAL = re.compile(r"未成年|未滿|小孩|小朋友|孩子|兒童|寶寶|幼兒|非台灣出生|(?:國外|外國|大陸|中國|香港|港澳|澳門|美國|越南|日本)出生|改[過]?名|雙胞胎|護照.{0,3}(過期|失效)")
 TRAVEL_DATE = re.compile(r"\d{1,2}\s*(?:[/月.-]\s*\d{1,2}|[號日])|明早|明[天晚晨]|後天|[下本這](?:個)?(?:週|周|星期|禮拜)|(?:星期|週|周|禮拜)[一二三四五六日天]|尚未決定|還沒[訂定決]|不確定|未確定|還不確定")
 PERMIT = re.compile(r"台胞[証證]|台包證|首辦|第一次辦|新辦|換[領發]|續[辦期]|補[發辦]|舊證|辦證|辦理文件|準備.{0,4}(資料|文件)|要帶什麼|要準備什麼|^(文件|資料|辦理|需要什麼)$")
 OTHER = re.compile(r"越南|越簽|泰簽|泰國|美簽|澳簽|台灣護照|辦護照|護照換發|換護照|護照代辦|港簽|網卡")
@@ -64,8 +64,24 @@ def guidance(query, step):
         return "",step,False
     if re.search(r"人工|真人|客服人員|退款|客訴|投訴|我的.{0,6}進度|案件進度|保證|一定.{0,10}(登機|拿到)|已[經]?送件|我[已經]*付款|這張照片|合格嗎|改.{0,4}取件",q):
         return "這個問題請由門市同事確認。若有出發期限，請留下日期和起飛時間。","",True
-    if SPECIAL.search(q) and not (OTHER.search(q) and not re.search("台胞",q)) and not re.search(r"為[什甚]麼|原因",q):
-        return "我幫您確認要帶哪些文件。未成年、海外出生、改名或雙胞胎，清單會不同。請告訴同事申請人的年齡、出生地，以及這次是首辦還是換發。\n"+DOCS,"",True
+    age_match = re.search(r"(?<!\d)(\d{1,2})\s*歲",q)
+    age = int(age_match.group(1)) if age_match else None
+    unusual = re.search(r"非台灣出生|不是台灣出生|改[過]?名|雙胞胎|監護權|護照.{0,3}(過期|失效)",q)
+    if re.search(r"遺失|不見",q) and re.search(r"人在(?:大陸|中國|香港|澳門|國外)|在(?:大陸|中國|香港|澳門|國外).{0,4}(遺失|不見)",q):
+        return "您現在在哪個城市？海外遺失要依所在地和返台行程處理，請同事協助確認。","",True
+    if age is not None and age < 16 and "台灣出生" in q and not unusual and not OTHER.search(q) and not re.search(r"未滿|不到|以下|以上",q):
+        identity = "孩子本人的身分證" if age >= 14 else "孩子的詳細記事版戶口名簿或個人現戶戶籍謄本"
+        body = f"台灣出生、{age} 歲辦台胞證，先帶孩子的有效晶片護照、{identity}，還有一位法定代理人的身分證。換發請帶舊台胞證。"+PHOTO
+        return body+"\n"+DOCS+"\n\n"+NETWORK+"\n"+DEPART,"departure",False
+    personal = SPECIAL.search(q) or (age is not None and age < 18)
+    if personal and not (OTHER.search(q) and not re.search("台胞",q)) and not re.search(r"為[什甚]麼|原因",q):
+        if age is not None:
+            prompt = "請告訴同事申請人的出生地，以及是首辦還是換發。"
+        elif re.search("出生",q):
+            prompt = "請告訴同事申請人的年齡，以及是首辦還是換發。"
+        else:
+            prompt = "請告訴同事申請人的年齡、出生地，以及是首辦還是換發。"
+        return "我幫您確認這種情況要多帶哪些文件。"+prompt+"\n"+DOCS,"",True
     if OTHER.search(q) and not re.search("台胞",q):
         return None,"",False
     # Detailed factual questions belong to the existing V4 index.
