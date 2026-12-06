@@ -61,6 +61,7 @@ class Settings:
     min_score: float = 0.0
     channel_id: str = ""
     pilot_code: str = ""
+    staff_assist: bool = False
 
     @property
     def credentials_configured(self) -> bool:
@@ -81,6 +82,8 @@ class Settings:
             min_score=float(os.environ.get("RAG_MIN_SCORE", "0")),
             channel_id=os.environ.get("LINE_CHANNEL_ID", "").strip(),
             pilot_code=os.environ.get("LINE_PILOT_CODE", "").strip(),
+            staff_assist=os.environ.get("LINE_REPLY_AUDIENCE", "staff" if
+                os.environ.get("SPACE_ID") == "yesvisa/yesvisa-gemini-rag" else "normal") == "staff",
         )
 
 
@@ -120,11 +123,11 @@ class EventStore:
             row = db.execute("SELECT pilot, held FROM line_conversations WHERE user_hash=?", (key,)).fetchone()
         return tuple(map(bool, row)) if row else (False, False)
 
-    def enroll(self, key: str) -> bool:
+    def enroll(self, key: str, *, single: bool = True) -> bool:
         with self._connection() as db:
             db.execute("BEGIN IMMEDIATE")
             existing = db.execute("SELECT user_hash FROM line_conversations WHERE pilot=1 LIMIT 1").fetchone()
-            if existing and existing[0] != key:
+            if single and existing and existing[0] != key:
                 return False
             db.execute("INSERT INTO line_conversations(user_hash,pilot) VALUES(?,1) "
                        "ON CONFLICT(user_hash) DO UPDATE SET pilot=1", (key,))
@@ -232,6 +235,20 @@ def needs_human(query: str) -> bool:
     next_day = bool(re.search(r"24\s*小時|24\s*h|二十四小時|1\s*天|一天|隔天|次日|翌日", q))
     saturday_pickup = bool(re.search(r"週六|周六|星期六|禮拜六", q)) and bool(re.search(r"取件|拿到|拿證|領件", q))
     return friday and (next_day or saturday_pickup)
+
+
+def staff_draft(query: str, answer: dict[str, Any]) -> dict[str, Any]:
+    """A suggestion is returned to the employee's own LINE conversation."""
+    if answer["kind"] == "source_excerpt":
+        body = answer["text"].removeprefix("新中旅快簽官網資料（節錄）：\n")
+    elif answer["kind"] == "human_required":
+        if re.search(r"急件|12\s*(?:h|小時)|十二小時|明早|24\s*(?:h|小時)", query, re.I):
+            body = "您好，急件要看文件是否齊備及當天的收件情況。請問您預計哪天、幾點出發，方便到哪間門市？"
+        else:
+            body = "您好，我來協助您確認。請問您要洽詢哪項服務？如果已經送件，也請告訴我受理的門市。"
+    else:
+        body = "您好，我可以幫您確認。請問您要辦理哪一種證件？"
+    return {**answer, "text": "【給同事的草稿】\n\n" + body}
 
 
 class Retriever:
@@ -371,6 +388,10 @@ def create_app(
             if not isinstance(user, str) or not user:
                 continue
             mode_key = "live:" if settings.live else "test:"
+            if settings.staff_assist:
+                if not settings.pilot_code:
+                    continue
+                mode_key += "staff:" + settings.pilot_code + ":"
             user_key = hmac.new(settings.channel_secret.encode(), (mode_key + user).encode(), hashlib.sha256).hexdigest()
             enrolled, held = events.conversation(user_key)
             pilot_entry = bool(settings.pilot_code and hmac.compare_digest(
@@ -388,7 +409,7 @@ def create_app(
                 results.append({"state": "human_chat"})
                 continue
             if pilot_entry:
-                if not events.enroll(user_key):
+                if not events.enroll(user_key, single=not settings.staff_assist):
                     events.finish(event_id, "ignored")
                     continue
                 query = "第一次辦台胞證要準備什麼文件？"
@@ -401,7 +422,9 @@ def create_app(
                     hits = [] if needs_human(query) else await asyncio.wait_for(
                         retriever.search(query), timeout=settings.retrieval_timeout_seconds)
                     answer = build_reply(query, hits, settings.min_score)
-                    if answer["kind"] == "human_required":
+                    if settings.staff_assist:
+                        answer = staff_draft(query, answer)
+                    elif answer["kind"] == "human_required":
                         events.set_hold(user_key, True)
                         answer["text"] += "\n需要再次使用自動客服時，請輸入「恢復AI客服」。"
             except Exception as exc:

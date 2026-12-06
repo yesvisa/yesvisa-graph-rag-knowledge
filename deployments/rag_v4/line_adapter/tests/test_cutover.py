@@ -50,6 +50,24 @@ class CutoverTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             create_app(replace(self.settings,channel_secret=""))
 
+    def test_two_staff_can_edit_independently_and_customer_is_silent(self):
+        self.settings = replace(self.settings,staff_assist=True)
+        self.new_client()
+        for i, worker in enumerate(("colleague_a","colleague_b")):
+            self.assertEqual(self.issue(10+i,"test-secret",worker),[{"state":"sent"}])
+            self.assertIn("給同事的草稿",self.fixture.sender.calls[-1][1])
+        self.assertEqual(self.issue(12,"台胞證文件","customer"),[])
+        self.assertEqual(self.issue(13,"明早要飛，急件可以嗎？","colleague_b"),[{"state":"sent"}])
+        self.assertIn("當天的收件情況",self.fixture.sender.calls[-1][1])
+        self.assertEqual(self.issue(14,"門市地址","colleague_b"),[{"state":"sent"}])
+        self.assertIn(base.HIT["source_url"],self.fixture.sender.calls[-1][1])
+
+    def test_missing_staff_invite_never_enables_customer_replies(self):
+        self.settings = replace(self.settings,staff_assist=True,pilot_code="")
+        self.new_client()
+        self.assertEqual(self.issue(1,"台胞證文件","customer"),[])
+        self.assertEqual(self.fixture.sender.calls,[])
+
 class IssuanceTests(unittest.IsolatedAsyncioTestCase):
     async def test_renew_and_legacy(self):
         calls = []

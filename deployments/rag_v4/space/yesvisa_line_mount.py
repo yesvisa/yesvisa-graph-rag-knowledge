@@ -90,12 +90,13 @@ def build_space_app(demo, settings=None, retrieval_search=None, retrieval_status
             "channel_secret_configured": bool(settings.channel_secret),
             "channel_access_token_configured": bool(settings.channel_access_token),
             "auth_mode": "fixed_token" if settings.channel_access_token else ("stateless" if settings.channel_id else "unconfigured"),
-            "audience": "staff_pilot" if settings.pilot_code else "all",
+            "audience": "staff_assist" if settings.staff_assist else ("staff_pilot" if settings.pilot_code else "all"),
             "pilot_reply_accepted": parent.state.pilot_reply_accepted,
             "webhook_path": "/line/webhook",
             "vector_status": vector.get("status"),
             "vector_ready": bool(vector.get("ready")),
-            "ready_for_replies": bool(settings.live and credentials_ready and vector.get("ready")),
+            "ready_for_replies": bool(settings.live and credentials_ready and vector.get("ready")
+                                      and (not settings.staff_assist or settings.pilot_code)),
             "line_platform_verification": dict(verification),
         }
 
