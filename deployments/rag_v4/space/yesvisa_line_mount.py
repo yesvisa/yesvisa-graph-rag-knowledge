@@ -17,9 +17,9 @@ import gradio as gr
 import httpx
 
 try:
-    from yesvisa_line_adapter import LineSender, Settings, create_app
+    from yesvisa_line_adapter import LineSender, Settings, create_app, line_text_message, quick_reply_actions, guidance
 except ImportError:
-    from line_adapter.app import LineSender, Settings, create_app
+    from line_adapter.app import LineSender, Settings, create_app, line_text_message, quick_reply_actions, guidance
 
 LOGGER = logging.getLogger("yesvisa.line.mount")
 WEBHOOK = "https://yesvisa-yesvisa-gemini-rag.hf.space/line/webhook"
@@ -35,10 +35,16 @@ async def verify_line(settings, progress):
         progress["matched_account"] = bot.json().get("basicId") == "@tho4052o"
         if not progress["matched_account"]:
             return
+        examples = []
+        for query, step in [("辦台胞證", ""), ("找門市", "departure"), ("台北", "location"), ("台北中山店", "location")]:
+            body, next_step, _ = guidance(query, step)
+            actions = quick_reply_actions(query, body, next_step, "customer_guidance")
+            examples.append(line_text_message(body, actions))
         check = await client.post("https://api.line.me/v2/bot/message/validate/reply",
-                                  headers=headers, json={"messages": [{"type": "text", "text": "新中旅快簽客服測試"}]})
+                                  headers=headers, json={"messages": examples})
         check.raise_for_status()
         progress["reply_format_verified"] = True
+        progress["quick_reply_verified"] = True
         result = await client.post("https://api.line.me/v2/bot/channel/webhook/test",
                                    headers=headers, json={"endpoint": WEBHOOK})
         result.raise_for_status()

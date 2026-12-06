@@ -27,9 +27,9 @@ import httpx
 from fastapi import FastAPI, HTTPException, Request
 
 try:
-    from yesvisa_line_guidance import guidance
+    from yesvisa_line_guidance import departure_from_postback, guidance, line_text_message, quick_reply_actions
 except ImportError:
-    from .yesvisa_line_guidance import guidance
+    from .yesvisa_line_guidance import departure_from_postback, guidance, line_text_message, quick_reply_actions
 
 LOGGER = logging.getLogger("yesvisa.line")
 REPLY_ENDPOINT = "https://api.line.me/v2/bot/message/reply"
@@ -329,12 +329,15 @@ class LineSender:
         return {"Authorization": "Bearer " + self.cached_token}
 
     async def reply(self, reply_token: str, text: str) -> str:
+        return await self.reply_message(reply_token, line_text_message(text))
+
+    async def reply_message(self, reply_token: str, message: dict) -> str:
         # No retry here: a timeout can mean the message was already accepted.
         async with httpx.AsyncClient(timeout=5.0) as client:
             response = await client.post(
                 REPLY_ENDPOINT,
                 headers=await self.auth_headers(client),
-                json={"replyToken": reply_token, "messages": [{"type": "text", "text": text}]},
+                json={"replyToken": reply_token, "messages": [message]},
             )
         if 200 <= response.status_code < 300:
             return "sent"
@@ -393,16 +396,23 @@ def create_app(
         for event in body["events"]:
             if not isinstance(event, dict):
                 continue
-            if event.get("mode") == "standby" or event.get("type") != "message":
-                continue
-            message = event.get("message", {})
             source = event.get("source", {})
-            if not isinstance(message, dict) or not isinstance(source, dict):
+            if event.get("mode") == "standby" or not isinstance(source, dict) or source.get("type") != "user":
                 continue
-            attachment = settings.direct_customers and message.get("type") in {"image","file"}
-            if (message.get("type") != "text" and not attachment) or source.get("type") != "user":
+            if event.get("type") == "postback" and settings.direct_customers:
+                query = departure_from_postback(event.get("postback"))
+            elif event.get("type") == "message":
+                message = event.get("message", {})
+                if not isinstance(message, dict):
+                    continue
+                if settings.direct_customers and message.get("type") in {"image","file"}:
+                    query = "請客服人員協助確認附件"
+                elif message.get("type") == "text":
+                    query = message.get("text")
+                else:
+                    continue
+            else:
                 continue
-            query = "請客服人員協助確認附件" if attachment else message.get("text", "")
             event_id, reply_token = event.get("webhookEventId"), event.get("replyToken")
             if not isinstance(query, str) or not query.strip() or not isinstance(event_id, str) or not isinstance(reply_token, str):
                 continue
@@ -474,11 +484,15 @@ def create_app(
                 events.finish(event_id, "retryable")
                 LOGGER.warning("Retrieval failed: %s", type(exc).__name__)
                 raise HTTPException(503, "Retrieval temporarily unavailable") from None
+            actions = []
+            if settings.direct_customers and not employee_draft:
+                actions = quick_reply_actions(query, answer["text"], next_step, answer["kind"])
+            outgoing = line_text_message(answer["text"], actions)
             if not settings.live:
                 if next_step is not None:
                     events.set_step(user_key,next_step)
                 events.finish(event_id, "dry_run")
-                results.append({"state": "dry_run", **answer})
+                results.append({"state": "dry_run", **answer, **({"quickReply": outgoing["quickReply"]} if actions else {})})
                 continue
             if answer["kind"] not in {"human_required","resumed"} and events.conversation(user_key)[1]:
                 events.finish(event_id, "human_chat")
@@ -486,7 +500,10 @@ def create_app(
                 continue
             events.finish(event_id, "sending")
             try:
-                state = await sender.reply(reply_token, answer["text"])
+                if actions and hasattr(sender, "reply_message"):
+                    state = await sender.reply_message(reply_token, outgoing)
+                else:
+                    state = await sender.reply(reply_token, answer["text"])
             except Exception as exc:
                 state = "delivery_unknown"
                 LOGGER.warning("LINE reply outcome unknown: %s", type(exc).__name__)

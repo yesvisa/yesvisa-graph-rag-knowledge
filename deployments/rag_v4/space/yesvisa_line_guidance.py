@@ -1,6 +1,6 @@
 """Customer-facing Taiwan permit guidance using the official store and document lists."""
 import re
-from datetime import datetime
+from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
 DIRECTORY = "https://yesvisa.org/chain-store/"
@@ -43,7 +43,62 @@ ORIGINS = [
 ]
 CITIES = [("台北|新北","台北有中山、松江南京兩家捷運站旁門市。"),("台中","台中有文心崇德店和台灣大道店。"),("桃園","桃園有桃園站前、中壢站前和南崁三家門市。")]
 
+DATE_ACTION = "yesvisa:permit:departure-date"
+REGIONS = {
+    "台北": ("中山", "松江"),
+    "桃園": ("桃園", "中壢", "南崁"),
+    "台中": ("台灣大道", "崇德"),
+}
+FIND_STORE = "找門市"
+DATE_UNDECIDED = "日期還沒定"
+PICKED_DATE = "我的出國日期是 "
+
+def departure_from_postback(postback):
+    if not isinstance(postback, dict) or postback.get("data") != DATE_ACTION:
+        return ""
+    params = postback.get("params")
+    value = params.get("date") if isinstance(params, dict) else None
+    if not isinstance(value, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value):
+        return ""
+    try:
+        return PICKED_DATE + date.fromisoformat(value).isoformat()
+    except ValueError:
+        return ""
+
+def message_action(label):
+    return {"type": "message", "label": label, "text": label}
+
+def quick_reply_actions(query, text, step, kind):
+    """Offer actions that correspond to the next question in the conversation."""
+    if kind != "customer_guidance":
+        return []
+    human = message_action("真人客服")
+    maps = [{"type": "uri", "label": name + "地圖", "uri": DIRECTORY + slug + "/"}
+            for slug, name, _ in BRANCHES.values() if DIRECTORY + slug + "/" in text]
+    if step in {"departure", "departure_known_store"}:
+        today = datetime.now(ZoneInfo("Asia/Taipei")).date().isoformat()
+        picker = {"type": "datetimepicker", "label": "選出國日期", "data": DATE_ACTION,
+                  "mode": "date", "initial": today, "min": today}
+        return [picker, message_action(DATE_UNDECIDED), *(maps or [message_action(FIND_STORE)]), human]
+    if step == "location":
+        region = query.strip().replace("臺","台")
+        if region in REGIONS:
+            return [message_action(BRANCHES[key][1]) for key in REGIONS[region]] + [human]
+        return [message_action(region) for region in REGIONS] + [human]
+    return [*maps, human] if maps else []
+
+def line_text_message(text, actions=()):
+    message = {"type": "text", "text": text}
+    if actions:
+        message["quickReply"] = {"items": [{"type": "action", "action": action} for action in actions]}
+    return message
+
 def branch_route(q):
+    # Exact shop button labels resolve the same way as a typed station name.
+    for key, (_, name, _) in BRANCHES.items():
+        if q == name:
+            q = {"桃園": "桃園站前", "台灣大道": "台灣大道", "中山": "中山站"}.get(key, key)
+            break
     for pattern, key, lead in ORIGINS:
         if re.search(pattern,q):
             slug, name, path = BRANCHES[key]
@@ -60,6 +115,19 @@ def guidance(query, step):
     now = datetime.now(ZoneInfo("Asia/Taipei"))
     if q in NATIVE or (q in {"有人嗎?","有人嗎？"} and (now.hour,now.minute) <= (5,21)):
         return "",step,q.startswith("聯繫客服") or q=="查件進度"
+    if q == FIND_STORE:
+        return "您想去哪個地區辦理？也可以直接輸入附近的捷運站或火車站。","location",False
+    if q in REGIONS:
+        stores = "、".join(BRANCHES[key][1] for key in REGIONS[q])
+        return f"{q}有{stores}。可點下方門市看走法，也可以告訴我附近的站名。","location",False
+    if q == DATE_UNDECIDED or q.startswith(PICKED_DATE) and re.fullmatch(r"\d{4}-\d{2}-\d{2}",q[len(PICKED_DATE):]):
+        if q == DATE_UNDECIDED:
+            ack = "沒問題，大概確定行程時再告訴我們就好。"
+        else:
+            ack = "收到，您的預計出國日是 " + q[len(PICKED_DATE):] + "。"
+        if step == "departure_known_store":
+            return ack+"帶齊文件到剛才那間門市，就可以請同事確認取件時間。","",False
+        return ack+LOCATION,"location",False
     if re.fullmatch(r"(好[的喔哦]?|了解|收到|[謝感]謝[您你]?|OK|謝啦)[!！。～~\s]*",q,re.I):
         return "",step,False
     if re.search(r"人工|真人|客服人員|退款|客訴|投訴|我的.{0,6}進度|案件進度|保證|一定.{0,10}(登機|拿到)|已[經]?送件|我[已經]*付款|這張照片|合格嗎|改.{0,4}取件",q):

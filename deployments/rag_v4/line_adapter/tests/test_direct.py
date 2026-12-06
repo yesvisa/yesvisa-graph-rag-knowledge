@@ -5,15 +5,26 @@ from fastapi.testclient import TestClient
 import test_webhook as base
 from line_adapter.app import Settings, create_app
 try:
-    from yesvisa_line_guidance import guidance, DATES, DOCS
+    from yesvisa_line_guidance import guidance, DATES, DOCS, DATE_ACTION
 except ImportError:
-    from line_adapter.yesvisa_line_guidance import guidance, DATES, DOCS
+    from line_adapter.yesvisa_line_guidance import guidance, DATES, DOCS, DATE_ACTION
+
+
+class QuickReplySender(base.FakeSender):
+    def __init__(self):
+        super().__init__()
+        self.messages = []
+
+    async def reply_message(self, token, message):
+        self.messages.append(message)
+        return await self.reply(token, message["text"])
 
 
 class DirectTests(unittest.TestCase):
     def setUp(self):
         self.fixture = base.WebhookTests()
         self.fixture.setUp()
+        self.fixture.sender = QuickReplySender()
         self.addCleanup(self.fixture.tearDown)
         self.s = Settings(channel_secret=base.SECRET, channel_id="001",live=True,
                           pilot_code="private-invite",direct_customers=True,
@@ -28,6 +39,52 @@ class DirectTests(unittest.TestCase):
             env["events"][0]["message"]=message
         result=self.fixture.send(self.client,env).json()["results"][0]["state"]
         return result,self.fixture.sender.calls[-1][1] if result=="sent" else ""
+
+    def actions(self):
+        return [item["action"] for item in self.fixture.sender.messages[-1]["quickReply"]["items"]]
+
+    def postback(self, data=DATE_ACTION, selected="2027-01-08", **extra):
+        self.seq += 1
+        env = self.fixture.envelope(webhookEventId=str(self.seq),type="postback",
+                                    source={"type":"user","userId":"public"},
+                                    postback={"data":data,"params":{"date":selected}}, **extra)
+        env["events"][0].pop("message", None)
+        return self.fixture.send(self.client,env).json()["results"]
+
+    def test_picker_selection_city_branch_and_map(self):
+        self.ask("我要辦台胞證")
+        options = self.actions()
+        self.assertEqual([o["label"] for o in options],["選出國日期","日期還沒定","找門市","真人客服"])
+        self.assertEqual(options[0]["type"],"datetimepicker")
+        self.assertEqual(options[0]["mode"],"date")
+        self.assertEqual(self.postback(options[0]["data"]),[{"state":"sent"}])
+        self.assertIn("2027-01-08",self.fixture.sender.calls[-1][1])
+        self.assertEqual([o["label"] for o in self.actions()],["台北","桃園","台中","真人客服"])
+        for city, count in [("台北",2),("桃園",3),("台中",2)]:
+            self.ask(city)
+            stores = self.actions()[:-1]
+            self.assertEqual(len(stores),count)
+            for store in stores:
+                _, body = self.ask(store["text"])
+                self.assertIn("營業時間和地圖",body)
+                self.assertEqual(self.actions()[0]["type"],"uri")
+                self.assertIn(self.actions()[0]["uri"],body)
+
+    def test_undecided_or_skip_date_and_handoff(self):
+        for option in ["日期還沒定","找門市"]:
+            self.ask("辦台胞證")
+            self.ask(option)
+            self.assertEqual(self.actions()[0]["label"],"台北")
+        n=len(self.fixture.sender.messages)
+        self.ask("真人客服")
+        self.assertEqual(self.postback(),[{"state":"human_chat"}])
+        self.assertEqual(len(self.fixture.sender.messages),n)
+
+    def test_unknown_invalid_and_standby_postbacks_are_silent(self):
+        self.assertEqual(self.postback("unrelated"),[])
+        self.assertEqual(self.postback(selected="2027-02-30"),[])
+        self.assertEqual(self.postback(mode="standby"),[])
+        self.assertEqual(self.fixture.sender.calls,[])
 
     def test_customer_flow(self):
         st,reply=self.ask("我要辦台胞證")
