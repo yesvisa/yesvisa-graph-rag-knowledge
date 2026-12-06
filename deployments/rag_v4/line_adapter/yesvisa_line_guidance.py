@@ -105,7 +105,7 @@ def quick_reply_actions(query, text, step, kind):
     """Offer actions that correspond to the next question in the conversation."""
     if kind != "customer_guidance":
         return []
-    human = message_action("真人客服")
+    human = message_action("客服人員")
     maps = [{"type": "uri", "label": name + "地圖", "uri": DIRECTORY + slug + "/"}
             for slug, name, _ in BRANCHES.values() if DIRECTORY + slug + "/" in text]
     if step in {"departure", "departure_known_store"}:
@@ -178,7 +178,7 @@ def guidance(query, step):
     if re.fullmatch(r"(好[的喔哦]?|了解|收到|[謝感]謝[您你]?|OK|謝啦)[!！。～~\s]*",q,re.I):
         return "",step,False
     if re.search(r"人工|真人|客服人員|退款|客訴|投訴|我的.{0,6}進度|案件進度|保證|一定.{0,10}(登機|拿到)|已[經]?送件|我[已經]*付款|這張照片|合格嗎|改.{0,4}取件",q):
-        return "這個問題請由門市同事確認。若有出發期限，請留下日期和起飛時間。","",True
+        return "請在這裡留言，客服人員會接著為您服務。若有出發期限，也可以留下日期和起飛時間。","",True
     if re.search(r"取消.{0,4}預約|更改.{0,4}預約|預約.{0,6}(?:取消|更改|改期)|查.{0,4}我的預約", q):
         return "請在這裡告訴同事您原本聯繫的門市，讓同事幫您確認。","",True
     store_visit = not OTHER.search(q) or "台胞" in q or "門市" in q

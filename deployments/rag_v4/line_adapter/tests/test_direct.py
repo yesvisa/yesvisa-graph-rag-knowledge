@@ -54,12 +54,12 @@ class DirectTests(unittest.TestCase):
     def test_picker_selection_city_branch_and_map(self):
         self.ask("我要辦台胞證")
         options = self.actions()
-        self.assertEqual([o["label"] for o in options],["選出國日期","日期還沒定","找門市","真人客服"])
+        self.assertEqual([o["label"] for o in options],["選出國日期","日期還沒定","找門市","客服人員"])
         self.assertEqual(options[0]["type"],"datetimepicker")
         self.assertEqual(options[0]["mode"],"date")
         self.assertEqual(self.postback(options[0]["data"]),[{"state":"sent"}])
         self.assertIn("2027-01-08",self.fixture.sender.calls[-1][1])
-        self.assertEqual([o["label"] for o in self.actions()],["台北","桃園","台中","真人客服"])
+        self.assertEqual([o["label"] for o in self.actions()],["台北","桃園","台中","客服人員"])
         for city, count in [("台北",2),("桃園",3),("台中",2)]:
             self.ask(city)
             stores = self.actions()[:-1]
@@ -76,7 +76,7 @@ class DirectTests(unittest.TestCase):
             self.ask(option)
             self.assertEqual(self.actions()[0]["label"],"台北" if option=="日期還沒定" else "台北中山店")
         n=len(self.fixture.sender.messages)
-        self.ask("真人客服")
+        self.assertIn("客服人員",self.ask(self.actions()[-1]["text"])[1])
         self.assertEqual(self.postback(),[{"state":"human_chat"}])
         self.assertEqual(len(self.fixture.sender.messages),n)
 
@@ -107,14 +107,14 @@ class DirectTests(unittest.TestCase):
         self.assertEqual(len(self.actions()),8)
         self.ask("週日有開嗎？",b)
         self.assertEqual([item["label"] for item in self.actions()],
-                         ["台北中山店","台北松江南京店","桃園站前店","台中文心崇德店","真人客服"])
+                         ["台北中山店","台北松江南京店","桃園站前店","台中文心崇德店","客服人員"])
         self.assertIn("11:00–16:00",self.ask("桃園",b)[1])
-        self.assertEqual([item["label"] for item in self.actions()],["桃園站前店","真人客服"])
+        self.assertEqual([item["label"] for item in self.actions()],["桃園站前店","客服人員"])
         msg=self.ask("那中壢呢？",b)[1]
         self.assertTrue(msg.startswith("中壢站前店週日公休"))
         self.assertIn("桃園站前店",msg)
         self.assertEqual(self.actions()[0]["uri"],"https://yesvisa.org/chain-store/taoyuan/")
-        self.ask("真人客服",b)
+        self.ask("客服人員",b)
         self.assertEqual(self.ask("我下午到",b)[0],"human_chat")
         self.assertIn("4 號出口",self.ask("台北松江南京店",a)[1])
         self.assertIn("已恢復",self.ask("恢復AI客服",b)[1])
