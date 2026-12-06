@@ -26,6 +26,11 @@ from urllib.parse import urlparse
 import httpx
 from fastapi import FastAPI, HTTPException, Request
 
+try:
+    from yesvisa_line_guidance import guidance
+except ImportError:
+    from .yesvisa_line_guidance import guidance
+
 LOGGER = logging.getLogger("yesvisa.line")
 REPLY_ENDPOINT = "https://api.line.me/v2/bot/message/reply"
 MAX_BODY_BYTES = 1_000_000
@@ -62,6 +67,7 @@ class Settings:
     channel_id: str = ""
     pilot_code: str = ""
     staff_assist: bool = False
+    direct_customers: bool = False
 
     @property
     def credentials_configured(self) -> bool:
@@ -82,6 +88,7 @@ class Settings:
             min_score=float(os.environ.get("RAG_MIN_SCORE", "0")),
             channel_id=os.environ.get("LINE_CHANNEL_ID", "").strip(),
             pilot_code=os.environ.get("LINE_PILOT_CODE", "").strip(),
+            direct_customers=os.environ.get("LINE_REPLY_AUDIENCE") == "direct",
             staff_assist=os.environ.get("LINE_REPLY_AUDIENCE", "staff" if
                 os.environ.get("SPACE_ID") == "yesvisa/yesvisa-gemini-rag" else "normal") == "staff",
         )
@@ -117,6 +124,19 @@ class EventStore:
                 "CREATE TABLE IF NOT EXISTS line_conversations ("
                 "user_hash TEXT PRIMARY KEY, pilot INTEGER DEFAULT 0, held INTEGER DEFAULT 0)"
             )
+
+            db.execute("CREATE TABLE IF NOT EXISTS line_steps (user_hash TEXT PRIMARY KEY, step TEXT, expires REAL)")
+
+    def step(self, key):
+        with self._connection() as db:
+            row = db.execute("SELECT step FROM line_steps WHERE user_hash=? AND expires>?", (key,time.time())).fetchone()
+        return row[0] if row else ""
+
+    def set_step(self, key, step):
+        with self._connection() as db:
+            db.execute("DELETE FROM line_steps WHERE expires<=? OR user_hash=?", (time.time(),key))
+            if step:
+                db.execute("INSERT INTO line_steps VALUES (?,?,?)", (key,step,time.time()+3600))
 
     def conversation(self, key: str) -> tuple[bool, bool]:
         with self._connection() as db:
@@ -337,6 +357,7 @@ def create_app(
     app = FastAPI(title="YesVisa LINE RAG Adapter", docs_url=None, redoc_url=None, openapi_url=None)
     app.state.settings = settings
     app.state.pilot_reply_accepted = False
+    app.state.customer_reply_accepted = False
 
     @app.get("/healthz")
     async def healthz() -> dict[str, Any]:
@@ -378,9 +399,10 @@ def create_app(
             source = event.get("source", {})
             if not isinstance(message, dict) or not isinstance(source, dict):
                 continue
-            if message.get("type") != "text" or source.get("type") != "user":
+            attachment = settings.direct_customers and message.get("type") in {"image","file"}
+            if (message.get("type") != "text" and not attachment) or source.get("type") != "user":
                 continue
-            query = message.get("text", "")
+            query = "請客服人員協助確認附件" if attachment else message.get("text", "")
             event_id, reply_token = event.get("webhookEventId"), event.get("replyToken")
             if not isinstance(query, str) or not query.strip() or not isinstance(event_id, str) or not isinstance(reply_token, str):
                 continue
@@ -388,7 +410,7 @@ def create_app(
             if not isinstance(user, str) or not user:
                 continue
             mode_key = "live:" if settings.live else "test:"
-            if settings.staff_assist:
+            if settings.staff_assist or (settings.direct_customers and settings.pilot_code):
                 if not settings.pilot_code:
                     continue
                 mode_key += "staff:" + settings.pilot_code + ":"
@@ -396,7 +418,7 @@ def create_app(
             enrolled, held = events.conversation(user_key)
             pilot_entry = bool(settings.pilot_code and hmac.compare_digest(
                 query.strip().encode(), settings.pilot_code.encode()))
-            if settings.pilot_code and not enrolled and not pilot_entry:
+            if settings.pilot_code and not settings.direct_customers and not enrolled and not pilot_entry:
                 continue
             if len(query) > MAX_QUERY_CHARS:
                 query = "請客服人員協助"
@@ -409,20 +431,41 @@ def create_app(
                 results.append({"state": "human_chat"})
                 continue
             if pilot_entry:
-                if not events.enroll(user_key, single=not settings.staff_assist):
+                if not events.enroll(user_key, single=not (settings.staff_assist or settings.direct_customers)):
                     events.finish(event_id, "ignored")
                     continue
                 query = "第一次辦台胞證要準備什麼文件？"
+            employee_draft = settings.staff_assist or (settings.direct_customers and
+                (pilot_entry or (enrolled and query.startswith("擬稿"))))
+            if employee_draft and query.startswith("擬稿"):
+                query = query.removeprefix("擬稿").strip(" ：:")
+            next_step = None
             try:
                 if resume and held:
                     events.set_hold(user_key, False)
+                    events.set_step(user_key, "")
                     answer = {"text": "已恢復新中旅快簽 AI 客服。請問您想辦理哪一種證件？",
                               "kind": "resumed", "source_ids": []}
                 else:
-                    hits = [] if needs_human(query) else await asyncio.wait_for(
-                        retriever.search(query), timeout=settings.retrieval_timeout_seconds)
-                    answer = build_reply(query, hits, settings.min_score)
-                    if settings.staff_assist:
+                    direct = settings.direct_customers and not employee_draft
+                    body, hold = None, False
+                    if direct:
+                        body, next_step, hold = guidance(query, events.step(user_key))
+                    if body == "":
+                        if hold:
+                            events.set_hold(user_key, True)
+                        events.finish(event_id, "silent")
+                        results.append({"state":"silent"})
+                        continue
+                    if body is None:
+                        hits = [] if needs_human(query) else await asyncio.wait_for(
+                            retriever.search(query), timeout=settings.retrieval_timeout_seconds)
+                        answer = build_reply(query, hits, settings.min_score)
+                        if direct and answer["kind"]=="insufficient_evidence":
+                            answer["text"]="我幫您確認。請問您想辦哪種證件，或需要同事協助什麼問題？"
+                    else:
+                        answer = {"text":body, "kind":"human_required" if hold else "customer_guidance", "source_ids":[]}
+                    if employee_draft:
                         answer = staff_draft(query, answer)
                     elif answer["kind"] == "human_required":
                         events.set_hold(user_key, True)
@@ -432,10 +475,12 @@ def create_app(
                 LOGGER.warning("Retrieval failed: %s", type(exc).__name__)
                 raise HTTPException(503, "Retrieval temporarily unavailable") from None
             if not settings.live:
+                if next_step is not None:
+                    events.set_step(user_key,next_step)
                 events.finish(event_id, "dry_run")
                 results.append({"state": "dry_run", **answer})
                 continue
-            if answer["kind"] == "source_excerpt" and events.conversation(user_key)[1]:
+            if answer["kind"] not in {"human_required","resumed"} and events.conversation(user_key)[1]:
                 events.finish(event_id, "human_chat")
                 results.append({"state": "human_chat"})
                 continue
@@ -446,6 +491,10 @@ def create_app(
                 state = "delivery_unknown"
                 LOGGER.warning("LINE reply outcome unknown: %s", type(exc).__name__)
             events.finish(event_id, state)
+            if settings.direct_customers and not employee_draft and state == "sent":
+                app.state.customer_reply_accepted = True
+                if next_step is not None:
+                    events.set_step(user_key,next_step)
             if pilot_entry and state == "sent" and answer["kind"] == "source_excerpt":
                 app.state.pilot_reply_accepted = True
             results.append({"state": state})
