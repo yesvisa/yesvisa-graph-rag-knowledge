@@ -65,6 +65,11 @@ class DirectTests(unittest.TestCase):
         self.assertIn(DOCS,self.ask("孩子未滿14歲辦台胞證","other")[1])
         self.assertIn("來源",self.ask("越南簽證多久","new")[1])
 
+    def test_specific_permit_questions_reach_v4(self):
+        for q in ["台胞證照片規定","台胞證跨區取件","台胞證為什麼要查護照晶片","台胞證效期多久","台胞證可以自己辦嗎"]:
+            self.assertIn(base.HIT["source_url"],self.ask(q)[1])
+        self.assertIn("很簡單",self.ask("我想辦理台胞證")[1])
+
     def test_store_routes_and_topic_change(self):
         for q,slug in [("雙連","zhongshan"),("行天宮","songjiangnanjing"),("桃園站前","taoyuan"),
                        ("內壢","zhongli"),("南崁","nankan"),("台灣大道","taichung"),("北屯","wenxin-chongde-store")]:

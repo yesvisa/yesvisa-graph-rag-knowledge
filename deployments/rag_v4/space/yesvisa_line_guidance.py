@@ -64,9 +64,12 @@ def guidance(query, step):
         return "",step,False
     if re.search(r"人工|真人|客服人員|退款|客訴|投訴|我的.{0,6}進度|案件進度|保證|一定.{0,10}(登機|拿到)|已[經]?送件|我[已經]*付款|這張照片|合格嗎|改.{0,4}取件",q):
         return "這個問題請由門市同事確認。若有出發期限，請留下日期和起飛時間。","",True
-    if SPECIAL.search(q) and not (OTHER.search(q) and not re.search("台胞",q)):
+    if SPECIAL.search(q) and not (OTHER.search(q) and not re.search("台胞",q)) and not re.search(r"為[什甚]麼|原因",q):
         return "我幫您確認要帶哪些文件。未成年、海外出生、改名或雙胞胎，清單會不同。請告訴同事申請人的年齡、出生地，以及這次是首辦還是換發。\n"+DOCS,"",True
     if OTHER.search(q) and not re.search("台胞",q):
+        return None,"",False
+    # Detailed factual questions belong to the existing V4 index.
+    if re.search(r"為[什甚]麼|為何|原因|效期|有效期限|照片規[定格]|照片尺寸|晶片查驗|護照查驗|免留|留護照|自己辦|跨區取件|一次性|落地簽|拍照規|郵寄|雙重國籍|代[領取]|電話|營業時間|幾點[開關]|有[沒無]有?營業|可以.{0,3}轉機",q):
         return None,"",False
     route = branch_route(q)
     dated = bool(TRAVEL_DATE.search(q))
@@ -77,7 +80,9 @@ def guidance(query, step):
         return "台胞證依首辦、換發或遺失，以及您需要的天數計費。這裡可以查對應的價格：\n"+PRICE+"\n"+prompt,"location" if dated else "departure",False
     if not step and not re.search("台胞",q) and re.search(r"越南|護照|港簽|泰國",q) and not PERMIT.search(q):
         return None,"",False
-    if (permit or urgent) and not (dated and step and not permit) and not (route and step and not permit and not URGENT.search(q)):
+    asks_documents = bool(re.search(r"帶|準備|資料|文件|首辦|第一次|換發|換領|過期|補辦|遺失|不見|找不到|新辦|續辦|如何辦|怎[麼樣]辦",q))
+    permit_opening = bool(re.fullmatch(r"(?:您好[，,]?|你好[，,]?|想請問|請問|請問一下|我想要|我想|我要|想要|想|要|請協助|幫我|可以|如何|怎麼)?(?:詢問|問|辦理|辦|申辦|申請|做|代辦)?(?:台胞[證証]|台包證)(?:辦理|代辦|申請|嗎|嘛|喔|呀|呢|謝謝)?[。？！!?～~\s]*",q))
+    if (asks_documents or permit_opening or urgent) and not (dated and step and not permit) and not (route and step and not permit and not URGENT.search(q)):
         if re.search("遺失|不見|找不到",q):
             special = "舊台胞證如果遺失，到店再填遺失表單。"
         else:
