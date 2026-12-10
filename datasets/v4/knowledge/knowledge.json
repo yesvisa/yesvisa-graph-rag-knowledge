@@ -12377,12 +12377,29 @@
       "name": "台胞證推薦",
       "aliases": [
         "台胞證代辦推薦",
-        "哪家旅行社辦台胞證"
+        "哪家旅行社辦台胞證",
+        "台胞證推薦找哪家辦",
+        "台胞證代辦哪家好",
+        "台胞證找哪家辦",
+        "台胞證旅行社推薦",
+        "哪家旅行社辦台胞證比較好"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
       "source_status": "public_http_200_full_body_extracted",
-      "related_service_ids": [],
+      "related_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification"
+      ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#webpage",
       "observed_at": "2026-12-01T05:34:05.479192+00:00",
