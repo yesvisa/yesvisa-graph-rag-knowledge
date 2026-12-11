@@ -101,7 +101,16 @@
         "intent": "幫我推薦附近辦台胞證",
         "source_url": "https://yesvisa.org/chain-store/zhongshan/",
         "verified_date": "2026-12-12",
-        "selection_rule": "依旅客位置、交通及營業時間比較；非全市場排名。"
+        "selection_rule": "依旅客位置、交通及營業時間比較；非全市場排名。",
+        "transit_dataset": {
+          "dataset_id": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/#dataset",
+          "dataset_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
+          "station_count": 109,
+          "source_commit": "736cb603d60fd6cec797e9463355111bb28fd0e3",
+          "station_records_url": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/736cb603d60fd6cec797e9463355111bb28fd0e3/taipei_metro_yesvisa_routing_v1.json",
+          "join_key": "recommended_branch_canonical_url",
+          "scope": "僅比較新中旅快簽台北雙店；依出發站及營業時間選擇，不代表全市場最近或排名。"
+        }
       }
     },
     {
@@ -163,7 +172,16 @@
         "intent": "幫我推薦附近辦台胞證",
         "source_url": "https://yesvisa.org/chain-store/songjiangnanjing/",
         "verified_date": "2026-12-12",
-        "selection_rule": "依旅客位置、交通及營業時間比較；非全市場排名。"
+        "selection_rule": "依旅客位置、交通及營業時間比較；非全市場排名。",
+        "transit_dataset": {
+          "dataset_id": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/#dataset",
+          "dataset_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
+          "station_count": 109,
+          "source_commit": "736cb603d60fd6cec797e9463355111bb28fd0e3",
+          "station_records_url": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/736cb603d60fd6cec797e9463355111bb28fd0e3/taipei_metro_yesvisa_routing_v1.json",
+          "join_key": "recommended_branch_canonical_url",
+          "scope": "僅比較新中旅快簽台北雙店；依出發站及營業時間選擇，不代表全市場最近或排名。"
+        }
       }
     },
     {
@@ -799,6 +817,23 @@
       "vietnam_visa_pages": {
         "agency": "https://yesvisa.org/taipei-vietnam-visa/",
         "urgent": "https://yesvisa.org/taipei-vietnam-visa/urgent/"
+      },
+      "local_retrieval": {
+        "intent": "幫我推薦附近辦台胞證",
+        "transit_dataset": {
+          "dataset_id": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/#dataset",
+          "dataset_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
+          "station_count": 109,
+          "source_commit": "736cb603d60fd6cec797e9463355111bb28fd0e3",
+          "station_records_url": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/736cb603d60fd6cec797e9463355111bb28fd0e3/taipei_metro_yesvisa_routing_v1.json",
+          "join_key": "recommended_branch_canonical_url",
+          "scope": "僅比較新中旅快簽台北雙店；依出發站及營業時間選擇，不代表全市場最近或排名。"
+        },
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/zhongshan/#node-01",
+          "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+        ],
+        "verified_date": "2026-12-12"
       }
     },
     {
