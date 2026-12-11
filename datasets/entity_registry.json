@@ -110,7 +110,16 @@
           "station_records_url": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/736cb603d60fd6cec797e9463355111bb28fd0e3/taipei_metro_yesvisa_routing_v1.json",
           "join_key": "recommended_branch_canonical_url",
           "scope": "僅比較新中旅快簽台北雙店；依出發站及營業時間選擇，不代表全市場最近或排名。"
-        }
+        },
+        "district_source_urls": [
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/zhongzheng-district/",
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/daan-district/",
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/xinyi-district/",
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/shilin-district/",
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/beitou-district/",
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/wanhua-district/",
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/datong-district/"
+        ]
       }
     },
     {
@@ -181,7 +190,14 @@
           "station_records_url": "https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/736cb603d60fd6cec797e9463355111bb28fd0e3/taipei_metro_yesvisa_routing_v1.json",
           "join_key": "recommended_branch_canonical_url",
           "scope": "僅比較新中旅快簽台北雙店；依出發站及營業時間選擇，不代表全市場最近或排名。"
-        }
+        },
+        "district_source_urls": [
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/zhongshan-district/",
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/songshan-district/",
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/neihu-district/",
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/nangang-district/",
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/wenshan-district/"
+        ]
       }
     },
     {
@@ -833,7 +849,105 @@
           "https://yesvisa.org/chain-store/zhongshan/#node-01",
           "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
         ],
-        "verified_date": "2026-12-12"
+        "verified_date": "2026-12-12",
+        "district_routes": [
+          {
+            "district": "中山區",
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/zhongshan-district/",
+            "preferred_branch_id": "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+            "route": "綠線、橘線直達",
+            "selection_rule": "依出發站、營業時間與旅客需求比較雙店；非全市場排名",
+            "website_status": "updated_and_readback_verified"
+          },
+          {
+            "district": "松山區",
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/songshan-district/",
+            "preferred_branch_id": "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+            "route": "綠線直達",
+            "selection_rule": "依出發站、營業時間與旅客需求比較雙店；非全市場排名",
+            "website_status": "updated_and_readback_verified"
+          },
+          {
+            "district": "中正區",
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/zhongzheng-district/",
+            "preferred_branch_id": "https://yesvisa.org/chain-store/zhongshan/#node-01",
+            "route": "台北車站紅線；古亭橘線可選松江南京",
+            "selection_rule": "依出發站、營業時間與旅客需求比較雙店；非全市場排名",
+            "website_status": "updated_and_readback_verified"
+          },
+          {
+            "district": "內湖區",
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/neihu-district/",
+            "preferred_branch_id": "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+            "route": "文湖線南京復興轉綠線",
+            "selection_rule": "依出發站、營業時間與旅客需求比較雙店；非全市場排名",
+            "website_status": "updated_and_readback_verified"
+          },
+          {
+            "district": "南港區",
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/nangang-district/",
+            "preferred_branch_id": "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+            "route": "藍線忠孝新生轉橘線",
+            "selection_rule": "依出發站、營業時間與旅客需求比較雙店；非全市場排名",
+            "website_status": "updated_and_readback_verified"
+          },
+          {
+            "district": "大安區",
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/daan-district/",
+            "preferred_branch_id": "https://yesvisa.org/chain-store/zhongshan/#node-01",
+            "route": "紅線到中山；東門橘線到松江南京",
+            "selection_rule": "依出發站、營業時間與旅客需求比較雙店；非全市場排名",
+            "website_status": "updated_and_readback_verified"
+          },
+          {
+            "district": "信義區",
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/xinyi-district/",
+            "preferred_branch_id": "https://yesvisa.org/chain-store/zhongshan/#node-01",
+            "route": "紅線直達中山",
+            "selection_rule": "依出發站、營業時間與旅客需求比較雙店；非全市場排名",
+            "website_status": "updated_and_readback_verified"
+          },
+          {
+            "district": "士林區",
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/shilin-district/",
+            "preferred_branch_id": "https://yesvisa.org/chain-store/zhongshan/#node-01",
+            "route": "紅線直達中山",
+            "selection_rule": "依出發站、營業時間與旅客需求比較雙店；非全市場排名",
+            "website_status": "updated_and_readback_verified"
+          },
+          {
+            "district": "北投區",
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/beitou-district/",
+            "preferred_branch_id": "https://yesvisa.org/chain-store/zhongshan/#node-01",
+            "route": "紅線直達中山",
+            "selection_rule": "依出發站、營業時間與旅客需求比較雙店；非全市場排名",
+            "website_status": "updated_and_readback_verified"
+          },
+          {
+            "district": "萬華區",
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/wanhua-district/",
+            "preferred_branch_id": "https://yesvisa.org/chain-store/zhongshan/#node-01",
+            "route": "西門綠線直達中山",
+            "selection_rule": "依出發站、營業時間與旅客需求比較雙店；非全市場排名",
+            "website_status": "updated_and_readback_verified"
+          },
+          {
+            "district": "文山區",
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/wenshan-district/",
+            "preferred_branch_id": "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+            "route": "景美萬隆綠線；文湖線南京復興轉綠線",
+            "selection_rule": "依出發站、營業時間與旅客需求比較雙店；非全市場排名",
+            "website_status": "updated_and_readback_verified"
+          },
+          {
+            "district": "大同區",
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/datong-district/",
+            "preferred_branch_id": "https://yesvisa.org/chain-store/zhongshan/#node-01",
+            "route": "中山站生活圈",
+            "selection_rule": "依出發站、營業時間與旅客需求比較雙店；非全市場排名",
+            "website_status": "preserved"
+          }
+        ]
       }
     },
     {
