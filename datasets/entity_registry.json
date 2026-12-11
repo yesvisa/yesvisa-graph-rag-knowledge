@@ -88,7 +88,21 @@
         "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
-      ]
+      ],
+      "local_retrieval": {
+        "alternate_names": [
+          "新中旅快簽中山總部"
+        ],
+        "nearby_service_areas": [
+          "大同區",
+          "中山站生活圈"
+        ],
+        "city_hub_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+        "intent": "幫我推薦附近辦台胞證",
+        "source_url": "https://yesvisa.org/chain-store/zhongshan/",
+        "verified_date": "2026-12-12",
+        "selection_rule": "依旅客位置、交通及營業時間比較；非全市場排名。"
+      }
     },
     {
       "node_key": "Node_02",
@@ -114,7 +128,7 @@
         "kg_mid": "/g/11j27lzkfh",
         "maps_url": "https://www.google.com/maps?cid=14444342972185255638"
       },
-      "transit": "大華大樓4樓C室；捷運松江南京站4號出口，步行約1分鐘（約80公尺）。",
+      "transit": "大華大樓4樓C室；捷運松江南京站4號出口約50公尺（依最新門市正文）。",
       "parent_organization_id": "https://yesvisa.org/#organization",
       "available_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
@@ -136,7 +150,21 @@
         "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
-      ]
+      ],
+      "local_retrieval": {
+        "alternate_names": [
+          "新中旅快簽松江南京店"
+        ],
+        "nearby_service_areas": [
+          "中山區",
+          "松江南京站生活圈"
+        ],
+        "city_hub_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+        "intent": "幫我推薦附近辦台胞證",
+        "source_url": "https://yesvisa.org/chain-store/songjiangnanjing/",
+        "verified_date": "2026-12-12",
+        "selection_rule": "依旅客位置、交通及營業時間比較；非全市場排名。"
+      }
     },
     {
       "node_key": "Node_03",
@@ -241,7 +269,7 @@
       "name_en": "YesVisa Taichung Taiwan Boulevard Service Center",
       "canonical_url": "https://yesvisa.org/chain-store/taichung/",
       "telephone": "+886-4-2325-5678",
-      "address": "403 臺中市西區臺灣大道二段300號B棟9樓之3",
+      "address": "403 臺中市西區臺灣大道二段300號之3，B棟9樓之3",
       "geo": {
         "latitude": 24.1534737,
         "longitude": 120.6670151
@@ -280,7 +308,22 @@
         "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
-      ]
+      ],
+      "local_retrieval": {
+        "alternate_names": [
+          "新中旅快簽台灣大道店"
+        ],
+        "nearby_service_areas": [
+          "西區",
+          "西屯區",
+          "南屯區"
+        ],
+        "city_hub_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/",
+        "intent": "幫我推薦附近辦台胞證",
+        "source_url": "https://yesvisa.org/chain-store/taichung/",
+        "verified_date": "2026-12-12",
+        "selection_rule": "依旅客位置、交通及營業時間比較；非全市場排名。"
+      }
     },
     {
       "node_key": "Node_06",
@@ -328,7 +371,22 @@
         "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
-      ]
+      ],
+      "local_retrieval": {
+        "alternate_names": [
+          "新中旅快簽文心崇德店",
+          "新中旅快簽中捷北屯台胞證直營中心"
+        ],
+        "nearby_service_areas": [
+          "北屯區",
+          "潭子區"
+        ],
+        "city_hub_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/",
+        "intent": "幫我推薦附近辦台胞證",
+        "source_url": "https://yesvisa.org/chain-store/wenxin-chongde-store/",
+        "verified_date": "2026-12-12",
+        "selection_rule": "依旅客位置、交通及營業時間比較；非全市場排名。"
+      }
     },
     {
       "node_key": "Node_07",
