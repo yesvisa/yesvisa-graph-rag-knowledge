@@ -79,6 +79,83 @@ class BigramBM25:
         return dict(scores)
 
 
+# Routing hints compiled from the existing district_routes for the standalone
+# Space package. A hint only ranks existing eligible chunks, never creates one.
+_TC_CITY = "https://yesvisa.org/taichung-taiwan-compatriot-permit/"
+_TC_GUIDES = {
+    "中區": "west",
+    "東區": "eastern",
+    "西區": "west",
+    "南區": "southern",
+    "北區": "north",
+    "西屯區": "west",
+    "南屯區": "nantun",
+    "北屯區": "beitun",
+    "豐原區": "fengyuan",
+    "大里區": "dali",
+    "太平區": "taiping",
+    "清水區": "qingshui",
+    "沙鹿區": "shalu",
+    "大甲區": "dajia",
+    "東勢區": "dongshi",
+    "梧棲區": "wuqi",
+    "烏日區": "wuri",
+    "神岡區": "shengang",
+    "大肚區": "dadu",
+    "大雅區": "daya",
+    "后里區": "houli",
+    "霧峰區": "wufeng",
+    "潭子區": "tanzi",
+    "龍井區": "longjing",
+    "外埔區": "waipu",
+    "和平區": "heping",
+    "石岡區": "shigang",
+    "大安區": "daan",
+    "新社區": "xinshe",
+}
+_TC_AMBIGUOUS = {"中區", "東區", "西區", "南區", "北區", "大安區", "和平區"}
+_TC_INTENTS = {
+    "https://yesvisa.org/taiwan-compatriot-permit/",
+    "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
+    "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
+}
+_TC_SUNDAY = "https://yesvisa.org/chain-store/wenxin-chongde-store/"
+
+
+def taichung_guide(query: str) -> str | None:
+    """Resolve an explicit permit-location question. Never infer GPS from 'nearby'."""
+    q = normalize(query)
+    if "台胞證" not in q or re.search(r"台北|新北|桃園|台南|高雄|新竹|嘉義|彰化|雲林|苗栗|南投|台東|基隆|屏東|宜蘭|花蓮|中壢|松江南京|板橋", q):
+        return None
+    if not re.search(r"哪[裡裏里邊家間]|那[裡裏里邊家間]|在[哪那]|去哪|何處|附近|推薦|門市|地點|地址|就近|怎麼去|交通|到店|搭車|公車|捷運|代辦", q):
+        return None
+    if re.search(r"跨區|跨店|跨縣|取件|急件|小時|24h|12h|價格|多少錢|費用|文件|照片|補發|遺失|換發|國定假日|連假", q):
+        return None
+    # Remove the city before matching so 台中市中區 and 台中西區 stay distinct.
+    if "台中山" in q or "中西區" in q.replace("台中", "") or "大肚子" in q:
+        return None
+    city = "台中" in q
+    local = q.replace("台中市", "").replace("台中", "")
+    matches = []
+    for district, slug in _TC_GUIDES.items():
+        if district in _TC_AMBIGUOUS:
+            if not city:
+                continue
+            token = district[:-1] if district in {"大安區", "和平區"} and not re.search(r"(大安|和平)(路|街|巷|大道)", local) else district
+        else:
+            token = district[:-1]
+        if token in local and (city or not re.search(re.escape(token) + r"(路|街|巷|大道|茶|里)", local)):
+            matches.append((district, slug))
+    # Leave multi-district comparisons to the normal retrieval path.
+    if len(matches) > 1:
+        return None
+    if matches:
+        return _TC_CITY + matches[0][1] + "-district/"
+    if city and not re.search(r"區|鄉|鎮", local):
+        return _TC_CITY
+    return None
+
+
 class IntentRouter:
     def __init__(self, path: Path | None):
         self.routes = []
@@ -262,6 +339,13 @@ class RetrievalEngine:
         for rank, i in enumerate(lexical_order, 1):
             ranks[i] += 0.8 / (60 + rank)
         route_url, matched_phrase = self.router.match(query) if hybrid else (None, None)
+        sunday_ids = set()
+        if hybrid and (not route_url or route_url in _TC_INTENTS):
+            guide = taichung_guide(query)
+            if guide and allowed.intersection(self.url_rows.get(guide, ())):
+                route_url, matched_phrase = guide, "district:" + guide.rstrip("/").rsplit("/", 1)[-1]
+                if re.search(r"週日|周日|星期[日天]|禮拜[日天]|週天", query):
+                    sunday_ids = allowed.intersection(self.url_rows.get(_TC_SUNDAY, ()))
         route_ids = set(self.url_rows.get(route_url, []))
         section_changes = {}
         for i in ranks:
@@ -269,6 +353,8 @@ class RetrievalEngine:
                 ranks[i] += self.source_priority(self.rows[i]) * 0.0002
             if i in route_ids:
                 ranks[i] += 0.04
+            if i in sunday_ids:
+                ranks[i] += 0.025
             if hybrid:
                 section_changes[i] = self.section_adjustment(query, self.rows[i], i in route_ids)
                 ranks[i] += section_changes[i][0]

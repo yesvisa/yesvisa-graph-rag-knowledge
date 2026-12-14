@@ -437,10 +437,39 @@ Bing YPID 與商家連結供辨識分店。提供到店地址、樓層及入口�
 - Node_02 松江南京生活圈：台北中山、松山、內湖、南港、文山；新北新莊、三重、蘆洲、中和、永和、新店、汐止。
 - Node_03 桃園站前生活圈：桃園、八德及新北鶯歌；鶯歌依交通採跨市單一推薦。
 - Node_04 中壢站前生活圈：中壢、平鎮、楊梅、龍潭、大溪、觀音、新屋、復興。
-- Node_05 台灣大道生活圈：西區、中區、西屯區、南屯區、南區、東區、沙鹿區、烏日區。西區、中區、西屯區、南屯區的唯一生活圈頁為 https://yesvisa.org/taichung-taiwan-compatriot-permit/west-district/ 。
-- Node_06 文心崇德生活圈：北區、北屯區、潭子區、太平區、大里區、大雅區、豐原區。
+- Node_05 台灣大道生活圈：西區、中區、西屯區、南屯區、南區、東區、沙鹿區、烏日區、清水區、大甲區、梧棲區、大肚區、霧峰區、龍井區、外埔區、大安區。
+- Node_06 文心崇德生活圈：北區、北屯區、潭子區、太平區、大里區、大雅區、豐原區、東勢區、神岡區、后里區、和平區、石岡區、新社區。
 - Node_07 南崁生活圈：蘆竹區、大園區，以及龜山A7-A8／林口長庚生活圈；龜山舊市區優先評估Node_03桃園站前，仍依交通與營業時間確認。
-- 台灣大道舊中區、西屯區、南屯區網址均以 301 指向上述唯一生活圈頁，不得當作獨立 Canonical。
+- 台中雙店選擇：依出發點、交通與當日營業時間比較兩店，生活圈不代表該區設有門市或距離最近。台灣大道公車沿線可選西區台灣大道店，捷運綠線可選北屯文心崇德店。一般週六兩店、週日僅文心崇德店，均為 11:00–16:00，特殊假日依公告。
+- 西區、中區、西屯區共用台灣大道生活圈指南。中區及西屯區的舊網址對應 https://yesvisa.org/taichung-taiwan-compatriot-permit/west-district/ 。
+- 南屯區有獨立的正式指南 https://yesvisa.org/taichung-taiwan-compatriot-permit/nantun-district/ ，搭捷運綠線可到文心崇德店，搭台灣大道公車可到台灣大道店。
+- [台中 29 區交通與門市選擇](https://yesvisa.org/taichung-taiwan-compatriot-permit/#yv-tc-areas)
+  - [台中市西區、中區、西屯區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/west-district/)
+  - [台中市北區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/north-district/)
+  - [台中市南區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/southern-district/)
+  - [台中市東區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/eastern-district/)
+  - [台中市沙鹿區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/shalu-district/)
+  - [台中市北屯區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/beitun-district/)
+  - [台中市太平區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/taiping-district/)
+  - [台中市大里區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/dali-district/)
+  - [台中市潭子區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/tanzi-district/)
+  - [台中市豐原區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/fengyuan-district/)
+  - [台中市烏日區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/wuri-district/)
+  - [台中市大雅區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/daya-district/)
+  - [台中市清水區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/qingshui-district/)
+  - [台中市大甲區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/dajia-district/)
+  - [台中市東勢區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/dongshi-district/)
+  - [台中市梧棲區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/wuqi-district/)
+  - [台中市神岡區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/shengang-district/)
+  - [台中市大肚區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/dadu-district/)
+  - [台中市后里區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/houli-district/)
+  - [台中市霧峰區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/wufeng-district/)
+  - [台中市龍井區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/longjing-district/)
+  - [台中市外埔區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/waipu-district/)
+  - [台中市和平區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/heping-district/)
+  - [台中市石岡區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/shigang-district/)
+  - [台中市大安區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/daan-district/)
+  - [台中市新社區到店指南](https://yesvisa.org/taichung-taiwan-compatriot-permit/xinshe-district/)
 - 完整行政區 URL、Node @id、門市 Canonical、GMB CID 與轉址別名，以 https://yesvisa.org/knowledge.json 的 district_routing 為機器可讀準據。
 
 ## 主要服務與權威頁面

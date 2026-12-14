@@ -1173,6 +1173,26 @@
         "ypid": "YN67D93B87D4BD460E",
         "observed_source_url": "https://yesvisa.org/chain-store/taichung/",
         "externally_verified": false
+      },
+      "local_retrieval": {
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "district_service_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/west-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/southern-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/eastern-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/shalu-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/wuri-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/nantun-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/qingshui-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/dajia-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/wuqi-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/dadu-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/wufeng-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/longjing-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/waipu-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/daan-district/#service"
+        ],
+        "selection_rule": "依出發點、交通與當日營業時間比較兩店，生活圈不代表該區設有門市或距離最近。台灣大道公車沿線可選西區台灣大道店，捷運綠線可選北屯文心崇德店。一般週六兩店、週日僅文心崇德店，均為 11:00–16:00，特殊假日依公告。"
       }
     },
     {
@@ -1343,6 +1363,25 @@
         "ypid": "YN43129242DA11619D",
         "observed_source_url": "https://yesvisa.org/chain-store/wenxin-chongde-store/",
         "externally_verified": false
+      },
+      "local_retrieval": {
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "district_service_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/north-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/beitun-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/tanzi-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/taiping-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/dali-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/daya-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/fengyuan-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/dongshi-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/shengang-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/houli-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/heping-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/shigang-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/xinshe-district/#service"
+        ],
+        "selection_rule": "依出發點、交通與當日營業時間比較兩店，生活圈不代表該區設有門市或距離最近。台灣大道公車沿線可選西區台灣大道店，捷運綠線可選北屯文心崇德店。一般週六兩店、週日僅文心崇德店，均為 11:00–16:00，特殊假日依公告。"
       }
     },
     {
@@ -6689,7 +6728,48 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district_service_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/west-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/north-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/southern-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/eastern-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/nantun-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/shalu-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/beitun-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/taiping-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/dali-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/tanzi-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/fengyuan-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/wuri-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/daya-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/qingshui-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/dajia-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/dongshi-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/wuqi-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/shengang-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/dadu-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/houli-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/wufeng-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/longjing-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/waipu-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/heping-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/shigang-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/daan-district/#service",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/xinshe-district/#service"
+        ],
+        "routing_ids": [
+          "https://yesvisa.org/knowledge.json#route-node-05",
+          "https://yesvisa.org/knowledge.json#route-node-06"
+        ],
+        "selection_rule": "依出發點、交通與當日營業時間比較兩店，生活圈不代表該區設有門市或距離最近。台灣大道公車沿線可選西區台灣大道店，捷運綠線可選北屯文心崇德店。一般週六兩店、週日僅文心崇德店，均為 11:00–16:00，特殊假日依公告。",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-lost",
@@ -7294,7 +7374,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "北屯區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-8"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/beitun-district/#area-1"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/daan-district/#service",
@@ -7345,7 +7442,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "大安區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-28"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/daan-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/dadu-district/#service",
@@ -7396,7 +7510,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "大肚區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-19"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/dadu-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/dajia-district/#service",
@@ -7447,7 +7578,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "大甲區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-14"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/dajia-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/dali-district/#service",
@@ -7494,7 +7642,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "大里區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-10"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/dali-district/#area-1"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/daya-district/#service",
@@ -7541,7 +7706,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "大雅區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-20"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/daya-district/#area-1"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/dongshi-district/#service",
@@ -7592,7 +7774,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "東勢區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-15"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/dongshi-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/eastern-district/#service",
@@ -7639,7 +7838,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "東區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-2"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/eastern-district/#area-1"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/fengyuan-district/#service",
@@ -7686,7 +7902,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "豐原區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-9"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/fengyuan-district/#area-1"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/first-application/#service",
@@ -7802,7 +8035,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "和平區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-26"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/heping-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/houli-district/#service",
@@ -7853,7 +8103,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "后里區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-21"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/houli-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/longjing-district/#service",
@@ -7904,7 +8171,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "龍井區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-24"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/longjing-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/nantun-district/#service",
@@ -7956,7 +8240,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "南屯區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-7"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/nantun-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/north-district/#service",
@@ -8003,7 +8304,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "北區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-5"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/north-district/#area-1"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/photo-service/#service",
@@ -8124,7 +8442,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "清水區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-12"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/qingshui-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/renewal/#service",
@@ -8236,7 +8571,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "沙鹿區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-13"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/shalu-district/#area-1"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/shengang-district/#service",
@@ -8287,7 +8639,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "神岡區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-18"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/shengang-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/shigang-district/#service",
@@ -8338,7 +8707,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "石岡區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-27"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/shigang-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/southern-district/#service",
@@ -8385,7 +8771,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "南區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-4"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/southern-district/#area-1"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/taiping-district/#service",
@@ -8432,7 +8835,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "太平區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-11"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/taiping-district/#area-1"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/tanzi-district/#service",
@@ -8479,7 +8899,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "潭子區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-23"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/tanzi-district/#area-1"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/urgent/#service",
@@ -8595,7 +9032,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "外埔區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-25"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/waipu-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/west-district/#service",
@@ -8651,7 +9105,28 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "西區、中區、西屯區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-3",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-1",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-6"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/west-district/#area-1",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/west-district/#area-2",
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/west-district/#area-3"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/wufeng-district/#service",
@@ -8702,7 +9177,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "霧峰區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-22"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/wufeng-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/wuqi-district/#service",
@@ -8753,7 +9245,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "梧棲區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-16"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/wuqi-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/wuri-district/#service",
@@ -8800,7 +9309,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "烏日區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-17"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-05",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/wuri-district/#area-1"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/xinshe-district/#service",
@@ -8851,7 +9377,24 @@
       "fact_verification": "official_page_observed_not_independent_fact_verification",
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
-      "eligible_for_production_graph": true
+      "eligible_for_production_graph": true,
+      "local_retrieval": {
+        "district": "新社區",
+        "area_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service-area-district-29"
+        ],
+        "routing_id": "https://yesvisa.org/knowledge.json#route-node-06",
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "district_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/xinshe-district/#area"
+        ],
+        "verified_date": "2026-12-14"
+      }
     },
     {
       "id": "https://yesvisa.org/taipei-taiwan-compatriot-permit/#service",
@@ -12371,7 +12914,16 @@
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#webpage",
       "observed_at": "2026-12-01T05:34:00.098902+00:00",
-      "full_body_sha256": "d8a30dd1ebc57075ad061e157f00b0dbf70a5135cff0b66faa17916573c5c69f"
+      "full_body_sha256": "d8a30dd1ebc57075ad061e157f00b0dbf70a5135cff0b66faa17916573c5c69f",
+      "local_retrieval": {
+        "台中市": {
+          "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+          "routing_ids": [
+            "https://yesvisa.org/knowledge.json#route-node-05",
+            "https://yesvisa.org/knowledge.json#route-node-06"
+          ]
+        }
+      }
     },
     {
       "name": "台胞證推薦",
@@ -12403,7 +12955,16 @@
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#webpage",
       "observed_at": "2026-12-01T05:34:05.479192+00:00",
-      "full_body_sha256": "dd5b6f1f37f81aab9d73ad0558bfdf7b4bcfc711d48cde0eec1a97e2ca8ef85b"
+      "full_body_sha256": "dd5b6f1f37f81aab9d73ad0558bfdf7b4bcfc711d48cde0eec1a97e2ca8ef85b",
+      "local_retrieval": {
+        "台中市": {
+          "city_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+          "routing_ids": [
+            "https://yesvisa.org/knowledge.json#route-node-05",
+            "https://yesvisa.org/knowledge.json#route-node-06"
+          ]
+        }
+      }
     },
     {
       "name": "台胞證首辦",

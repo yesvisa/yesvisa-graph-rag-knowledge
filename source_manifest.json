@@ -25,7 +25,23 @@
     "entity_registry": {
       "path": "datasets/entity_registry.json",
       "branch_count": 7,
-      "service_count": 19
+      "service_count": 19,
+      "taichung_routing": {
+        "updated": "2026-12-14",
+        "scope": "district routing only",
+        "city_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/",
+        "districts": 29,
+        "canonical_guides": 27,
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "district_service_ids_reused": 27,
+        "sunday_branch_id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+        "v4_knowledge": "datasets/v4/knowledge/knowledge.json",
+        "v4_intents": "datasets/v4/intent-retrieval.draft.jsonl",
+        "index_rebuilt": false
+      }
     },
     "question_intents": {
       "path": "datasets/faq_dataset.json",
