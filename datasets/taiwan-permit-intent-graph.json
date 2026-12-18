@@ -122,7 +122,8 @@
       "name": "出發前急需取件",
       "example_queries": [
         "我後天要飛，還來得及嗎？",
-        "週五辦隔日件，週六可以拿嗎？"
+        "週五辦隔日件，週六可以拿嗎？",
+        "急件體感最快有哪些時效可以評估？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
@@ -155,7 +156,10 @@
       "name": "下班、週末或假日到店",
       "example_queries": [
         "我住台中，星期日哪間可以送件？",
-        "下班七點還有地方能領嗎？"
+        "下班七點還有地方能領嗎？",
+        "搭板南線下班回家，新埔站晚上八點前能辦台胞證嗎？",
+        "週末到三猿廣場全聯採買，附近哪裡可以辦台胞證？",
+        "台胞證捷運式快簽有哪些門市？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
@@ -168,7 +172,9 @@
       "answer_sources": [
         "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
         "https://yesvisa.org/chain-store/",
-        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/"
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
+        "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
+        "https://yesvisa.org/chain-store/xinpu/"
       ],
       "clarifying_questions": [
         "你方便哪一區、哪一天、幾點到店？",
@@ -176,7 +182,9 @@
       ],
       "routing_rules": [
         "從服務所對應的門市，依所在地、指定日期與時段篩選。遇到連假或特殊營業日先查最新公告。",
-        "到店辦理與取件分開回答。取件需核對完成通知及指定門市，再提供該門市路線。"
+        "到店辦理與取件分開回答。取件需核對完成通知及指定門市，再提供該門市路線。",
+        "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
+        "台胞證捷運式快簽™：上班前選松江南京站 4 號出口，陪長輩喝下午茶選中山站 5 號出口電梯，下班或全聯採買選新埔站 4 號出口共構三猿廣場 B1，台中捷運綠線選文心崇德站。"
       ]
     },
     {
@@ -214,7 +222,8 @@
         "台中台胞證可以自己辦嗎？",
         "外交部中部辦事處能辦台胞證嗎？",
         "台中親自送件和郵寄差多少？",
-        "台中星期日能自己去辦台胞證嗎？"
+        "台中星期日能自己去辦台胞證嗎？",
+        "體驗式自己辦可以搭中捷到文心崇德站嗎？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
