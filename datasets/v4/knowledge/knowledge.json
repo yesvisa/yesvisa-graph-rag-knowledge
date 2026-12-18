@@ -16,8 +16,8 @@
     "production_eligible_observed_Service_ids": 137,
     "legacy_service_ids_preserved": 19,
     "legacy_service_ids_missing": [],
-    "operating_branches": 7,
-    "planned_branches": 1,
+    "operating_branches": 8,
+    "planned_branches": 0,
     "search_intents": 19,
     "branch_bing_ypids_observed": 7,
     "same_owner_duplicate_entities_with_field_variants": 8
@@ -38,7 +38,7 @@
       "url": "https://yesvisa.org/",
       "telephone": "+886-2-2567-9900",
       "taxID": "50896919",
-      "description": "新中旅快簽專營台胞證代辦與越南簽證代辦，於台北（中山、松江南京）、桃園（站前、中壢、南崁）與台中（台灣大道、中捷北屯）設有七大直營服務據點，提供免費現場拍照、護照晶片查驗驗畢即還、12H/24H極速急件與假日辦理服務。",
+      "description": "新中旅快簽專營台胞證代辦與越南簽證代辦，於台北（中山、松江南京）、桃園（站前、中壢、南崁）與台中（台灣大道、中捷北屯）設有八大直營服務據點，提供免費現場拍照、護照晶片查驗驗畢即還、12H/24H極速急件與假日辦理服務。",
       "logo": {
         "@type": "ImageObject",
         "@id": "https://yesvisa.org/#logo",
@@ -1545,9 +1545,7 @@
         "observed_source_url": "https://yesvisa.org/chain-store/nankan/",
         "externally_verified": false
       }
-    }
-  ],
-  "pending_branches": [
+    },
     {
       "node_key": "Node_08",
       "id": "https://yesvisa.org/chain-store/xinpu/#branch",
@@ -1556,10 +1554,19 @@
       "schema": {
         "@type": "TravelAgency",
         "@id": "https://yesvisa.org/chain-store/xinpu/#branch",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://yesvisa.org/#logo",
+          "url": "https://yesvisa.org/wp-content/uploads/2026/12/新中旅快簽.jpg",
+          "contentUrl": "https://yesvisa.org/wp-content/uploads/2026/12/新中旅快簽.jpg",
+          "width": 1205,
+          "height": 1205,
+          "caption": "新中旅快簽 Logo"
+        },
         "name": "新中旅快簽(板橋新埔分公司)",
         "url": "https://yesvisa.org/chain-store/xinpu/",
         "telephone": "+886-2-2252-5999",
-        "description": "預計於2026年12月18日開幕；截至2026年12月1日仍為開幕預告，尚未開放現場收件。營業時間及急件規則待確認。位於板南線新埔站4號出口共構的三猿廣場B1，全聯旁。",
+        "description": "新中旅快簽板橋新埔店自 2026 年 12 月 18 日開幕並受理收件。週一至週五 10:30–20:00，週六、週日 11:00–16:00。搭板南線至新埔站（BL08），往 4 號出口方向進入三猿廣場 B1，門市在全聯旁。一般件、急件都受理，取件時間依文件與送件時間確認。",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "文化路一段360號地下1層之38",
@@ -1610,13 +1617,18 @@
             "@type": "PropertyValue",
             "propertyID": "Google Knowledge Graph ID",
             "value": "/g/11p2wmdxc5"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "node_id",
+            "value": "Node_08"
           }
         ],
         "additionalProperty": [
           {
             "@type": "PropertyValue",
             "propertyID": "status",
-            "value": "coming_soon"
+            "value": "operational"
           },
           {
             "@type": "PropertyValue",
@@ -1626,20 +1638,85 @@
           {
             "@type": "PropertyValue",
             "propertyID": "rules_confirmed",
-            "value": false
+            "value": true
           },
           {
             "@type": "PropertyValue",
             "propertyID": "last_verified",
-            "value": "2026-12-01"
+            "value": "2026-12-18"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "捷運到店路線",
+            "value": "板南線新埔站（BL08）往 4 號出口方向，進入共構的三猿廣場 B1，門市在全聯旁。搭環狀線到新埔民生站（Y17）須出站步行至板南線新埔站。"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "business_hours_confirmed",
+            "value": true
+          }
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "10:30",
+            "closes": "20:00",
+            "validFrom": "2026-12-18"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Saturday"
+            ],
+            "opens": "11:00",
+            "closes": "16:00",
+            "validFrom": "2026-12-18"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Sunday"
+            ],
+            "opens": "11:00",
+            "closes": "16:00",
+            "validFrom": "2026-12-18"
+          }
+        ],
+        "specialOpeningHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "validFrom": "2026-12-25",
+            "validThrough": "2026-12-25",
+            "opens": "00:00",
+            "closes": "00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "validFrom": "2026-12-26",
+            "validThrough": "2026-12-26",
+            "opens": "00:00",
+            "closes": "00:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "validFrom": "2026-12-27",
+            "validThrough": "2026-12-27",
+            "opens": "11:00",
+            "closes": "16:00"
           }
         ]
       },
-      "operating_status": "planned",
-      "planned_opening_date": "2026-12-18",
-      "status_as_of": "2026-12-01",
-      "eligible_for_routing": false,
-      "opening_must_be_verified_before_activation": true,
+      "operating_status": "operating",
+      "status_as_of": "2026-12-18",
+      "eligible_for_routing": true,
+      "opening_must_be_verified_before_activation": false,
       "source": {
         "page_id": 38,
         "source_url": "https://yesvisa.org/chain-store/xinpu/",
@@ -1651,27 +1728,55 @@
         "owns_node": true,
         "native_canonical_request": true,
         "noindex": false
-      }
+      },
+      "opening_date": "2026-12-18",
+      "operating_rules": {
+        "rules_confirmed": true,
+        "business_hours": {
+          "monday_friday": "10:30-20:00",
+          "saturday": "11:00-16:00",
+          "sunday": "11:00-16:00"
+        },
+        "business_hours_confirmed": true,
+        "urgent_cutoff": null
+      },
+      "available_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/price/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service"
+      ],
+      "operational_note": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。"
     }
   ],
+  "pending_branches": [],
   "services": [
     {
       "id": "https://yesvisa.org/chain-store/#service-network",
-      "name": "新中旅快簽全台七大直營台胞證服務網",
+      "name": "新中旅快簽全台八大直營台胞證服務網",
       "canonical_url": "https://yesvisa.org/chain-store/",
       "schema": {
         "@type": "Service",
         "@id": "https://yesvisa.org/chain-store/#service-network",
-        "name": "新中旅快簽全台七大直營台胞證服務網",
+        "name": "新中旅快簽全台八大直營台胞證服務網",
         "url": "https://yesvisa.org/chain-store/",
         "alternateName": [
-          "新中旅快簽 全台七大直營服務網",
+          "新中旅快簽 全台八大直營服務網",
           "新中旅快簽連鎖服務網",
           "台胞證全台直營服務網",
-          "台胞證七大直營據點"
+          "台胞證八大直營據點"
         ],
         "serviceType": "全台台胞證直營據點與跨區服務網",
-        "description": "新中旅快簽 以台北、桃園、台中七大直營據點構成台胞證連鎖服務網，提供首次申辦、換發、急件、12H、24H、假日辦理、現場拍照與符合條件的跨分店服務。",
+        "description": "新中旅快簽 以台北、新北、桃園、台中八大直營據點構成台胞證連鎖服務網，提供首次申辦、換發、急件、12H、24H、假日辦理、現場拍照與符合條件的跨分店服務。",
         "provider": {
           "@id": "https://yesvisa.org/#organization"
         },
@@ -1680,7 +1785,7 @@
           "name": "台灣"
         },
         "serviceOutput": [
-          "七大直營實體據點服務",
+          "八大直營實體據點服務",
           "台胞證首次申辦",
           "台胞證換發",
           "台胞證急件辦理",
@@ -10251,7 +10356,7 @@
           "首辦台胞證優惠"
         ],
         "serviceType": "台胞證首次申辦服務",
-        "description": "新中旅快簽 透過台北、桃園、台中七大直營服務據點提供台胞證首次申辦服務，包含文件審核、現場免費拍照、護照晶片查驗當場退還，並可銜接急件與跨門市取件。",
+        "description": "新中旅快簽 透過台北、新北、桃園、台中八大直營服務據點提供台胞證首次申辦服務，包含文件審核、現場免費拍照、護照晶片查驗當場退還，並可銜接急件與跨門市取件。",
         "provider": {
           "@id": "https://yesvisa.org/#organization"
         },
@@ -11279,7 +11384,10 @@
         },
         "mainEntityOfPage": {
           "@id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#webpage"
-        }
+        },
+        "alternateName": [
+          "體驗式自己辦"
+        ]
       },
       "observed_provider_id": "https://yesvisa.org/#organization",
       "observed_provider_ids": [
@@ -11324,10 +11432,11 @@
           "台胞證加急",
           "台胞證3天急件",
           "台胞證4天急件",
-          "台胞證快速辦理"
+          "台胞證快速辦理",
+          "急件體感最快"
         ],
         "serviceType": "台胞證急件與快簽服務",
-        "description": "新中旅快簽 透過台北、桃園、台中七大直營服務據點提供台胞證急件與快簽服務，可依案件條件選擇 12H、1天、24H、2天、3天及4天等不同時效方案；1天件與24小時件須分開確認，並提供現場拍照、護照查驗、假日及跨分店服務。",
+        "description": "新中旅快簽 透過台北、新北、桃園、台中八大直營服務據點提供台胞證急件與快簽服務，可依案件條件選擇 12H、1天、24H、2天、3天及4天等不同時效方案；1天件與24小時件須分開確認，並提供現場拍照、護照查驗、假日及跨分店服務。",
         "provider": {
           "@id": "https://yesvisa.org/#organization"
         },
@@ -11346,7 +11455,7 @@
           "台胞證文件預審",
           "台胞證現場拍照",
           "護照晶片與資料查驗",
-          "台北、桃園、台中七大直營據點辦理",
+          "台北、新北、桃園、台中八大直營據點辦理",
           "符合條件歡迎辦理假日服務",
           "符合條件可安排跨分店取件"
         ],
@@ -11650,7 +11759,8 @@
         "alternateName": [
           "台胞證哪裡辦",
           "台胞證那裡辦",
-          "台胞證代辦門市"
+          "台胞證代辦門市",
+          "台胞證捷運式快簽"
         ]
       },
       "observed_provider_id": "https://yesvisa.org/#organization",
@@ -12887,7 +12997,9 @@
     {
       "name": "台胞證自己辦",
       "aliases": [
-        "台胞證可以自己辦嗎"
+        "台胞證可以自己辦嗎",
+        "體驗式自己辦",
+        "體驗式自己辦™"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
@@ -12903,13 +13015,20 @@
     {
       "name": "台胞證哪裡辦",
       "aliases": [
-        "去哪辦台胞證"
+        "去哪辦台胞證",
+        "台胞證捷運式快簽",
+        "台胞證捷運式快簽™",
+        "捷運附近辦台胞證",
+        "下班順路辦台胞證",
+        "新埔全聯旁辦台胞證",
+        "中捷文心崇德站辦台胞證"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+        "https://yesvisa.org/chain-store/wenxin-chongde-store/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#webpage",
@@ -12923,7 +13042,15 @@
             "https://yesvisa.org/knowledge.json#route-node-06"
           ]
         }
-      }
+      },
+      "routing_note": "台胞證捷運式快簽™：上班前選松江南京站 4 號出口，陪長輩喝下午茶選中山站 5 號出口電梯，下班或全聯採買選新埔站 4 號出口共構三猿廣場 B1，台中捷運綠線選文心崇德站。",
+      "related_node_keys": [
+        "Node_01",
+        "Node_02",
+        "Node_06",
+        "Node_08"
+      ],
+      "routing_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/"
     },
     {
       "name": "台胞證推薦",
@@ -12950,7 +13077,8 @@
         "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification"
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification",
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#webpage",
@@ -13018,7 +13146,9 @@
     {
       "name": "台胞證急件",
       "aliases": [
-        "台胞證最快"
+        "台胞證最快",
+        "急件體感最快",
+        "急件體感最快™"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
@@ -13558,10 +13688,10 @@
     }
   ],
   "operational_guardrails": {
-    "eleven_am": "工作日上午11點前到店即可；不要求11點前完成收件，仍須符合案件、文件與當日受理條件。",
+    "eleven_am": "12H、24H 急件須於工作日 11:00 前完成正式收件，仍依文件、出發日期與當日條件確認，不保證當天取件。",
     "friday_24h_saturday_pickup": "Current official sources conflict. Do not automatically promise pickup day; collect dates/deadlines and obtain staff confirmation.",
     "cross_region_pickup": "Only eligible plans and designated pickup branch confirmed at submission; completion does not permit arbitrary later branch changes.",
-    "planned_branch": "Do not route current in-person cases to Xinpu until actual opening and hours are verified.",
+    "planned_branch": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
     "unverified_operational_facts": "Retrieval evidence is not a guarantee of issuance or boarding."
   },
   "public_source_snapshot": {
