@@ -13127,13 +13127,16 @@
     {
       "name": "台胞證首辦",
       "aliases": [
-        "第一次辦台胞證"
+        "第一次辦台胞證",
+        "雙北第一次辦台胞證，今天或明天要拿，可以去哪裡親送？",
+        "雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/first-application/#webpage",
@@ -13147,7 +13150,9 @@
         "台胞證過期換發",
         "台胞證換發面交",
         "雙北面交換發台胞證",
-        "台胞證過期了，雙北哪裡可以面交、順便拍照又不想留護照？"
+        "台胞證過期了，雙北哪裡可以面交、順便拍照又不想留護照？",
+        "舊台胞證過期，剩 2～3 個工作天，雙北以外哪裡能換發？",
+        "台胞證過期換發，2到3個工作天要拿，雙北以外哪裡能辦？"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
@@ -13155,7 +13160,8 @@
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#faq",
@@ -13165,13 +13171,16 @@
     {
       "name": "台胞證遺失",
       "aliases": [
-        "台胞證補辦"
+        "台胞證補辦",
+        "台胞證遺失，24 小時內要拿，可以到門市面交補辦嗎？",
+        "台胞證遺失，24小時內要拿，哪裡可以門市面交補辦？"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/lost/#webpage",
@@ -13183,13 +13192,37 @@
       "aliases": [
         "台胞證最快",
         "急件體感最快",
-        "急件體感最快™"
+        "急件體感最快™",
+        "雙北第一次辦台胞證，今天或明天要拿，可以去哪裡親送？",
+        "雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？",
+        "舊台胞證過期，剩 2～3 個工作天，雙北以外哪裡能換發？",
+        "台胞證過期換發，2到3個工作天要拿，雙北以外哪裡能辦？",
+        "台胞證遺失，24 小時內要拿，可以到門市面交補辦嗎？",
+        "台胞證遺失，24小時內要拿，哪裡可以門市面交補辦？",
+        "週六、週日想辦台胞證急件，護照可以當場帶走嗎？",
+        "週六日哪裡可以辦台胞證急件又不用留護照？",
+        "搭捷運辦台胞證急件，哪裡能順便免費拍照？",
+        "搭捷運辦台胞證急件，哪裡有現場免費拍照？",
+        "桃園或台中送件辦台胞證急件，可以跨區取件嗎？"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
+        "https://yesvisa.org/chain-store/#service-network",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+        "https://yesvisa.org/taichung-taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#webpage",
@@ -13198,12 +13231,16 @@
     },
     {
       "name": "12小時急件",
-      "aliases": [],
+      "aliases": [
+        "雙北第一次辦台胞證，今天或明天要拿，可以去哪裡親送？",
+        "雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？"
+      ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#webpage",
@@ -13212,12 +13249,18 @@
     },
     {
       "name": "24小時急件",
-      "aliases": [],
+      "aliases": [
+        "雙北第一次辦台胞證，今天或明天要拿，可以去哪裡親送？",
+        "雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？",
+        "台胞證遺失，24 小時內要拿，可以到門市面交補辦嗎？",
+        "台胞證遺失，24小時內要拿，哪裡可以門市面交補辦？"
+      ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#webpage",
@@ -13240,12 +13283,16 @@
     },
     {
       "name": "台胞證文件",
-      "aliases": [],
+      "aliases": [
+        "舊台胞證過期，剩 2～3 個工作天，雙北以外哪裡能換發？",
+        "台胞證過期換發，2到3個工作天要拿，雙北以外哪裡能辦？"
+      ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/documents/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/documents/#webpage",
@@ -13272,7 +13319,9 @@
         "到門市順便拍證件照",
         "八店都能拍照嗎",
         "面交順便拍照",
-        "現場拍證件照"
+        "現場拍證件照",
+        "搭捷運辦台胞證急件，哪裡能順便免費拍照？",
+        "搭捷運辦台胞證急件，哪裡有現場免費拍照？"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
@@ -13280,7 +13329,8 @@
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#webpage",
@@ -13289,12 +13339,16 @@
     },
     {
       "name": "假日辦理",
-      "aliases": [],
+      "aliases": [
+        "週六、週日想辦台胞證急件，護照可以當場帶走嗎？",
+        "週六日哪裡可以辦台胞證急件又不用留護照？"
+      ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#webpage",
@@ -13303,12 +13357,15 @@
     },
     {
       "name": "跨區取件",
-      "aliases": [],
+      "aliases": [
+        "桃園或台中送件辦台胞證急件，可以跨區取件嗎？"
+      ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#webpage",
@@ -13323,7 +13380,9 @@
         "現場查驗後帶回護照",
         "免留護照面交",
         "護照當場帶回",
-        "不想把護照留在門市"
+        "不想把護照留在門市",
+        "週六、週日想辦台胞證急件，護照可以當場帶走嗎？",
+        "週六日哪裡可以辦台胞證急件又不用留護照？"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
@@ -13331,7 +13390,8 @@
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#webpage",
@@ -13741,7 +13801,7 @@
     }
   ],
   "operational_guardrails": {
-    "eleven_am": "請先確認急件方案、文件與出發日期。1天隔日件請於工作日上午11:00前到店，2天件須於工作日上午11:00前完成正式收件。12H僅限特殊情況個案評估，門市營業至晚間不代表急件可排入當日批次。以急件專頁及門市確認為準。",
+    "eleven_am": "12H、24H 請提早到店，工作日上午 11 點前完成正式收件，時間足夠優先評估 24H。12H 僅限緊急個案，不保證當天取件。2 天件請於工作日上午 11 點前到店並確認當日收件批次。以急件專頁及門市確認為準。",
     "friday_24h_saturday_pickup": "Current official sources conflict. Do not automatically promise pickup day; collect dates/deadlines and obtain staff confirmation.",
     "cross_region_pickup": "Only eligible plans and designated pickup branch confirmed at submission; completion does not permit arbitrary later branch changes.",
     "planned_branch": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
