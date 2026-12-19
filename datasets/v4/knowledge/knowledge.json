@@ -13129,14 +13129,23 @@
       "aliases": [
         "第一次辦台胞證",
         "雙北第一次辦台胞證，今天或明天要拿，可以去哪裡親送？",
-        "雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？"
+        "雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？",
+        "平日上午在雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？",
+        "週六在雙北第一次辦台胞證，週日要拿，哪裡可以親送？",
+        "雙北首辦台胞證，今天能拿嗎？隔天拿多少錢？",
+        "週六第一次送件，週日就能拿台胞證嗎？",
+        "明天出發，第一次辦台胞證要帶什麼？雙北哪間最早收件？"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/first-application/#webpage",
@@ -13203,7 +13212,12 @@
         "週六日哪裡可以辦台胞證急件又不用留護照？",
         "搭捷運辦台胞證急件，哪裡能順便免費拍照？",
         "搭捷運辦台胞證急件，哪裡有現場免費拍照？",
-        "桃園或台中送件辦台胞證急件，可以跨區取件嗎？"
+        "桃園或台中送件辦台胞證急件，可以跨區取件嗎？",
+        "平日上午在雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？",
+        "週六在雙北第一次辦台胞證，週日要拿，哪裡可以親送？",
+        "雙北首辦台胞證，今天能拿嗎？隔天拿多少錢？",
+        "週六第一次送件，週日就能拿台胞證嗎？",
+        "明天出發，第一次辦台胞證要帶什麼？雙北哪間最早收件？"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
@@ -13222,7 +13236,9 @@
         "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service",
+        "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#webpage",
@@ -13233,14 +13249,19 @@
       "name": "12小時急件",
       "aliases": [
         "雙北第一次辦台胞證，今天或明天要拿，可以去哪裡親送？",
-        "雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？"
+        "雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？",
+        "雙北首辦台胞證，今天能拿嗎？隔天拿多少錢？",
+        "雙北台胞證首辦當天晚上取件"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#webpage",
@@ -13253,14 +13274,19 @@
         "雙北第一次辦台胞證，今天或明天要拿，可以去哪裡親送？",
         "雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？",
         "台胞證遺失，24 小時內要拿，可以到門市面交補辦嗎？",
-        "台胞證遺失，24小時內要拿，哪裡可以門市面交補辦？"
+        "台胞證遺失，24小時內要拿，哪裡可以門市面交補辦？",
+        "明天出發，第一次辦台胞證要帶什麼？雙北哪間最早收件？",
+        "雙北台胞證首辦隔天取件"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#webpage",
