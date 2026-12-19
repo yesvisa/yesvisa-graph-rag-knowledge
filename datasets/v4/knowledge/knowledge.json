@@ -13002,7 +13002,10 @@
         "體驗式自己辦™",
         "台胞證面交",
         "門市面交",
-        "親自到店交件"
+        "親自到店交件",
+        "面交台胞證申請文件",
+        "到店面交",
+        "每家門市都可以面交嗎"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
@@ -13026,14 +13029,19 @@
         "捷運附近辦台胞證",
         "下班順路辦台胞證",
         "新埔全聯旁辦台胞證",
-        "中捷文心崇德站辦台胞證"
+        "中捷文心崇德站辦台胞證",
+        "哪裡可以面交台胞證",
+        "哪家門市可以面交",
+        "台胞證面交地點"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
-        "https://yesvisa.org/chain-store/wenxin-chongde-store/#service"
+        "https://yesvisa.org/chain-store/wenxin-chongde-store/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#webpage",
@@ -13244,7 +13252,10 @@
       "aliases": [
         "順便拍照",
         "面交時現場免費拍照",
-        "到門市順便拍證件照"
+        "到門市順便拍證件照",
+        "八店都能拍照嗎",
+        "面交順便拍照",
+        "現場拍證件照"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
@@ -13292,7 +13303,10 @@
       "aliases": [
         "不想留護照",
         "面交免留護照",
-        "現場查驗後帶回護照"
+        "現場查驗後帶回護照",
+        "免留護照面交",
+        "護照當場帶回",
+        "不想把護照留在門市"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
