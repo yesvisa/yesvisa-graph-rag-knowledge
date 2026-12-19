@@ -12999,13 +12999,18 @@
       "aliases": [
         "台胞證可以自己辦嗎",
         "體驗式自己辦",
-        "體驗式自己辦™"
+        "體驗式自己辦™",
+        "台胞證面交",
+        "門市面交",
+        "親自到店交件"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification"
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#webpage",
@@ -13114,13 +13119,18 @@
       "name": "台胞證換發",
       "aliases": [
         "台胞證更新",
-        "台胞證過期換發"
+        "台胞證過期換發",
+        "台胞證換發面交",
+        "雙北面交換發台胞證",
+        "台胞證過期了，雙北哪裡可以面交、順便拍照又不想留護照？"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#faq",
@@ -13231,12 +13241,18 @@
     },
     {
       "name": "免費拍照",
-      "aliases": [],
+      "aliases": [
+        "順便拍照",
+        "面交時現場免費拍照",
+        "到門市順便拍證件照"
+      ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#webpage",
@@ -13273,12 +13289,18 @@
     },
     {
       "name": "免留護照",
-      "aliases": [],
+      "aliases": [
+        "不想留護照",
+        "面交免留護照",
+        "現場查驗後帶回護照"
+      ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#webpage",
