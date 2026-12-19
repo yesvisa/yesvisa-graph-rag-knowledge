@@ -12981,13 +12981,30 @@
       "name": "台胞證申請",
       "aliases": [
         "台胞證代辦",
-        "如何辦台胞證"
+        "如何辦台胞證",
+        "台胞證申請流程",
+        "台胞證申請要帶什麼",
+        "台胞證申請費用與工作天數",
+        "台胞證申請哪裡辦",
+        "台胞證申請可以自己辦嗎",
+        "台胞證申請面交、免費拍照、免留護照",
+        "台胞證申請補件"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
-        "https://yesvisa.org/taiwan-compatriot-permit/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/price/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/#webpage",
