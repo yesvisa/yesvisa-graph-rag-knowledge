@@ -50,7 +50,9 @@
         "我舊證不見了，過期了還算遺失嗎？",
         "台胞證還有效，在台灣弄丟要報警嗎？",
         "台胞證過期了，雙北哪裡可以面交、順便拍照又不想留護照？",
-        "舊證快到期，想在台北門市面交，現場拍照後能拿回護照嗎？"
+        "舊證快到期，想在台北門市面交，現場拍照後能拿回護照嗎？",
+        "台胞證過期換發，桃園哪裡可以面交台胞證、順便拍照又不想留護照？",
+        "台胞證過期換發，台中哪裡可以面交台胞證、順便拍照又不想留護照？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
@@ -74,7 +76,14 @@
         "https://yesvisa.org/chain-store/songjiangnanjing/",
         "https://yesvisa.org/chain-store/xinpu/",
         "https://yesvisa.org/taipei-taiwan-compatriot-permit/renewal/expired/",
-        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/"
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
+        "https://yesvisa.org/chain-store/taoyuan/",
+        "https://yesvisa.org/chain-store/zhongli/",
+        "https://yesvisa.org/chain-store/nankan/",
+        "https://yesvisa.org/chain-store/taichung/",
+        "https://yesvisa.org/chain-store/wenxin-chongde-store/",
+        "https://yesvisa.org/chain-store/",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/"
       ],
       "clarifying_questions": [
         "舊證是否仍在有效期內？",
@@ -84,7 +93,8 @@
         "確認已過期而舊證找不到，先走換發頁。效期不明，先確認再報價。",
         "在台灣遺失仍有效的證件，依遺失頁指引到直營門市填專用遺失表。境外遺失先依所在地及返程需求處理。",
         "換發旅客說「面交」時，按親自到門市交件處理。若也想順便拍照、不想留護照，合併查詢換發、現場拍照與護照查驗服務。符合門市方案可免費拍照，仍須帶有效晶片護照正本，通常查驗後當場歸還，少數案件因補件或另行通知需留存。郵寄辦理仍須寄送護照正本。",
-        "雙北面交依出發站與到店時間比較中山、松江南京及板橋新埔，門市交件不等於到府收件或當場領取新證。"
+        "雙北面交依出發站與到店時間比較中山、松江南京及板橋新埔，門市交件不等於到府收件或當場領取新證。",
+        "全台八個直營據點都可面交台胞證申請文件，符合方案可現場免費拍照。有效晶片護照正本查驗後通常可當場帶回，少數案件因補件或另行通知需留存。依所在地、到店日期及時間選店。桃園比較桃園站前、中壢站前與南崁，台中比較台灣大道與文心崇德。門市可提供的服務與當日是否營業須分開確認。"
       ],
       "decision_routes": [
         {
@@ -371,6 +381,45 @@
         "https://yesvisa.org/chain-store/xinpu/",
         "https://yesvisa.org/taipei-taiwan-compatriot-permit/renewal/expired/",
         "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/"
+      ]
+    },
+    {
+      "query": "台胞證過期換發，桃園哪裡可以面交台胞證、順便拍照又不想留護照？",
+      "intent_refs": [
+        "tw_mtp_renewal_lost"
+      ],
+      "known": {
+        "city": "桃園",
+        "permit_valid": false
+      },
+      "next_question": "想從哪一區出發、哪天到店？",
+      "answer_sources": [
+        "https://yesvisa.org/chain-store/taoyuan/",
+        "https://yesvisa.org/chain-store/zhongli/",
+        "https://yesvisa.org/chain-store/nankan/",
+        "https://yesvisa.org/chain-store/",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/"
+      ]
+    },
+    {
+      "query": "台胞證過期換發，台中哪裡可以面交台胞證、順便拍照又不想留護照？",
+      "intent_refs": [
+        "tw_mtp_renewal_lost"
+      ],
+      "known": {
+        "city": "台中",
+        "permit_valid": false
+      },
+      "next_question": "想從哪一區出發、哪天到店？",
+      "answer_sources": [
+        "https://yesvisa.org/chain-store/taichung/",
+        "https://yesvisa.org/chain-store/wenxin-chongde-store/",
+        "https://yesvisa.org/chain-store/",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
         "https://yesvisa.org/taiwan-compatriot-permit/expired/"
       ]
     }
