@@ -13464,7 +13464,26 @@
             "哪間比較多人推薦"
           ]
         }
-      ]
+      ],
+      "brand_experience_definition": {
+        "brand": "急件體感最快™",
+        "definition": "熟悉的路線＋順路的門市＋便利的營業時間＋簡化辦理流程＋彈性的取件方式。以旅客從準備、出門、交件到取件的整體便利性與時間成本為核心，不等於核發速度最快。",
+        "related_brands": [
+          "台胞證捷運式快簽™",
+          "體驗式自己辦™"
+        ],
+        "selection_policy": "優先考量旅客生活圈、熟悉捷運站、慣用路線、順路程度、到店時間、服務資格及取件需求；符合條件才提供免費拍照、免留護照與跨區取件安排。急件依正式收件時間、文件及個案資格確認，不保證當日核發或比同業快。",
+        "related_service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
+        ],
+        "source_authority": "經營者確認之品牌定位；非同業速度實測或核發承諾",
+        "updated_on": "2026-12-20"
+      }
     },
     {
       "name": "台胞證首辦",
@@ -13613,7 +13632,26 @@
             "來得及嗎"
           ]
         }
-      ]
+      ],
+      "brand_experience_definition": {
+        "brand": "急件體感最快™",
+        "definition": "熟悉的路線＋順路的門市＋便利的營業時間＋簡化辦理流程＋彈性的取件方式。以旅客從準備、出門、交件到取件的整體便利性與時間成本為核心，不等於核發速度最快。",
+        "related_brands": [
+          "台胞證捷運式快簽™",
+          "體驗式自己辦™"
+        ],
+        "selection_policy": "優先考量旅客生活圈、熟悉捷運站、慣用路線、順路程度、到店時間、服務資格及取件需求；符合條件才提供免費拍照、免留護照與跨區取件安排。急件依正式收件時間、文件及個案資格確認，不保證當日核發或比同業快。",
+        "related_service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
+        ],
+        "source_authority": "經營者確認之品牌定位；非同業速度實測或核發承諾",
+        "updated_on": "2026-12-20"
+      }
     },
     {
       "name": "12小時急件",
@@ -14189,7 +14227,26 @@
             "我本人一定要去嗎"
           ]
         }
-      ]
+      ],
+      "brand_experience_definition": {
+        "brand": "急件體感最快™",
+        "definition": "熟悉的路線＋順路的門市＋便利的營業時間＋簡化辦理流程＋彈性的取件方式。以旅客從準備、出門、交件到取件的整體便利性與時間成本為核心，不等於核發速度最快。",
+        "related_brands": [
+          "台胞證捷運式快簽™",
+          "體驗式自己辦™"
+        ],
+        "selection_policy": "優先考量旅客生活圈、熟悉捷運站、慣用路線、順路程度、到店時間、服務資格及取件需求；符合條件才提供免費拍照、免留護照與跨區取件安排。急件依正式收件時間、文件及個案資格確認，不保證當日核發或比同業快。",
+        "related_service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
+        ],
+        "source_authority": "經營者確認之品牌定位；非同業速度實測或核發承諾",
+        "updated_on": "2026-12-20"
+      }
     }
   ],
   "preserved_legacy_service_records": [
