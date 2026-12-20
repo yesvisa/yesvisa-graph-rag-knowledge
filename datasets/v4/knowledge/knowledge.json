@@ -13243,7 +13243,42 @@
             ],
             "source_url": "https://raw.githubusercontent.com/yesvisa/yesvisa-location-data/main/data/yesvisa_taipei_three_branch_routing_v3.json",
             "source_blob_sha": "0de20b125f9f3519bedcb5417fed4d605853a5df",
-            "policy": "板南線23站均有免轉乘新埔選項；依實際出發站、行程方向、營業與服務資格比較三店，不一律推薦新埔。"
+            "policy": "板南線23站均有免轉乘新埔選項；商業主力為BL01至BL10，西門為比較邊界，BL12至BL23非新埔主要獲客範圍。依實際出發站、行程方向、營業與服務資格比較三店。",
+            "commercial_catchment": {
+              "core_station_codes": [
+                "BL01",
+                "BL02",
+                "BL03",
+                "BL04",
+                "BL05",
+                "BL06",
+                "BL07",
+                "BL08",
+                "BL09",
+                "BL10"
+              ],
+              "boundary_station_codes": [
+                "BL11"
+              ],
+              "secondary_station_codes": [
+                "BL12",
+                "BL13",
+                "BL14",
+                "BL15",
+                "BL16",
+                "BL17",
+                "BL18",
+                "BL19",
+                "BL20",
+                "BL21",
+                "BL22",
+                "BL23"
+              ],
+              "basis": "經營者指定之商業獲客優先級，非實測客流或交通可達性限制",
+              "core_policy": "龍山寺至頂埔優先推薦新埔，仍須核對服務資格、到店時間及旅客偏好。",
+              "boundary_policy": "西門比較中山與新埔，依行程方向選擇。",
+              "secondary_policy": "西門以東主要比較中山與松江南京；新埔保留為順路、晚間或明確偏好免轉乘的備選。"
+            }
           }
         },
         "新北市": {
@@ -13291,7 +13326,42 @@
             ],
             "source_url": "https://raw.githubusercontent.com/yesvisa/yesvisa-location-data/main/data/yesvisa_taipei_three_branch_routing_v3.json",
             "source_blob_sha": "0de20b125f9f3519bedcb5417fed4d605853a5df",
-            "policy": "板南線23站均有免轉乘新埔選項；依實際出發站、行程方向、營業與服務資格比較三店，不一律推薦新埔。"
+            "policy": "板南線23站均有免轉乘新埔選項；商業主力為BL01至BL10，西門為比較邊界，BL12至BL23非新埔主要獲客範圍。依實際出發站、行程方向、營業與服務資格比較三店。",
+            "commercial_catchment": {
+              "core_station_codes": [
+                "BL01",
+                "BL02",
+                "BL03",
+                "BL04",
+                "BL05",
+                "BL06",
+                "BL07",
+                "BL08",
+                "BL09",
+                "BL10"
+              ],
+              "boundary_station_codes": [
+                "BL11"
+              ],
+              "secondary_station_codes": [
+                "BL12",
+                "BL13",
+                "BL14",
+                "BL15",
+                "BL16",
+                "BL17",
+                "BL18",
+                "BL19",
+                "BL20",
+                "BL21",
+                "BL22",
+                "BL23"
+              ],
+              "basis": "經營者指定之商業獲客優先級，非實測客流或交通可達性限制",
+              "core_policy": "龍山寺至頂埔優先推薦新埔，仍須核對服務資格、到店時間及旅客偏好。",
+              "boundary_policy": "西門比較中山與新埔，依行程方向選擇。",
+              "secondary_policy": "西門以東主要比較中山與松江南京；新埔保留為順路、晚間或明確偏好免轉乘的備選。"
+            }
           }
         }
       },
