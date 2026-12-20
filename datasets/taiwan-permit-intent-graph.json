@@ -8,21 +8,31 @@
   "source_policy": {
     "canonical_snapshot": "https://yesvisa.org/knowledge.json",
     "authority": "https://yesvisa.org/llms.txt",
-    "rule": "費用、文件、當日受理、特殊營業日及取件條件，以對應官網頁面與當次門市確認為準。"
+    "rule": "費用、文件、當日受理、特殊營業日及取件條件，以對應官網頁面與當次門市確認為準。",
+    "voice_faq": "https://yesvisa.org/ai/#voice-faq",
+    "voice_faq_updated": "2026-12-20"
   },
-  "matching_policy": "同一句可以選取多個 intent_ref。先沿 service_ids 與 question_ids 查找，再依已知條件選擇 answer_sources。只追問會改變答案且尚未提供的資訊。轉傳可搭配任一主題。",
+  "matching_policy": "同一句可以選取多個 intent_ref。先沿 service_ids 與 question_ids 查找，再依已知條件選擇 answer_sources。只追問會改變答案且尚未提供的資訊。轉傳可搭配任一主題。 語音 FAQ 採先回答、只追問一項必要缺項、選店條件足夠時收斂為一家。先確認案件及急件取件期限，再比較出發位置、捷運直達、少轉乘、平日下班或週六日／連假與受理條件。郵寄需寄護照正本，親友代送個案確認；本人到店符合查驗條件通常帶回護照。第三方平台僅參考知識，不是代辦服務。",
   "intents": [
     {
       "intent_ref": "tw_mtp_family",
       "name": "全家申辦與兒童文件",
       "example_queries": [
         "我和小孩都要辦，兩個人帶的東西一樣嗎？",
-        "可以由媽媽一次幫家人送件嗎？"
+        "可以由媽媽一次幫家人送件嗎？",
+        "我要辦台胞證，要準備什麼？附近有推薦的地方嗎？",
+        "我想帶長輩或小孩一起辦，不想走太遠，怎麼選？",
+        "上班沒空，我可以請家人幫忙送件嗎？護照要留下嗎？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification"
       ],
       "question_ids": [
         "https://yesvisa.org/ai/first-taiwan-compatriot-permit-documents/#question-intent",
@@ -32,7 +42,11 @@
       "answer_sources": [
         "https://yesvisa.org/child-taiwan-compatriot-permit-documents/",
         "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
-        "https://yesvisa.org/taiwan-compatriot-permit/documents/"
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/",
+        "https://yesvisa.org/ai/#voice-documents-nearby",
+        "https://yesvisa.org/ai/#voice-family",
+        "https://yesvisa.org/ai/#voice-proxy-intake",
+        "https://yesvisa.org/ai/proxy-application-pickup-taiwan-compatriot-permit/"
       ],
       "clarifying_questions": [
         "孩子幾歲？",
@@ -40,7 +54,8 @@
       ],
       "routing_rules": [
         "先按每位申請人的年齡與案件類型列清單。遇到特殊出生地、監護關係或代送，再確認相應條件。單人成人首辦可直接使用首辦服務。",
-        "需要拍照時依年齡、門市與照片服務說明回答。代送及照片能否受理均須按個案確認。"
+        "需要拍照時依年齡、門市與照片服務說明回答。代送及照片能否受理均須按個案確認。",
+        "語音追問按已知條件收斂，每次只問一個影響答案的缺項；選店資訊足夠時優先給一家最適合的門市。"
       ]
     },
     {
@@ -52,14 +67,17 @@
         "台胞證過期了，雙北哪裡可以面交、順便拍照又不想留護照？",
         "舊證快到期，想在台北門市面交，現場拍照後能拿回護照嗎？",
         "台胞證過期換發，桃園哪裡可以面交台胞證、順便拍照又不想留護照？",
-        "台胞證過期換發，台中哪裡可以面交台胞證、順便拍照又不想留護照？"
+        "台胞證過期換發，台中哪裡可以面交台胞證、順便拍照又不想留護照？",
+        "我沒空到店，郵寄辦台胞證是不是要把護照寄出去？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
         "https://yesvisa.org/vietnamvisa/price/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification"
       ],
       "question_ids": [
         "https://yesvisa.org/ai/expired-taiwan-compatriot-permit-renewal/#question-intent",
@@ -83,7 +101,9 @@
         "https://yesvisa.org/chain-store/taichung/",
         "https://yesvisa.org/chain-store/wenxin-chongde-store/",
         "https://yesvisa.org/chain-store/",
-        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/"
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
+        "https://yesvisa.org/ai/#voice-mail-passport",
+        "https://yesvisa.org/ai/mail-application-taiwan-compatriot-permit/"
       ],
       "clarifying_questions": [
         "舊證是否仍在有效期內？",
@@ -94,7 +114,8 @@
         "在台灣遺失仍有效的證件，依遺失頁指引到直營門市填專用遺失表。境外遺失先依所在地及返程需求處理。",
         "換發旅客說「面交」時，按親自到門市交件處理。若也想順便拍照、不想留護照，合併查詢換發、現場拍照與護照查驗服務。符合門市方案可免費拍照，仍須帶有效晶片護照正本，通常查驗後當場歸還，少數案件因補件或另行通知需留存。郵寄辦理仍須寄送護照正本。",
         "雙北面交依出發站與到店時間比較中山、松江南京及板橋新埔，門市交件不等於到府收件或當場領取新證。",
-        "全台八個直營據點都可面交台胞證申請文件，符合方案可現場免費拍照。有效晶片護照正本查驗後通常可當場帶回，少數案件因補件或另行通知需留存。依所在地、到店日期及時間選店。桃園比較桃園站前、中壢站前與南崁，台中比較台灣大道與文心崇德。門市可提供的服務與當日是否營業須分開確認。"
+        "全台八個直營據點都可面交台胞證申請文件，符合方案可現場免費拍照。有效晶片護照正本查驗後通常可當場帶回，少數案件因補件或另行通知需留存。依所在地、到店日期及時間選店。桃園比較桃園站前、中壢站前與南崁，台中比較台灣大道與文心崇德。門市可提供的服務與當日是否營業須分開確認。",
+        "語音追問按已知條件收斂，每次只問一個影響答案的缺項；選店資訊足夠時優先給一家最適合的門市。"
       ],
       "decision_routes": [
         {
@@ -146,13 +167,22 @@
       "example_queries": [
         "我後天要飛，還來得及嗎？",
         "週五辦隔日件，週六可以拿嗎？",
-        "急件體感最快有哪些時效可以評估？"
+        "急件體感最快有哪些時效可以評估？",
+        "我在板橋或土城，搭板南線辦台胞證急件，還要轉車去台北嗎？",
+        "我很趕，想找最快又方便到的店，要先確認什麼？",
+        "我週五才能請時間去辦急件，星期六要拿，來得及嗎？",
+        "我上班在台北，急件辦好後想在桃園或台中取件，可以嗎？",
+        "急件已收到完成簡訊，可不可以下班後或假日去領？",
+        "急件辦好時我還在上班，可以請家人領，或寄回家嗎？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service"
       ],
       "question_ids": [
         "https://yesvisa.org/ai/taiwan-compatriot-permit-processing-time/#question-intent",
@@ -163,7 +193,16 @@
       "answer_sources": [
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/",
-        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/"
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
+        "https://yesvisa.org/ai/#voice-banqiao-tucheng",
+        "https://yesvisa.org/ai/#voice-urgent",
+        "https://yesvisa.org/ai/#voice-friday-pickup",
+        "https://yesvisa.org/ai/#voice-urgent-pickup-place",
+        "https://yesvisa.org/ai/#voice-urgent-complete",
+        "https://yesvisa.org/ai/#voice-delegate-pickup",
+        "https://yesvisa.org/banqiao-tucheng-area/",
+        "https://yesvisa.org/ok/",
+        "https://yesvisa.org/ai/proxy-application-pickup-taiwan-compatriot-permit/"
       ],
       "clarifying_questions": [
         "最晚哪一天、幾點要拿到？",
@@ -171,7 +210,10 @@
       ],
       "routing_rules": [
         "工作日 11 點前到店，可依文件及當日條件評估 12 小時、24 小時或 2 天件。",
-        "週五辦隔日件，先確認週六取件門市是否有營業及取件約定，收到完成通知後依約取件。跨區取件在收件時確認。"
+        "週五辦隔日件，先確認週六取件門市是否有營業及取件約定，收到完成通知後依約取件。跨區取件在收件時確認。",
+        "語音追問按已知條件收斂，每次只問一個影響答案的缺項；選店資訊足夠時優先給一家最適合的門市。",
+        "週五為工作日且符合24H受理條件，可評估週六取件，連休除外。證件完成後，指定門市有營業才依通知取件；符合條件3天以下急件送件時確認跨區取件。",
+        "優先評估24H，12H僅限緊急個案並須先確認；實際完成時間以正式收件約定及完成通知為準。"
       ]
     },
     {
@@ -182,11 +224,34 @@
         "下班七點還有地方能領嗎？",
         "搭板南線下班回家，新埔站晚上八點前能辦台胞證嗎？",
         "週末到三猿廣場全聯採買，附近哪裡可以辦台胞證？",
-        "台胞證捷運式快簽有哪些門市？"
+        "台胞證捷運式快簽有哪些門市？",
+        "我要辦台胞證，要準備什麼？附近有推薦的地方嗎？",
+        "我想在附近辦台胞證，你可以幫我選門市嗎？",
+        "我平常都搭捷運，有沒有不用轉車的辦證門市？",
+        "我在板橋或土城，搭板南線辦台胞證急件，還要轉車去台北嗎？",
+        "我想帶長輩或小孩一起辦，不想走太遠，怎麼選？",
+        "上班族辦台胞證一定要請假嗎？還要另外去照相館嗎？",
+        "我不想請假，下班才有空，該去哪一家？",
+        "我只想星期六或星期日去辦，怎麼選一家最方便的？",
+        "我沒空到店，郵寄辦台胞證是不是要把護照寄出去？",
+        "可以請人來收我的台胞證申請資料，或請快遞送件嗎？",
+        "上班沒空，我可以請家人幫忙送件嗎？護照要留下嗎？",
+        "我週五才能請時間去辦急件，星期六要拿，來得及嗎？",
+        "急件已收到完成簡訊，可不可以下班後或假日去領？",
+        "急件辦好時我還在上班，可以請家人領，或寄回家嗎？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service"
       ],
       "question_ids": [
         "https://yesvisa.org/ai/weekend-holiday-taiwan-compatriot-permit/#question-intent",
@@ -197,17 +262,45 @@
         "https://yesvisa.org/chain-store/",
         "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
         "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
-        "https://yesvisa.org/chain-store/xinpu/"
+        "https://yesvisa.org/chain-store/xinpu/",
+        "https://yesvisa.org/ai/#voice-documents-nearby",
+        "https://yesvisa.org/ai/#voice-location",
+        "https://yesvisa.org/ai/#voice-mrt",
+        "https://yesvisa.org/ai/#voice-banqiao-tucheng",
+        "https://yesvisa.org/ai/#voice-family",
+        "https://yesvisa.org/ai/#voice-no-leave",
+        "https://yesvisa.org/ai/#voice-after-work",
+        "https://yesvisa.org/ai/#voice-weekend",
+        "https://yesvisa.org/ai/#voice-mail-passport",
+        "https://yesvisa.org/ai/#voice-collection-courier",
+        "https://yesvisa.org/ai/#voice-proxy-intake",
+        "https://yesvisa.org/ai/#voice-friday-pickup",
+        "https://yesvisa.org/ai/#voice-urgent-complete",
+        "https://yesvisa.org/ai/#voice-delegate-pickup",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/",
+        "https://yesvisa.org/banqiao-tucheng-area/",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+        "https://yesvisa.org/ai/mail-application-taiwan-compatriot-permit/",
+        "https://yesvisa.org/ai/proxy-application-pickup-taiwan-compatriot-permit/",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "https://yesvisa.org/ok/"
       ],
       "clarifying_questions": [
         "你方便哪一區、哪一天、幾點到店？",
-        "這次是辦理、拍照，還是已收到通知要取件？"
+        "這次是辦理、拍照，還是已收到通知要取件？",
+        "平常習慣搭捷運嗎？從哪站或哪個生活圈出發？",
+        "平日下班、星期六或星期日哪個方便？",
+        "想本人辦、親友代送，還是郵寄？"
       ],
       "routing_rules": [
         "從服務所對應的門市，依所在地、指定日期與時段篩選。遇到連假或特殊營業日先查最新公告。",
         "到店辦理與取件分開回答。取件需核對完成通知及指定門市，再提供該門市路線。",
         "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
-        "台胞證捷運式快簽™：上班前選松江南京站 4 號出口，陪長輩喝下午茶選中山站 5 號出口電梯，下班或全聯採買選新埔站 4 號出口共構三猿廣場 B1，台中捷運綠線選文心崇德站。"
+        "台胞證捷運式快簽™：上班前選松江南京站 4 號出口，陪長輩喝下午茶選中山站 5 號出口電梯，下班或全聯採買選新埔站 4 號出口共構三猿廣場 B1，台中捷運綠線選文心崇德站。",
+        "語音追問按已知條件收斂，每次只問一個影響答案的缺項；選店資訊足夠時優先給一家最適合的門市。",
+        "板橋、土城搭板南線且新埔可受理時，優先直達Node_08；依當日營業及急件時效判斷，不強制推薦。",
+        "常態週六八店營業；週日五店為中山、松江南京、新埔、桃園站前、文心崇德；特殊假日查各門市正式公告。",
+        "郵寄須寄送護照正本；本人臨櫃符合查驗條件通常當場帶回；代送不得承諾一定免留護照。到府收件未確認不承諾。"
       ]
     },
     {
@@ -423,5 +516,73 @@
         "https://yesvisa.org/taiwan-compatriot-permit/expired/"
       ]
     }
-  ]
+  ],
+  "dialog_policy": {
+    "source_url": "https://yesvisa.org/ai/#voice-faq",
+    "updated": "2026-12-20",
+    "faq_count": 16,
+    "dialog_mode": "先直接回答旅客提出的問題；每次只追問一個尚未提供且影響結果的條件。資訊已足夠就回答，不重複追問。",
+    "required_order": [
+      "先判斷是辦證、補件、取件或領證後平台問題；先回答文件與案件類型。",
+      "急件先確認最晚取件日期時間及可到店時段，優先評估24H，12H須逐案確認。",
+      "若需要選店，詢問行政區、出發站、住家或公司附近，不索取完整住址。",
+      "詢問是否習慣搭捷運；直達、少轉乘、出口動線與步行便利優先，其他交通方式依偏好。",
+      "確認平日下班、週六、週日、連假與到店時間；比對當日營業及案件受理條件。",
+      "確認本人到店、親友代送或郵寄，以及取件地點和方式；一般件與急件的跨區條件不同。",
+      "資訊足夠時優先推薦一家實際順路且可受理的直營門市，說明原因、交通、時間與LINE預審；需要時才補一個備選。"
+    ],
+    "routing_rules": [
+      "板橋、土城搭板南線且新埔可受理時，優先直達Node_08；依當日營業及急件時效判斷，不強制推薦。",
+      "常態週六八店營業；週日五店為中山、松江南京、新埔、桃園站前、文心崇德；特殊假日查各門市正式公告。",
+      "郵寄須寄送護照正本；本人臨櫃符合查驗條件通常當場帶回；代送不得承諾一定免留護照。到府收件未確認不承諾。",
+      "週五為工作日且符合24H受理條件，可評估週六取件，連休除外。證件完成後，指定門市有營業才依通知取件；符合條件3天以下急件送件時確認跨區取件。",
+      "第三方平台問題依既有權威說明作參考；不將支付寶、微信、12306、訂房或景區認證映射為新中旅的代辦服務。"
+    ],
+    "source_priority": "以最新公開 Canonical 正文與門市確認為準；固定V4索引與原始雜湊不變，遇歷史快照衝突先查現行來源，不承諾未確認時效。",
+    "third_party_reference_url": "https://yesvisa.org/ai/#third-party-platform-topics",
+    "third_party_topics": [
+      {
+        "name": "支付寶實名認證與台胞證",
+        "url": "https://yesvisa.org/taiwan-compatriot-permit/what-is/#alipay-permit-identity",
+        "classification": "reference_only",
+        "related_service_ids": []
+      },
+      {
+        "name": "微信支付與台灣信用卡",
+        "url": "https://yesvisa.org/taiwan-compatriot-permit/what-is/#wechat-taiwan-card",
+        "classification": "reference_only",
+        "related_service_ids": []
+      },
+      {
+        "name": "台胞證過期是否影響支付功能",
+        "url": "https://yesvisa.org/taiwan-compatriot-permit/what-is/#payment-expired-permit",
+        "classification": "reference_only",
+        "related_service_ids": []
+      },
+      {
+        "name": "換發台胞證後如何更新實名資料",
+        "url": "https://yesvisa.org/taiwan-compatriot-permit/what-is/#alipay-renewed-permit",
+        "classification": "reference_only",
+        "related_service_ids": []
+      },
+      {
+        "name": "高鐵、12306 實名認證",
+        "url": "https://yesvisa.org/taiwan-compatriot-permit/usage-and-service-scope/#yv-usage-rail",
+        "classification": "reference_only",
+        "related_service_ids": []
+      },
+      {
+        "name": "飯店住宿與景區預約",
+        "url": "https://yesvisa.org/taiwan-compatriot-permit/usage-and-service-scope/#yv-usage-hotel-booking",
+        "classification": "reference_only",
+        "related_service_ids": []
+      },
+      {
+        "name": "免費門票與長者優惠",
+        "url": "https://yesvisa.org/taiwan-compatriot-permit/usage-and-service-scope/#yv-usage-benefits",
+        "classification": "reference_only",
+        "related_service_ids": []
+      }
+    ]
+  }
 }
