@@ -15,6 +15,7 @@ from ai_gateway import query_public, API_VERSION
 from service_tools import find_branches, lookup_service, assess_urgent, lookup_photos
 from gemini_service_agent import gemini_service_query
 from rag_v4_space import rag_v4_search, rag_v4_status, rag_v4_ui
+from voice_tab import add_voice_tab
 
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -538,7 +539,7 @@ with gr.Blocks(title="新中旅快簽官方 RAG") as demo:
     gr.api(rag_v4_status, api_name="rag_v4_status", queue=False)
     gr.Markdown(
         "# 新中旅快簽官方 RAG\n"
-        "依 新中旅快簽 官網公開資料回答台胞證、越南簽證與七間直營門市問題。"
+        "依新中旅快簽官網公開資料回答台胞證、越南簽證與8個直營據點問題；實際受理仍以當日門市確認為準。"
     )
     with gr.Tab("官網正文查詢"):
         gr.Markdown("### 查詢官網服務說明\n輸入您的問題，查看相關官網段落及來源。費用、急件安排與個案受理條件請由門市確認。")
@@ -547,6 +548,7 @@ with gr.Blocks(title="新中旅快簽官方 RAG") as demo:
         rag_v4_output = gr.Markdown()
         for event in (rag_v4_button.click, rag_v4_question.submit):
             event(rag_v4_ui, rag_v4_question, rag_v4_output, api_visibility="private", concurrency_limit=1, concurrency_id="rag_v4_search")
+    add_voice_tab(query_yesvisa)
     with gr.Tab("台胞證20組查詢入口"):
         gr.Markdown("### 先說需求，再一起確認地點與文件\n可查急件、首辦、過期、照片及各地門市；也能組合提問，例如「桃園八德、沒有照片，要辦急件」。")
         entry_context = gr.State(value="", time_to_live=1800)
