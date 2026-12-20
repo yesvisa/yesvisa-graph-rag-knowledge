@@ -13314,6 +13314,109 @@
               ]
             },
             "policy": "紅線、綠線優先沿熟悉路線比較；橘線、板南線亦尊重旅客慣用動線。綠線依出發站、方向及到店時間比較中山與松江南京。已知旅客生活圈與行程優先，不強制指定門市，不宣稱所有支線皆免轉乘。"
+          },
+          "district_catchment": {
+            "coverage_count": 12,
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+            "policy": "行政區名稱為檢索詞，非新增實體ID。候選為生活圈初始排序，不代表最近、直達或保證受理；熟悉車站、慣用路線、實際行程、服務資格及營業時間優先。",
+            "districts": [
+              {
+                "name": "中山區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "中正區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                  "https://yesvisa.org/chain-store/xinpu/#branch"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "大同區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "松山區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "大安區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "信義區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "萬華區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/xinpu/#branch",
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "士林區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "北投區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "內湖區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "南港區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/xinpu/#branch"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "文山區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              }
+            ]
           }
         },
         "新北市": {
@@ -13418,6 +13521,239 @@
               ]
             },
             "policy": "紅線、綠線優先沿熟悉路線比較；橘線、板南線亦尊重旅客慣用動線。綠線依出發站、方向及到店時間比較中山與松江南京。已知旅客生活圈與行程優先，不強制指定門市，不宣稱所有支線皆免轉乘。"
+          },
+          "district_catchment": {
+            "coverage_count": 29,
+            "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/",
+            "policy": "行政區名稱為檢索詞，非新增實體ID。候選為生活圈初始排序，不代表最近、直達或保證受理；熟悉車站、慣用路線、實際行程、服務資格及營業時間優先。",
+            "districts": [
+              {
+                "name": "板橋區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/xinpu/#branch"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "土城區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/xinpu/#branch"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "三重區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "蘆洲區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "新莊區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                  "https://yesvisa.org/chain-store/xinpu/#branch"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "中和區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                  "https://yesvisa.org/chain-store/xinpu/#branch"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "永和區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "新店區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "淡水區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "汐止區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                  "https://yesvisa.org/chain-store/xinpu/#branch"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "樹林區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/xinpu/#branch",
+                  "https://yesvisa.org/chain-store/taoyuan/#node-03"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "鶯歌區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/xinpu/#branch",
+                  "https://yesvisa.org/chain-store/taoyuan/#node-03"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "泰山區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/xinpu/#branch",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "五股區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/xinpu/#branch",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "林口區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/nankan/#node-07",
+                  "https://yesvisa.org/chain-store/taoyuan/#node-03"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "三峽區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/xinpu/#branch",
+                  "https://yesvisa.org/chain-store/taoyuan/#node-03"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "瑞芳區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "平溪區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "雙溪區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "貢寮區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "金山區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "萬里區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "烏來區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "深坑區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "石碇區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "坪林區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "三芝區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "石門區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              },
+              {
+                "name": "八里區",
+                "candidate_branch_ids": [
+                  "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                  "https://yesvisa.org/chain-store/xinpu/#branch",
+                  "https://yesvisa.org/chain-store/taoyuan/#node-03"
+                ],
+                "verification_scope": "經營策略與既有門市ID；逐站路線及個別頁面Schema另行核對"
+              }
+            ]
           }
         }
       },
