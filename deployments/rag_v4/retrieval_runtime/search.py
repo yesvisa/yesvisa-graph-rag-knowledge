@@ -240,7 +240,9 @@ class RetrievalEngine:
         self.url_rows = defaultdict(list)
         for i, row in enumerate(self.rows):
             self.url_rows[canonical_url(row["source_url"])].append(i)
-        self.xinpu_planned = any(self.planned(row) and "/chain-store/xinpu/" in row.get("source_url", "") for row in self.rows)
+        # Only current canonical Chinese owner rows can resolve the historical hold.
+        xinpu_rows = [row for row in self.rows if canonical_url(row.get("source_url", "")) == "https://yesvisa.org/chain-store/xinpu/"]
+        self.xinpu_planned = not any(row.get("operating_status") == "operating" and not self.planned(row) for row in xinpu_rows)
         self.lock = threading.RLock()
 
     @staticmethod
@@ -326,6 +328,10 @@ class RetrievalEngine:
         if self.xinpu_planned and "新埔" in query and not opening_question:
             human_required = True
             review_reason = "named_branch_not_operating"
+        elif "新埔" in query and re.search(r"今天|今日|現在|明天|當天", query) and not opening_question:
+            # Posted operating status is not live capacity or holiday availability.
+            human_required = True
+            review_reason = "current_branch_availability_requires_confirmation"
         allowed = {
             i for i, row in enumerate(self.rows)
             if include_reference or (row.get("answer_eligible") is True and (not self.planned(row) or opening_question))
