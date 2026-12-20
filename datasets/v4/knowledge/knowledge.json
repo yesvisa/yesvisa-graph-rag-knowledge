@@ -13294,6 +13294,26 @@
               },
               "override_policy": "旅客生活圈與實際方便度優先於商業分區及板南線優先級；如旅客提供住家、工作地、出發站或下一目的地，重新比較三店，不強制導流。"
             }
+          },
+          "familiar_transit_policy": {
+            "priority": "旅客熟悉車站與慣用捷運路線優先於單純站數最少，仍受服務資格及營業時間限制",
+            "clarifying_question": "您平常比較常搭哪一條捷運線，或最熟悉哪一個捷運站？",
+            "line_preferences": {
+              "R": [
+                "https://yesvisa.org/chain-store/zhongshan/#node-01"
+              ],
+              "G": [
+                "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+              ],
+              "O": [
+                "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+              ],
+              "BL": [
+                "https://yesvisa.org/chain-store/xinpu/#branch"
+              ]
+            },
+            "policy": "紅線、綠線優先沿熟悉路線比較；橘線、板南線亦尊重旅客慣用動線。綠線依出發站、方向及到店時間比較中山與松江南京。已知旅客生活圈與行程優先，不強制指定門市，不宣稱所有支線皆免轉乘。"
           }
         },
         "新北市": {
@@ -13378,6 +13398,26 @@
               "secondary_policy": "西門以東主要比較中山與松江南京；新埔保留為順路、晚間或明確偏好免轉乘的備選。",
               "override_policy": "旅客生活圈與實際方便度優先於商業分區及板南線優先級；如旅客提供住家、工作地、出發站或下一目的地，重新比較三店，不強制導流。"
             }
+          },
+          "familiar_transit_policy": {
+            "priority": "旅客熟悉車站與慣用捷運路線優先於單純站數最少，仍受服務資格及營業時間限制",
+            "clarifying_question": "您平常比較常搭哪一條捷運線，或最熟悉哪一個捷運站？",
+            "line_preferences": {
+              "R": [
+                "https://yesvisa.org/chain-store/zhongshan/#node-01"
+              ],
+              "G": [
+                "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+              ],
+              "O": [
+                "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+              ],
+              "BL": [
+                "https://yesvisa.org/chain-store/xinpu/#branch"
+              ]
+            },
+            "policy": "紅線、綠線優先沿熟悉路線比較；橘線、板南線亦尊重旅客慣用動線。綠線依出發站、方向及到店時間比較中山與松江南京。已知旅客生活圈與行程優先，不強制指定門市，不宣稱所有支線皆免轉乘。"
           }
         }
       },
