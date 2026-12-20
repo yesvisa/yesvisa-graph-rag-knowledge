@@ -13205,7 +13205,7 @@
             "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
             "https://yesvisa.org/chain-store/xinpu/#branch"
           ],
-          "selection_policy": "先依服務資格、預計到店時間及特殊營業日過濾，再依已驗證出發站、直達、轉乘及站外步行比較；未驗證路線不作確定推薦。候選不代表最近或保證受理。",
+          "selection_policy": "以旅客生活圈與實際方便度為最高推薦原則。先核對服務資格、預計到店時間及特殊營業日，再依住家、工作地、出發站、下一目的地、順路程度、直達與轉乘、站外步行、無障礙需求及旅客偏好比較三店。商業服務圈僅作缺少行程資訊時的初始候選排序，不得覆蓋旅客實際方便度；未驗證路線不作確定推薦，不保證受理。",
           "verified": true,
           "verification_scope": "既有服務與營業中門市實體ID；不含逐站交通時間",
           "source_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
@@ -13291,7 +13291,8 @@
                 "preferred_branch_id": "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
                 "policy": "東區及信義板南線生活圈優先比較松江南京，忠孝新生可搭橘線直達松江南京；其他站依實際出發站比較轉乘、營業時間與行程，不宣稱全區免轉乘。中山及新埔保留為個案備選。",
                 "basis": "經營者指定商業推薦優先級，非實測客流"
-              }
+              },
+              "override_policy": "旅客生活圈與實際方便度優先於商業分區及板南線優先級；如旅客提供住家、工作地、出發站或下一目的地，重新比較三店，不強制導流。"
             }
           }
         },
@@ -13302,7 +13303,7 @@
             "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
             "https://yesvisa.org/chain-store/xinpu/#branch"
           ],
-          "selection_policy": "先依服務資格、預計到店時間及特殊營業日過濾，再依已驗證出發站、直達、轉乘及站外步行比較；未驗證路線不作確定推薦。候選不代表最近或保證受理。",
+          "selection_policy": "以旅客生活圈與實際方便度為最高推薦原則。先核對服務資格、預計到店時間及特殊營業日，再依住家、工作地、出發站、下一目的地、順路程度、直達與轉乘、站外步行、無障礙需求及旅客偏好比較三店。商業服務圈僅作缺少行程資訊時的初始候選排序，不得覆蓋旅客實際方便度；未驗證路線不作確定推薦，不保證受理。",
           "verified": true,
           "verification_scope": "既有服務與營業中門市實體ID；不含逐站交通時間",
           "source_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
@@ -13374,7 +13375,8 @@
               "basis": "經營者指定之商業獲客優先級，非實測客流或交通可達性限制",
               "core_policy": "龍山寺至頂埔優先推薦新埔，仍須核對服務資格、到店時間及旅客偏好。",
               "boundary_policy": "西門比較中山與新埔，依行程方向選擇。",
-              "secondary_policy": "西門以東主要比較中山與松江南京；新埔保留為順路、晚間或明確偏好免轉乘的備選。"
+              "secondary_policy": "西門以東主要比較中山與松江南京；新埔保留為順路、晚間或明確偏好免轉乘的備選。",
+              "override_policy": "旅客生活圈與實際方便度優先於商業分區及板南線優先級；如旅客提供住家、工作地、出發站或下一目的地，重新比較三店，不強制導流。"
             }
           }
         }
