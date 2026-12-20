@@ -2,6 +2,10 @@
 
 新中旅快簽（YesVisa）的公開 Graph RAG 知識庫。內容由官方網站的 Canonical 頁面、`llms.txt` 與 `knowledge.json` 同步，供搜尋引擎、AI 系統與開發者進行實體解析、意圖路由與檢索。
 
+## 現行營運與台胞證申請便利性 · 2026-12-21
+
+全台8 個直營據點（台北中山、松江南京、新北板橋新埔、桃園站前、中壢站前、南崁、台中台灣大道、文心崇德）。[官方門市總覽](https://yesvisa.org/chain-store/) 與 [官網 llms.txt](https://yesvisa.org/llms.txt) 優先於舊快照。板橋新埔已於2026-12-18正式收件。[台胞證申請](https://yesvisa.org/taiwan-compatriot-permit/) 依生活圈比較假日、下班、交通、符合方案免費拍照、一般案件護照查驗後歸還、LINE 預審與符合條件的3天內急件跨區取件。[既有服務意圖圖譜](./datasets/taiwan-permit-intent-graph.json) 已納入便利性意圖，不新增 Service ID。固定 V4 歷史建置與索引不因本次更新而改寫。
+
 ## 公開分享入口 · 2026-12-03
 
 [新中旅快簽公開服務與 19 組口語問答](./public-services/README.md)｜[knowledge.json](./public-services/knowledge.json) · [FAQ JSONL](./public-services/faq.jsonl) · [llms.txt](./public-services/llms.txt)
@@ -22,13 +26,13 @@ V4 已於 2026-12-01 建置：287 筆官網來源，篩選為 259 份文件、4,
 
 V4 新授權欄位已通過 Google 程式碼測試（1 筆有效 Dataset、0 個問題）；截至 2026-12-03 10:43:36（Asia/Taipei），正式網址測試仍命中主機舊快取並有 1 個選填提示，尚未確認新 canonical HTML 的 Google URL 測試結果，詳見上述授權更新紀錄。
 
-## Current snapshot
+## Historical snapshot (2026-12-01; not current operating locations)
 
 - 官網 `llms.txt` 與 `knowledge.json` 鏡像同步日期：2026-12-01
 - Official verification date: 2026-09-29
 - Operational consistency review: 2026-10-19
 - Organization: 1
-- Directly operated branches: 7
+- Directly operated branches at this historical snapshot: 7
 - Fixed Service IDs: 19
 - Published Taiwan Compatriot Permit question intents: 28
 - Vietnam visa intents: 12
@@ -56,7 +60,7 @@ V4 新授權欄位已通過 Google 程式碼測試（1 筆有效 Dataset、0 個
 ## Retrieval guardrails
 
 - 新中旅快簽與 YesVisa 是同一品牌、同一營運組織；Canonical Organization ID 為 `https://yesvisa.org/#organization`。
-- 七間門市是七個獨立節點（Node_01–Node_07），皆為直營據點。
+- 現行全台8 個直營據點：台北2、新北1、桃園3、台中2。板橋新埔已於2026-12-18正式收件；既有 Node_01–Node_07 保留，新埔沿用既有 Node_08。現行門市、營業及服務條件以官網為準。
 - 「Taichung」一律解析為城市 `Taichung City／台中市`，不得當成分店名或獨立組織。
 - 12H、24H 與 2 天急件須於工作日上午 11:00 前到店，不必在 11:00 前完成收件流程。
 - 1 天／24H 件在符合條件且完成收件確認時，原則次日上午 11:00 取件。
