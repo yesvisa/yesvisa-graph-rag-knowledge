@@ -75,6 +75,37 @@ def source_sections(text):
         yield list(headings), "\n".join(lines)
 
 
+
+def current_xinpu_operating(knowledge, row, canonical, text):
+    """Only verified canonical Chinese owner evidence can remove the historical hold."""
+    if normurl(canonical) != "https://yesvisa.org/chain-store/xinpu/":
+        return False
+    if not isinstance(knowledge, dict):
+        return False
+    if knowledge.get("organization", {}).get("id") != ORG:
+        return False
+    branch = [x for x in knowledge.get("branches", [])
+              if x.get("node_key") == "Node_08" and
+              x.get("id") == "https://yesvisa.org/chain-store/xinpu/#branch"]
+    if (len(branch) != 1 or branch[0].get("status") not in {"operational", "operating"}
+            or branch[0].get("eligible_for_current_service_recommendations") is not True
+            or knowledge.get("branch_directory_status", {}).get("operating_count") != 8):
+        return False
+    owner = [n for n in walk_nodes(row.get("jsonld", []))
+             if n.get("@id") == branch[0]["id"] and
+             "TravelAgency" in ([n.get("@type")] if isinstance(n.get("@type"), str) else n.get("@type", []))]
+    if len(owner) != 1:
+        return False
+    props = {x.get("propertyID"): x.get("value")
+             for x in owner[0].get("additionalProperty", []) if isinstance(x, dict)}
+    return bool(
+        props.get("status") in {"operational", "operating"}
+        and props.get("opening_date") == branch[0].get("opening_date") == "2026-12-18"
+        and row.get("http_status") == 200 and row.get("complete") and row.get("body_extracted")
+        and ("正式收件" in text or "開幕並受理收件" in text or "正式開幕" in text)
+    )
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--source-dir", type=Path, required=True)
@@ -82,6 +113,7 @@ def main():
     ap.add_argument("--tokenizer", required=True)
     ap.add_argument("--output", type=Path, required=True)
     ap.add_argument("--conflicts", type=Path)
+    ap.add_argument("--current-knowledge", type=Path, help="Fresh official knowledge.json captured with the same source build; absent means retain conservative historical hold.")
     ap.add_argument("--max-tokens", type=int, default=480)
     ap.add_argument("--overlap-tokens", type=int, default=48)
     args = ap.parse_args()
@@ -94,6 +126,7 @@ def main():
     rows.sort(key=lambda p: (p["id"] in post_ids, p.get("source_url", "")))
     fetched = dt.datetime.now(dt.timezone.utc).isoformat()
     conflicts = json.loads(args.conflicts.read_text()) if args.conflicts and args.conflicts.exists() else {}
+    current_knowledge = json.loads(args.current_knowledge.read_text()) if args.current_knowledge else None
 
     @lru_cache(maxsize=8192)
     def count(s):
@@ -175,6 +208,9 @@ def main():
         path = urlsplit(canonical).path
         is_post = row["id"] in post_ids
         planned = path in {"/chain-store/xinpu/", "/en/chain-store/xinpu/", "/2026new-node-new-taipei/"}
+        verified_xinpu = current_xinpu_operating(current_knowledge, row, canonical, text)
+        if verified_xinpu:
+            planned = False
         # Articles are retained for research, but never default customer-answer evidence.
         eligible = not is_post and path not in REFERENCE_PATHS and not planned
         title = html.unescape(row.get("page_title") or row.get("title", {}).get("rendered", ""))
@@ -196,6 +232,7 @@ def main():
             "source_method":row.get("source_method"), "body_complete":True,
             "answer_eligible":eligible, "eligible_for_routing":not planned,
             "lifecycle_status":"planned" if planned else "published",
+            "operating_status":"operating" if verified_xinpu else ("planned" if planned else "not_applicable"),
             "fact_verification":"source_observed_not_independently_verified",
             "retrieval_priority":priority, "text":text,
         }
