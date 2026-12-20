@@ -13197,6 +13197,30 @@
             "https://yesvisa.org/knowledge.json#route-node-05",
             "https://yesvisa.org/knowledge.json#route-node-06"
           ]
+        },
+        "台北市": {
+          "city_service_id": "https://yesvisa.org/taipei-taiwan-compatriot-permit/#service",
+          "candidate_branch_ids": [
+            "https://yesvisa.org/chain-store/zhongshan/#node-01",
+            "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+            "https://yesvisa.org/chain-store/xinpu/#branch"
+          ],
+          "selection_policy": "先依服務資格、預計到店時間及特殊營業日過濾，再依已驗證出發站、直達、轉乘及站外步行比較；未驗證路線不作確定推薦。候選不代表最近或保證受理。",
+          "verified": true,
+          "verification_scope": "既有服務與營業中門市實體ID；不含逐站交通時間",
+          "source_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/"
+        },
+        "新北市": {
+          "city_service_id": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+          "candidate_branch_ids": [
+            "https://yesvisa.org/chain-store/zhongshan/#node-01",
+            "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+            "https://yesvisa.org/chain-store/xinpu/#branch"
+          ],
+          "selection_policy": "先依服務資格、預計到店時間及特殊營業日過濾，再依已驗證出發站、直達、轉乘及站外步行比較；未驗證路線不作確定推薦。候選不代表最近或保證受理。",
+          "verified": true,
+          "verification_scope": "既有服務與營業中門市實體ID；不含逐站交通時間",
+          "source_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/"
         }
       },
       "voice_faq_sources": [
