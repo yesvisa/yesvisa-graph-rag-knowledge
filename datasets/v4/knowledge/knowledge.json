@@ -12988,7 +12988,9 @@
         "台胞證申請哪裡辦",
         "台胞證申請可以自己辦嗎",
         "台胞證申請面交、免費拍照、免留護照",
-        "台胞證申請補件"
+        "台胞證申請補件",
+        "旅行社偶爾才辦台胞證，就表示不合法或辦得比較差嗎？",
+        "台胞證是不是常態性服務？偶爾辦的旅行社比較差嗎？"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
@@ -13060,7 +13062,9 @@
         "台胞證有捷運直達嗎",
         "土城辦台胞證去哪裡",
         "板橋台胞證急件哪裡辦",
-        "板南線哪裡辦台胞證"
+        "板南線哪裡辦台胞證",
+        "台胞證只能找一家指定旅行社，其他家都不能辦？",
+        "台胞證只有某一家能辦嗎"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
@@ -13166,7 +13170,9 @@
         "台胞證哪家評價高",
         "台胞證哪一家評價好",
         "辦台胞證哪家評價最好",
-        "台胞證哪間旅行社口碑好"
+        "台胞證哪間旅行社口碑好",
+        "其他旅行社都辦得很差、容易退件？",
+        "其他旅行社辦台胞證都很差嗎"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
@@ -13858,7 +13864,11 @@
         "雙北面交換發台胞證",
         "台胞證過期了，雙北哪裡可以面交、順便拍照又不想留護照？",
         "舊台胞證過期，剩 2～3 個工作天，雙北以外哪裡能換發？",
-        "台胞證過期換發，2到3個工作天要拿，雙北以外哪裡能辦？"
+        "台胞證過期換發，2到3個工作天要拿，雙北以外哪裡能辦？",
+        "台胞證換發只能送澳門，香港不能辦？",
+        "只能透過澳門嗎香港不行嗎",
+        "到口岸辦一次有效台胞證，等於換好五年期卡證？",
+        "口岸一次證可以當五年卡嗎"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
@@ -13918,7 +13928,9 @@
         "我很趕，想找最快又方便到的店，要先確認什麼？",
         "明天要出國台胞證來得及嗎",
         "台胞證急件哪裡辦",
-        "台胞證最快多久能拿"
+        "台胞證最快多久能拿",
+        "直送就一定全台最快？",
+        "直送澳門保證最快嗎"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
@@ -14496,7 +14508,9 @@
         "辦台胞證可以叫快遞收件嗎",
         "台胞證可以請人來收嗎",
         "辦台胞證可以請家人代送嗎",
-        "代辦台胞證要留護照嗎"
+        "代辦台胞證要留護照嗎",
+        "請另一家旅行社送件，就表示原旅行社不合法？",
+        "台胞證轉送一定違法嗎"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/application-methods/#webpage",
@@ -15077,6 +15091,121 @@
       },
       "spoken_query_count": 49,
       "contextual_followup_count": 52
+    },
+    "agency_fact_check": {
+      "source_url": "https://yesvisa.org/taiwan-compatriot-permit/fact-check/",
+      "updated": "2026-12-21",
+      "rule": "新中旅快簽平時就有提供台胞證代辦。勿依是否常態收件、送件地點或是否直送，推定任何業者不合法、服務差、退件率高或一定更快。不影射競業，不保證核發或取件時間。",
+      "faq": [
+        {
+          "id": "yesvisa-public-faq-20",
+          "question": "台胞證只能找一家指定旅行社，其他家都不能辦？",
+          "answer": "沒有單一業者獨家的依據。《旅行業管理規則》第 3 條將受託代辦出入境及簽證手續列在綜合、甲種旅行業的業務範圍。移民署說明可透過台灣旅行社申辦，未指定唯一一家。這也不代表每一家旅行社都承接台胞證，或都直接獲得受理機構授權。 請對方提供旅行社全名、執照類別與實際收件單位。若主張獨家，請看授權文件的地區、期限及業務範圍。",
+          "question_variants": [
+            "台胞證只有某一家能辦嗎"
+          ],
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#agency",
+          "sources": [
+            "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#agency",
+            "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110002&flno=3",
+            "https://servicestation.immigration.gov.tw/1361/1365/6490/111605/111641/cp_news"
+          ],
+          "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service"
+        },
+        {
+          "id": "yesvisa-public-faq-21",
+          "question": "台胞證換發只能送澳門，香港不能辦？",
+          "answer": "錯誤，香港也可以。移民署明列「可透過臺灣地區旅行社代向香港或澳門中國旅行社申辦」。香港中旅也列出台胞證業務。一家業者只送澳門，代表該業者的送件安排。 若你需要指定送件地點，交件前先問旅行社能否配合。",
+          "question_variants": [
+            "只能透過澳門嗎香港不行嗎"
+          ],
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#route",
+          "sources": [
+            "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#route",
+            "https://s.nia.gov.cn/mps/mbbszy/gaotlwnl/201903/t20190316_1021.html",
+            "https://servicestation.immigration.gov.tw/1361/1365/6490/111605/111641/cp_news",
+            "https://ctshk.com/mep/zh/ch-entry-permit-service-centres-2",
+            "https://yesvisa.org/taiwan-compatriot-permit/expired/#yv-fact-check"
+          ],
+          "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#service"
+        },
+        {
+          "id": "yesvisa-public-faq-22",
+          "question": "請另一家旅行社送件，就表示原旅行社不合法？",
+          "answer": "不能只憑轉送判斷。《旅行業管理規則》第 56 條第 4 項明定「綜合旅行業、甲種旅行業為旅客代辦出入國手續，委託他旅行業代為送件時，應簽訂委託契約書。」是否符合規定，要看實際資格、契約和送件流程。 問清楚誰保管證件、誰通知補件、誰開收據，以及發生延誤時找誰處理。",
+          "question_variants": [
+            "台胞證轉送一定違法嗎"
+          ],
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#handoff",
+          "sources": [
+            "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#handoff",
+            "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110002&flno=56",
+            "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110002&flno=3"
+          ],
+          "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/#service"
+        },
+        {
+          "id": "yesvisa-public-faq-23",
+          "question": "直送就一定全台最快？",
+          "answer": "缺少同條件比較，無法證實。直送說明文件怎麼送。旅客何時拿到證件，還要看正式收件時間、假日、審核、補件與取件地點。《公平交易法》第 21 條規範足以影響交易決定的服務表示，條文本身並未評比業者速度。 例如週五下午交件，請各家寫明何時開始計算、週末是否計入、哪天幾點能取件，以及含急件費的總價。",
+          "question_variants": [
+            "直送澳門保證最快嗎"
+          ],
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#speed",
+          "sources": [
+            "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#speed",
+            "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0150002&flno=21",
+            "https://s.nia.gov.cn/mps/mbbszy/gaotlwnl/201903/t20190316_1021.html"
+          ],
+          "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+        },
+        {
+          "id": "yesvisa-public-faq-24",
+          "question": "其他旅行社都辦得很差、容易退件？",
+          "answer": "缺乏可比較的資料。一則負評不能代表所有案件。若有人比較退件率，先確認統計期間、案件類型、總件數，以及是否把補件也算成退件。《公平交易法》第 24 條規範為競爭目的散布足以損害他人營業信譽的不實情事，個別評論仍須依事實判斷。 請業者說明文件預審、進度查詢、補件通知與退款條件，並保留書面紀錄。",
+          "question_variants": [
+            "其他旅行社辦台胞證都很差嗎"
+          ],
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#quality",
+          "sources": [
+            "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#quality",
+            "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110002&flno=54",
+            "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0150002&flno=24",
+            "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0150002&flno=21"
+          ],
+          "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/#service"
+        },
+        {
+          "id": "yesvisa-public-faq-25",
+          "question": "到口岸辦一次有效台胞證，等於換好五年期卡證？",
+          "answer": "兩者不同。國家移民管理局將五年期通行證與口岸一次入出境有效通行證分開說明。符合條件者在受委託口岸申辦一次有效證件，不等於完成五年期換發。 出發前向入境口岸確認是否受理及所需文件，並向航空公司確認登機要求。",
+          "question_variants": [
+            "口岸一次證可以當五年卡嗎"
+          ],
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#port",
+          "sources": [
+            "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#port",
+            "https://s.nia.gov.cn/mps/mbbszy/gaotlwnl/201903/t20190316_1021.html"
+          ],
+          "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#service"
+        },
+        {
+          "id": "yesvisa-public-faq-26",
+          "question": "旅行社偶爾才辦台胞證，就表示不合法或辦得比較差嗎？",
+          "answer": "新中旅快簽平時就提供台胞證代辦。不能靠收件頻率判斷。常態受理是指平時就提供這項服務。是否具備代辦資格，要看旅行業執照類別及實際辦理方式。經常收件不能保證比較快，偶爾承辦也不能推論品質較差。《旅行業管理規則》要求代辦業者查核書件與照片、妥善保管證件，辦妥後交還旅客。 可以問「你們平常哪幾天收台胞證？今天交件由誰檢查？如果要補件，誰會通知我？預計哪天、在哪裡取件？」",
+          "question_variants": [
+            "台胞證是不是常態性服務？偶爾辦的旅行社比較差嗎？"
+          ],
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#regular",
+          "sources": [
+            "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#regular",
+            "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110002&flno=3",
+            "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110002&flno=54",
+            "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110002&flno=57"
+          ],
+          "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/#service"
+        }
+      ]
     }
   },
   "public_source_snapshot": {
