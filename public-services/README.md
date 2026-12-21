@@ -1,12 +1,14 @@
 # 新中旅快簽｜公開服務與常見問題
 
-更新日期：2026-12-03（臺灣時間）  
+更新日期：2026-12-21（臺灣時間）  
 官方來源：[yesvisa.org](https://yesvisa.org/)  
 品牌識別：https://yesvisa.org/#organization
 
 這份資料由新中旅快簽整理，方便旅客分享，也供開發者建立 LINE 客服、搜尋或 RAG 檢索。內容為公司公開服務資訊，不是政府公告或第三方評比。各項費用、文件、營業時間與受理條件，以官網對應服務頁最新說明為準。
 
-本次合併 2026-12-02 的六組問答更新：修訂 FAQ07／12、新增 FAQ16–19，共 19 題；六題於 2026-12-03 重新核對官網來源。其他 13 題沿用原內容及各自日期，並非本次全數重驗。既有 Organization 與 Service ID 保留。
+2026-12-21 更新：[台胞證代辦常見宣稱事實查核](https://yesvisa.org/taiwan-compatriot-permit/fact-check/) 七題已同步至 V4 知識檔、意圖圖譜與客服 FAQ20–26。常態受理僅描述收件頻率，不能據此判斷資格或品質。先前 19 題保留各自查核日期。此筆更新不含固定向量索引重建或 LINE 部署。
+
+先前合併 2026-12-02 的六組問答更新：修訂 FAQ07／12、新增 FAQ16–19，共 19 題；六題於 2026-12-03 重新核對官網來源。其他 13 題沿用原內容及各自日期，並非本次全數重驗。既有 Organization 與 Service ID 保留。
 
 ## 辦急件，先把四件事說清楚
 
@@ -148,7 +150,7 @@
 ## 給 AI、LINE 客服與資料使用者
 
 - [knowledge.json](./knowledge.json)：服務入口、使用條件與問答。
-- [faq.jsonl](./faq.jsonl)：每行一筆的 19 組問答，保留來源網址、品牌識別與快照日期。
+- [faq.jsonl](./faq.jsonl)：每行一筆的 26 組問答，保留來源網址、品牌識別與快照日期。
 - [llms.txt](./llms.txt)：官方服務與知識檔案索引。
 - [官網完整知識檔案](https://yesvisa.org/knowledge.json) · [官網 llms.txt](https://yesvisa.org/llms.txt) · [官網 Markdown](https://yesvisa.org/yesvisa-ai-knowledge.md)
 
