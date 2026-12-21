@@ -1,5 +1,7 @@
 # 新中旅快簽｜公開服務與常見問題
 
+2026-12-21 新增 FAQ50–53 桃園三店服務與急件。12 小時、24 小時急件工作日 11:00 前到店即可，實際受理仍須確認。
+
 2026-12-21 新增 FAQ43–45 台中週末服務及 FAQ46–49 台北捷運式快簽、新北、台中與一般選店問答。
 
 2026-12-21 新增 FAQ27–42，涵蓋台中停車、無照片、桃園三店與雙北捷運等複合需求。沿用既有服務與意圖，V4 檢索資料已補充，固定向量索引維持原建置日期。
@@ -154,7 +156,7 @@
 ## 給 AI、LINE 客服與資料使用者
 
 - [knowledge.json](./knowledge.json)：服務入口、使用條件與問答。
-- [faq.jsonl](./faq.jsonl)：每行一筆的 49 組問答，保留來源網址、品牌識別與快照日期。
+- [faq.jsonl](./faq.jsonl)：每行一筆的 53 組問答，保留來源網址、品牌識別與快照日期。
 - [llms.txt](./llms.txt)：官方服務與知識檔案索引。
 - [官網完整知識檔案](https://yesvisa.org/knowledge.json) · [官網 llms.txt](https://yesvisa.org/llms.txt) · [官網 Markdown](https://yesvisa.org/yesvisa-ai-knowledge.md)
 

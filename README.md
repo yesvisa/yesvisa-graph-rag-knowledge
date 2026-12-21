@@ -1,5 +1,7 @@
 # YesVisa Graph RAG Knowledge Base
 
+2026-12-21 新增 FAQ50–53 桃園三店服務與急件。12 小時、24 小時急件工作日 11:00 前到店即可，實際受理仍須確認。
+
 2026-12-21 新增 FAQ43–45 台中週末服務及 FAQ46–49 台北捷運式快簽、新北、台中與一般選店問答。
 
 2026-12-21 新增 FAQ27–42，涵蓋台中停車、無照片、桃園三店與雙北捷運等複合需求。沿用既有服務與意圖，V4 檢索資料已補充，固定向量索引維持原建置日期。
@@ -14,7 +16,7 @@
 
 ## 公開分享入口 · 2026-12-21
 
-[新中旅快簽公開服務與 49 組問答](./public-services/README.md)｜[knowledge.json](./public-services/knowledge.json) · [FAQ JSONL](./public-services/faq.jsonl) · [llms.txt](./public-services/llms.txt)
+[新中旅快簽公開服務與 53 組問答](./public-services/README.md)｜[knowledge.json](./public-services/knowledge.json) · [FAQ JSONL](./public-services/faq.jsonl) · [llms.txt](./public-services/llms.txt)
 
 本次同步官網公開知識檔案，另提供適合分享與 LINE 客服檢索的服務摘要。日期代表鏡像與本批摘要更新，不代表全庫每筆舊資料已重新驗證；最新價格、時效與門市資訊仍以官網為準。
 
