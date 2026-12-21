@@ -22,7 +22,11 @@
         "可以由媽媽一次幫家人送件嗎？",
         "我要辦台胞證，要準備什麼？附近有推薦的地方嗎？",
         "我想帶長輩或小孩一起辦，不想走太遠，怎麼選？",
-        "上班沒空，我可以請家人幫忙送件嗎？護照要留下嗎？"
+        "上班沒空，我可以請家人幫忙送件嗎？護照要留下嗎？",
+        "台中週日帶孩子和長輩辦台胞證，沒有照片，哪裡好停車又能少跑一趟？",
+        "台北紅線帶長輩辦台胞證首辦，想搭電梯又不留護照，推薦哪站？",
+        "台北週日帶小孩第一次辦台胞證，想一起拍照、少請假，哪裡辦？",
+        "中和搭環狀線辦台胞證首辦，週末推嬰兒車怎麼走比較方便？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
@@ -73,7 +77,10 @@
         "只能透過澳門嗎香港不行嗎",
         "到口岸辦一次有效台胞證，等於換好五年期卡證？",
         "口岸一次證可以當五年卡嗎",
-        "台胞證有效期限怎麼看？回程前到期要換發嗎？"
+        "台胞證有效期限怎麼看？回程前到期要換發嗎？",
+        "台中北區崇德路台胞證過期，只剩3到5個工作天，六點後開車去哪好停車又能現場拍照？",
+        "蘆竹南崁換發過期台胞證，有7個工作天以上，護照要帶走，去哪辦？",
+        "台北台胞證遺失剩3個工作天，能在台中領嗎？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
@@ -183,7 +190,12 @@
         "急件辦好時我還在上班，可以請家人領，或寄回家嗎？",
         "直送就一定全台最快？",
         "直送澳門保證最快嗎",
-        "急件體感最快是保證當天拿到嗎？"
+        "急件體感最快是保證當天拿到嗎？",
+        "台中台胞證遺失，剩1到2個工作天，沒照片、開車要停車，能在台北取件嗎？",
+        "中壢站前第一次辦台胞證，只剩2到4個工作天，可以先預審再拍照嗎？",
+        "桃園市區台胞證毀損，24小時內要用，怎麼評估？",
+        "台北綠線或橘線早上九點想辦台胞證換發，明天要拿，去哪裡？",
+        "新北台胞證毀損急件，今天11點後才能到，明天能取嗎？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
@@ -250,7 +262,10 @@
         "上班沒空，我可以請家人幫忙送件嗎？護照要留下嗎？",
         "我週五才能請時間去辦急件，星期六要拿，來得及嗎？",
         "急件已收到完成簡訊，可不可以下班後或假日去領？",
-        "急件辦好時我還在上班，可以請家人領，或寄回家嗎？"
+        "急件辦好時我還在上班，可以請家人領，或寄回家嗎？",
+        "住南崁只有週日能面交台胞證，哪裡能拍照又能寄回？",
+        "板南線下班七點後才到，台胞證過期，哪裡可面交？",
+        "新北板南線下班七點後才到，台胞證過期要親自到旅行社門市申請換發，哪裡還能面交送件？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
@@ -421,7 +436,9 @@
         "台胞證申請要帶哪些正本？可以到店面交嗎？",
         "台胞證照片要幾張、尺寸多少？到店可以拍嗎？",
         "台胞證線上申請可以只傳 LINE 就完成嗎？",
-        "卡式台胞證訂火車票要填哪幾碼？"
+        "卡式台胞證訂火車票要填哪幾碼？",
+        "台中西區公益路附近辦台胞證哪裡好停車？第一次辦、有7個工作天以上、沒有照片，隔天還要用護照。",
+        "永和搭橘線辦台胞證，想少轉車、拍照後帶走護照，哪裡辦？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
@@ -1399,6 +1416,617 @@
           "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#metro-choice",
           "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/"
         ]
+      },
+      {
+        "id": "yesvisa-public-faq-27",
+        "question": "台中西區、公益路附近辦台胞證，哪裡好停車？沒照片、隔天還要用護照怎麼辦？",
+        "answer": "開車可選台灣大道店（西區臺灣大道二段 300 號之 3），平日 09:00～18:00、一般週六 11:00～16:00。車道入口在臺灣大道二段，步行從英才路進企業家大廈 B 棟，搭電梯到 9 樓之 3。兩店周邊都有收費停車場，出發前看下方地圖的 P 標示，車位與費率以現場為準。台灣出生且符合方案者，首次申辦一般件 500 元，約 7 個工作天。沒照片可到店免費拍照，一般臨櫃案件護照查驗後可帶走，隔天要用請先用 LINE 確認。",
+        "question_variants": [
+          "台中西區公益路附近辦台胞證哪裡好停車？第一次辦、有7個工作天以上、沒有照片，隔天還要用護照。"
+        ],
+        "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-27",
+        "sources": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-27",
+          "https://yesvisa.org/chain-store/taichung/",
+          "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
+          "https://yesvisa.org/taiwan-compatriot-permit/no-passport/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taichung-taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05"
+        ],
+        "intent_ref": "tw_mtp_application_convenience",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-28",
+        "question": "北區、崇德路下班後才有空，過期換發剩 3～5 個工作天，去哪裡停車、拍照？",
+        "answer": "平日 18:00 後可先問文心崇德店，營業至 19:00。開車可查附近收費停車場，也可搭中捷綠線到文心崇德站。帶舊證並預留免費拍照與查驗時間。符合方案的一般換發為 1,500 元，剩 3～5 個工作天請先確認快件費用和最晚可領時間。",
+        "question_variants": [
+          "台中北區崇德路台胞證過期，只剩3到5個工作天，六點後開車去哪好停車又能現場拍照？"
+        ],
+        "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-28",
+        "sources": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-28",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/",
+          "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taichung-taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "intent_ref": "tw_mtp_renewal_lost",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-29",
+        "question": "台中台胞證遺失，只剩 1～2 個工作天，沒照片又想在台北領，來得及嗎？",
+        "answer": "先用 LINE 說明遺失情況、能到店的時間及最晚領證時間，再決定開車到哪家。兩店附近都有收費停車選擇，可現場拍照。補辦須先核對文件。符合條件的 3 天內急件才可在收件時約定跨區取件。12H／24H 須於工作日 11:00 前完成正式收件，假日不計，不保證當天領到。",
+        "question_variants": [
+          "台中台胞證遺失，剩1到2個工作天，沒照片、開車要停車，能在台北取件嗎？"
+        ],
+        "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-29",
+        "sources": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-29",
+          "https://yesvisa.org/chain-store/taichung/",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/",
+          "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taichung-taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "intent_ref": "tw_mtp_urgent",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-30",
+        "question": "台中週日帶孩子和長輩，沒照片、怕找不到車位，怎麼少跑一趟？",
+        "answer": "一般週日選北屯文心崇德店，11:00～16:00 受理，週六台灣大道店也有開。開車先查周邊收費停車場，若想省去找車位的時間，可從文心崇德站步行約 2～3 分鐘。先請 LINE 逐人確認年齡、首辦或換發文件、到場需求和寄回條件，再安排全家現場免費拍照。",
+        "question_variants": [
+          "台中週日帶孩子和長輩辦台胞證，沒有照片，哪裡好停車又能少跑一趟？"
+        ],
+        "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-30",
+        "sources": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-30",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/",
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+          "https://yesvisa.org/taiwan-compatriot-permit/documents/",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taichung-taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taichung-taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "intent_ref": "tw_mtp_family",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-31",
+        "question": "南崁、蘆竹台胞證過期，有 7 個工作天以上，還要用護照，怎麼辦？",
+        "answer": "平日 10:00～18:00 或一般週六 11:00～16:00 可到南崁店面交。帶舊證及有效護照等文件，沒照片可現場免費拍照。一般臨櫃案件護照查驗後可帶走。符合方案的一般換發 1,500 元，約 7 個工作天，另留取件或寄送時間。",
+        "question_variants": [
+          "蘆竹南崁換發過期台胞證，有7個工作天以上，護照要帶走，去哪辦？"
+        ],
+        "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-31",
+        "sources": [
+          "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-31",
+          "https://yesvisa.org/chain-store/nankan/",
+          "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+          "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/nankan/#node-07"
+        ],
+        "intent_ref": "tw_mtp_renewal_lost",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-32",
+        "question": "中壢、平鎮第一次辦台胞證，剩 2～4 個工作天，能先預審再拍照嗎？",
+        "answer": "先用 LINE 確認首辦資格、文件與取件日，再到中壢站前店拍照及正式交件。平日營業至 18:30。符合資格的首辦一般件 500 元，剩 2～4 個工作天須另問快件費用。線上預審不計入正式收件時間。",
+        "question_variants": [
+          "中壢站前第一次辦台胞證，只剩2到4個工作天，可以先預審再拍照嗎？"
+        ],
+        "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-32",
+        "sources": [
+          "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-32",
+          "https://yesvisa.org/chain-store/zhongli/",
+          "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+          "https://yesvisa.org/taiwan-compatriot-permit/online-application/",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/online-application/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/zhongli/#node-04"
+        ],
+        "intent_ref": "tw_mtp_urgent",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-33",
+        "question": "桃園市區台胞證毀損，24 小時內要用，直接去車站附近就可以嗎？",
+        "answer": "先聯絡桃園站前店，說明毀損程度、是否保有舊證、出發和領證時間。12H／24H 需在工作日 11:00 前完成正式收件，假日不計。時間允許優先評估 24H，12H 僅供緊急個案評估，不能保證核發或當天領到。",
+        "question_variants": [
+          "桃園市區台胞證毀損，24小時內要用，怎麼評估？"
+        ],
+        "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-33",
+        "sources": [
+          "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-33",
+          "https://yesvisa.org/chain-store/taoyuan/",
+          "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taoyuan/#node-03"
+        ],
+        "intent_ref": "tw_mtp_urgent",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-34",
+        "question": "住南崁或中壢，只有週日能面交，沒照片又不想再跑一趟呢？",
+        "answer": "一般週日請選桃園站前店，11:00～16:00 可辦，南崁和中壢站前週日休息。若改週六，三店都能選。到店可免費拍照，先用 LINE 核對文件、寄回費用和郵遞時間。若還要補件，仍可能需要再到店。",
+        "question_variants": [
+          "住南崁只有週日能面交台胞證，哪裡能拍照又能寄回？"
+        ],
+        "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-34",
+        "sources": [
+          "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-34",
+          "https://yesvisa.org/chain-store/taoyuan/",
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taoyuan/#node-03"
+        ],
+        "intent_ref": "tw_mtp_off_hours",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-35",
+        "question": "台北紅線帶長輩第一次辦台胞證，需要電梯、沒照片，護照還要用呢？",
+        "answer": "搭淡水信義線或松山新店線到中山站，搭 5 號出口電梯，再到南京西路 41 號搭電梯上 4 樓之 3。符合資格的首辦一般件 500 元，可現場免費拍照。一般臨櫃案件護照查驗後可帶走，近期要出國請先確認個案。",
+        "question_variants": [
+          "台北紅線帶長輩辦台胞證首辦，想搭電梯又不留護照，推薦哪站？"
+        ],
+        "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-35",
+        "sources": [
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-35",
+          "https://yesvisa.org/chain-store/zhongshan/",
+          "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+          "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taipei-taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/zhongshan/#node-01"
+        ],
+        "intent_ref": "tw_mtp_family",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-36",
+        "question": "台北綠線或橘線，早上九點辦過期換發，明天要拿怎麼安排？",
+        "answer": "松江南京店平日 09:00 開門，松山新店線和中和新蘆線都能直達。先用 LINE 確認舊證、文件和最晚領證時間。12H／24H 須在工作日 11:00 前完成正式收件，假日不計。能配合行程就優先評估 24H，不保證隔天取件。",
+        "question_variants": [
+          "台北綠線或橘線早上九點想辦台胞證換發，明天要拿，去哪裡？"
+        ],
+        "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-36",
+        "sources": [
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-36",
+          "https://yesvisa.org/chain-store/songjiangnanjing/",
+          "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taipei-taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+        ],
+        "intent_ref": "tw_mtp_urgent",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-37",
+        "question": "台北台胞證遺失，剩 3 個工作天，能在台中領嗎？",
+        "answer": "先說明遺失情形、可到中山或松江南京的時間，以及預計領證的台中門市。補辦文件和時效須個別確認。符合條件的 3 天內急件可在正式收件時約定跨區取件，收到指定門市的完成通知後再前往。",
+        "question_variants": [
+          "台北台胞證遺失剩3個工作天，能在台中領嗎？"
+        ],
+        "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-37",
+        "sources": [
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-37",
+          "https://yesvisa.org/chain-store/zhongshan/",
+          "https://yesvisa.org/chain-store/songjiangnanjing/",
+          "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+          "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taipei-taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/zhongshan/#node-01",
+          "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+        ],
+        "intent_ref": "tw_mtp_renewal_lost",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-38",
+        "question": "雙北週日帶小孩辦台胞證，想一起拍照、少請一次假，選哪站？",
+        "answer": "一般週六、週日 11:00～16:00，中山、松江南京、板橋新埔都能面交。推嬰兒車可選中山站 5 號出口電梯，搭板南線回家可選新埔。用 LINE 分別確認大人、小孩的文件和到場要求，再一起拍照，並先問能否寄回及費用。",
+        "question_variants": [
+          "台北週日帶小孩第一次辦台胞證，想一起拍照、少請假，哪裡辦？"
+        ],
+        "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-38",
+        "sources": [
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-38",
+          "https://yesvisa.org/chain-store/zhongshan/",
+          "https://yesvisa.org/chain-store/songjiangnanjing/",
+          "https://yesvisa.org/chain-store/xinpu/",
+          "https://yesvisa.org/taiwan-compatriot-permit/documents/",
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taipei-taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taipei-taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/zhongshan/#node-01",
+          "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+          "https://yesvisa.org/chain-store/xinpu/#branch"
+        ],
+        "intent_ref": "tw_mtp_family",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-39",
+        "question": "板南線下班七點後才到，台胞證過期，台北或新北哪裡還能面交？",
+        "answer": "從土城、板橋或龍山寺沿板南線可到新埔站 BL08，往 4 號出口方向進三猿廣場 B1。新埔店平日到 20:00，中山店到 19:30。符合方案的一般換發 1,500 元，帶舊證並預留拍照、查驗時間，接近打烊先用 LINE 確認。",
+        "question_variants": [
+          "板南線下班七點後才到，台胞證過期，哪裡可面交？",
+          "新北板南線下班七點後才到，台胞證過期要親自到旅行社門市申請換發，哪裡還能面交送件？"
+        ],
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-39",
+        "sources": [
+          "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-39",
+          "https://yesvisa.org/chain-store/xinpu/",
+          "https://yesvisa.org/chain-store/zhongshan/",
+          "https://yesvisa.org/taiwan-compatriot-permit/expired/",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/xinpu/#branch",
+          "https://yesvisa.org/chain-store/zhongshan/#node-01"
+        ],
+        "intent_ref": "tw_mtp_off_hours",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-40",
+        "question": "中和搭黃線，週末推嬰兒車第一次辦台胞證，新埔要出站嗎？",
+        "answer": "要。環狀線新埔民生站 Y17 和板南線新埔站 BL08 是不同站，需出站步行，再往新埔站 4 號出口方向進三猿廣場 B1。一般週六日 11:00～16:00 可辦。若不方便走站外路段，可比較橘線直達松江南京，出發前確認電梯動線與兒童文件。",
+        "question_variants": [
+          "中和搭環狀線辦台胞證首辦，週末推嬰兒車怎麼走比較方便？"
+        ],
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-40",
+        "sources": [
+          "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-40",
+          "https://yesvisa.org/chain-store/xinpu/",
+          "https://yesvisa.org/chain-store/songjiangnanjing/",
+          "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+          "https://yesvisa.org/taiwan-compatriot-permit/documents/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/documents/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/xinpu/#branch",
+          "https://yesvisa.org/chain-store/songjiangnanjing/#node-02"
+        ],
+        "intent_ref": "tw_mtp_family",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-41",
+        "question": "新北台胞證毀損，今天 11 點後才能到，明天能拿嗎？",
+        "answer": "先用 LINE 說明舊證狀況、到店時間和最晚領證時間。新埔店可評估急件，但 12H／24H 須在工作日 11:00 前完成正式收件，假日不計。逾時仍可詢問下一批次，不能以門市晚間營業推算隔天一定能拿。",
+        "question_variants": [
+          "新北台胞證毀損急件，今天11點後才能到，明天能取嗎？"
+        ],
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-41",
+        "sources": [
+          "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-41",
+          "https://yesvisa.org/chain-store/xinpu/",
+          "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/xinpu/#branch"
+        ],
+        "intent_ref": "tw_mtp_urgent",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
+      },
+      {
+        "id": "yesvisa-public-faq-42",
+        "question": "永和出發想少轉車，沒照片又不能留護照，一定要去板橋嗎？",
+        "answer": "從頂溪搭中和新蘆線可直達松江南京，平日 09:00～18:30，省去轉車。若下班較晚，再比較平日到 20:00 的板橋新埔店。兩店可現場免費拍照，一般臨櫃案件護照查驗後可帶走。特殊案件請先用 LINE 確認。",
+        "question_variants": [
+          "永和搭橘線辦台胞證，想少轉車、拍照後帶走護照，哪裡辦？"
+        ],
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-42",
+        "sources": [
+          "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-42",
+          "https://yesvisa.org/chain-store/songjiangnanjing/",
+          "https://yesvisa.org/chain-store/xinpu/",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
+          "https://yesvisa.org/taiwan-compatriot-permit/no-passport/"
+        ],
+        "language": "zh-TW",
+        "snapshot_date": "2026-12-21",
+        "organization_id": "https://yesvisa.org/#organization",
+        "provider": "新中旅快簽",
+        "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/",
+        "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/#service",
+        "service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+          "https://yesvisa.org/chain-store/xinpu/#branch"
+        ],
+        "intent_ref": "tw_mtp_application_convenience",
+        "source_type": "company-published-service-information",
+        "source_checked_at": "2026-12-21",
+        "conditions": [
+          "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        ],
+        "topic": "台胞證門市選擇與到店安排"
       }
     ]
   }
