@@ -181,7 +181,8 @@
         "急件已收到完成簡訊，可不可以下班後或假日去領？",
         "急件辦好時我還在上班，可以請家人領，或寄回家嗎？",
         "直送就一定全台最快？",
-        "直送澳門保證最快嗎"
+        "直送澳門保證最快嗎",
+        "急件體感最快是保證當天拿到嗎？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
@@ -211,7 +212,8 @@
         "https://yesvisa.org/banqiao-tucheng-area/",
         "https://yesvisa.org/ok/",
         "https://yesvisa.org/ai/proxy-application-pickup-taiwan-compatriot-permit/",
-        "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#speed"
+        "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#speed",
+        "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#metro-choice"
       ],
       "clarifying_questions": [
         "最晚哪一天、幾點要拿到？",
@@ -411,7 +413,9 @@
         "其他旅行社都辦得很差、容易退件？",
         "其他旅行社辦台胞證都很差嗎",
         "旅行社偶爾才辦台胞證，就表示不合法或辦得比較差嗎？",
-        "台胞證是不是常態性服務？偶爾辦的旅行社比較差嗎？"
+        "台胞證是不是常態性服務？偶爾辦的旅行社比較差嗎？",
+        "怕白跑一趟，要怎麼先確認文件？",
+        "台胞證捷運式快簽怎麼選順路門市？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
@@ -451,7 +455,9 @@
         "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#agency",
         "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#handoff",
         "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#quality",
-        "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#regular"
+        "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#regular",
+        "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#metro-choice",
+        "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/#yesvisa-station-index-v2plus"
       ],
       "clarifying_questions": [
         "若需要選店，哪個生活圈、日期與時段方便？",
@@ -768,6 +774,43 @@
       "next_question": null,
       "answer_sources": [
         "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#regular"
+      ]
+    },
+    {
+      "query": "怕白跑一趟，要怎麼先確認文件？",
+      "intent_refs": [
+        "tw_mtp_application_convenience"
+      ],
+      "known": {},
+      "next_question": null,
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#metro-choice",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/"
+      ]
+    },
+    {
+      "query": "台胞證捷運式快簽怎麼選順路門市？",
+      "intent_refs": [
+        "tw_mtp_application_convenience"
+      ],
+      "known": {},
+      "next_question": null,
+      "answer_sources": [
+        "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/#yesvisa-station-index-v2plus",
+        "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#metro-choice"
+      ]
+    },
+    {
+      "query": "急件體感最快是保證當天拿到嗎？",
+      "intent_refs": [
+        "tw_mtp_urgent"
+      ],
+      "known": {},
+      "next_question": null,
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+        "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#metro-choice",
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/"
       ]
     }
   ],
@@ -1230,6 +1273,55 @@
         "contextual_followups": [
           "請我太太送可以嗎",
           "我本人一定要去嗎"
+        ]
+      }
+    ]
+  },
+  "service_guidance": {
+    "updated": "2026-12-21",
+    "language": "zh-TW",
+    "publisher_id": "https://yesvisa.org/#organization",
+    "source": "https://yesvisa.org/ai/#service-guidance",
+    "items": [
+      {
+        "id": "yesvisa-public-faq-18",
+        "topic": "行前預審",
+        "question": "怕白跑一趟，要怎麼先確認文件？",
+        "answer": "先告訴新中旅快簽是首辦、換發或遺失，以及最晚哪一天要拿。可先用 LINE 預審，確認要帶的正本、費用、補件窗口與預計取件時間。台北、新北、桃園、台中共有八個直營據點，一般案件本人到店查驗護照晶片後通常可帶回護照正本，郵寄或個別補件另行確認。",
+        "intent_ref": "tw_mtp_application_convenience",
+        "sources": [
+          "https://yesvisa.org/taiwan-compatriot-permit/",
+          "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
+          "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+          "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#metro-choice",
+          "https://yesvisa.org/taiwan-compatriot-permit/documents/"
+        ]
+      },
+      {
+        "id": "yesvisa-public-faq-15",
+        "topic": "台胞證捷運式快簽™",
+        "question": "台胞證捷運式快簽怎麼選順路門市？",
+        "answer": "先看常搭的車站，再比對送件和領證兩趟的轉乘與營業時間。板南線往板橋、土城可選新埔站 4 號出口，紅線或綠線可選中山站 5 號出口電梯，橘線或綠線可選松江南京站 4 號出口。台中可選文心崇德站。週末時段依門市而異，特殊日期以公告為準。",
+        "intent_ref": "tw_mtp_application_convenience",
+        "sources": [
+          "https://yesvisa.org/chain-store/",
+          "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/#yesvisa-station-index-v2plus",
+          "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#metro-choice"
+        ]
+      },
+      {
+        "id": "yesvisa-public-faq-07",
+        "topic": "急件體感最快™",
+        "question": "急件體感最快是保證當天拿到嗎？",
+        "answer": "不保證當天取件。先確認最晚領證時間、案件類型及可到店時間，再比較送件、轉乘和實際取件時間。12 小時及 24 小時急件請提早到店，預留查驗時間，於工作日上午 11 點前完成正式收件。12 小時僅供緊急個案評估。符合條件的 3 天以內急件可在收件時確認跨區取件安排，收到完成通知後再到約定門市領證。",
+        "intent_ref": "tw_mtp_urgent",
+        "sources": [
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+          "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
+          "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#metro-choice",
+          "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/"
         ]
       }
     ]
