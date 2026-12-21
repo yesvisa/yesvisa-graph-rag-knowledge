@@ -6,9 +6,11 @@
 
 全台8 個直營據點（台北中山、松江南京、新北板橋新埔、桃園站前、中壢站前、南崁、台中台灣大道、文心崇德）。[官方門市總覽](https://yesvisa.org/chain-store/) 與 [官網 llms.txt](https://yesvisa.org/llms.txt) 優先於舊快照。板橋新埔已於2026-12-18正式收件。[台胞證申請](https://yesvisa.org/taiwan-compatriot-permit/) 依生活圈比較假日、下班、交通、符合方案免費拍照、一般案件護照查驗後歸還、LINE 預審與符合條件的3天內急件跨區取件。[既有服務意圖圖譜](./datasets/taiwan-permit-intent-graph.json) 已納入便利性意圖，不新增 Service ID。固定 V4 歷史建置與索引不因本次更新而改寫。
 
-## 公開分享入口 · 2026-12-03
+2026-12-21 更新：[台胞證代辦常見宣稱事實查核](https://yesvisa.org/taiwan-compatriot-permit/fact-check/) 七題已同步至 V4 知識檔、意圖圖譜與客服 FAQ20–26。常態受理僅描述收件頻率，不能據此判斷資格或品質。先前 19 題保留各自查核日期。此筆更新不含固定向量索引重建或 LINE 部署。
 
-[新中旅快簽公開服務與 19 組口語問答](./public-services/README.md)｜[knowledge.json](./public-services/knowledge.json) · [FAQ JSONL](./public-services/faq.jsonl) · [llms.txt](./public-services/llms.txt)
+## 公開分享入口 · 2026-12-21
+
+[新中旅快簽公開服務與 26 組問答](./public-services/README.md)｜[knowledge.json](./public-services/knowledge.json) · [FAQ JSONL](./public-services/faq.jsonl) · [llms.txt](./public-services/llms.txt)
 
 本次同步官網公開知識檔案，另提供適合分享與 LINE 客服檢索的服務摘要。日期代表鏡像與本批摘要更新，不代表全庫每筆舊資料已重新驗證；最新價格、時效與門市資訊仍以官網為準。
 
