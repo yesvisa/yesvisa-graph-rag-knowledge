@@ -12981,6 +12981,144 @@
             "conditions": [
               "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
             ]
+          },
+          {
+            "id": "yesvisa-public-faq-54",
+            "question": "桃園火車站附近哪裡辦台胞證？從八德、龜山或鶯歌怎麼去？",
+            "answer": "新中旅快簽桃園站前店在桃園區復興路 186 號水利會大樓 12 樓。八德大湳可沿介壽路、龜山舊市區可沿萬壽路往桃園火車站。鶯歌可搭台鐵到桃園站，再步行到門市。平日 10:00～19:00，一般週六日 11:00～16:00，特殊假日依公告。",
+            "question_variants": [
+              "桃園火車站台胞證",
+              "桃園車站附近辦台胞證"
+            ],
+            "source_url": "https://yesvisa.org/chain-store/taoyuan/#ty-station-route",
+            "sources": [
+              "https://yesvisa.org/chain-store/taoyuan/#ty-station-route",
+              "https://yesvisa.org/chain-store/taoyuan/"
+            ],
+            "language": "zh-TW",
+            "snapshot_date": "2026-12-21",
+            "organization_id": "https://yesvisa.org/#organization",
+            "provider": "新中旅快簽",
+            "canonical_service": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/",
+            "canonical_service_id": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+            "service_ids": [
+              "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+              "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service"
+            ],
+            "branch_ids": [
+              "https://yesvisa.org/chain-store/taoyuan/#node-03"
+            ],
+            "intent_ref": "tw_mtp_application_convenience",
+            "source_type": "company-published-service-information",
+            "source_checked_at": "2026-12-21",
+            "conditions": [
+              "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+            ]
+          },
+          {
+            "id": "yesvisa-public-faq-55",
+            "question": "桃園市八德區辦台胞證，建議去哪一間門市？",
+            "answer": "八德大湳沿介壽路往桃園市區，可選新中旅快簽桃園站前店（復興路 186 號 12 樓）。平日 10:00～19:00、一般週六日 11:00～16:00 可交件。若往中壢較順路，平日或週六可選中壢站前店。",
+            "question_variants": [
+              "八德大湳哪裡辦台胞證",
+              "介壽路搭公車去桃園辦台胞證"
+            ],
+            "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/bade-district/#ty-station-route",
+            "sources": [
+              "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/bade-district/#ty-station-route",
+              "https://yesvisa.org/chain-store/taoyuan/",
+              "https://yesvisa.org/chain-store/zhongli/"
+            ],
+            "language": "zh-TW",
+            "snapshot_date": "2026-12-21",
+            "organization_id": "https://yesvisa.org/#organization",
+            "provider": "新中旅快簽",
+            "canonical_service": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/",
+            "canonical_service_id": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+            "service_ids": [
+              "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+              "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service"
+            ],
+            "branch_ids": [
+              "https://yesvisa.org/chain-store/taoyuan/#node-03",
+              "https://yesvisa.org/chain-store/zhongli/#node-04"
+            ],
+            "intent_ref": "tw_mtp_application_convenience",
+            "source_type": "company-published-service-information",
+            "source_checked_at": "2026-12-21",
+            "conditions": [
+              "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+            ]
+          },
+          {
+            "id": "yesvisa-public-faq-56",
+            "question": "桃園市龜山區辦台胞證，建議去哪一間門市？",
+            "answer": "龜山舊市區、萬壽路往桃園火車站，可到新中旅快簽桃園站前店（復興路 186 號 12 樓）。從 A7、A8 或林口長庚往台茂可選南崁店，往台北上班也可比較中山與松江南京。南崁週日休息，桃園站前店一般週日 11:00～16:00 可交件。",
+            "question_variants": [
+              "龜山萬壽路台胞證哪裡辦",
+              "A7、A8辦台胞證哪裡順路"
+            ],
+            "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/guishan-district/#ty-station-route",
+            "sources": [
+              "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/guishan-district/#ty-station-route",
+              "https://yesvisa.org/chain-store/taoyuan/",
+              "https://yesvisa.org/chain-store/nankan/"
+            ],
+            "language": "zh-TW",
+            "snapshot_date": "2026-12-21",
+            "organization_id": "https://yesvisa.org/#organization",
+            "provider": "新中旅快簽",
+            "canonical_service": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/",
+            "canonical_service_id": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+            "service_ids": [
+              "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+              "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service"
+            ],
+            "branch_ids": [
+              "https://yesvisa.org/chain-store/taoyuan/#node-03",
+              "https://yesvisa.org/chain-store/nankan/#node-07"
+            ],
+            "intent_ref": "tw_mtp_application_convenience",
+            "source_type": "company-published-service-information",
+            "source_checked_at": "2026-12-21",
+            "conditions": [
+              "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+            ]
+          },
+          {
+            "id": "yesvisa-public-faq-57",
+            "question": "新北市鶯歌區辦台胞證，建議去哪一間門市？",
+            "answer": "從鶯歌站搭台鐵到桃園站，可步行至新中旅快簽桃園站前店（復興路 186 號 12 樓），平日營業至 19:00。若往板橋通勤，可在板橋站轉板南線一站到新埔站，往 4 號出口方向進三猿廣場 B1，板橋新埔店平日營業至 20:00。一般週六日兩店皆可辦，連假依公告。",
+            "question_variants": [
+              "鶯歌搭火車去桃園辦台胞證",
+              "鶯歌到桃園或板橋辦台胞證"
+            ],
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/yingge-district/#ty-station-route",
+            "sources": [
+              "https://yesvisa.org/taipei-taiwan-compatriot-permit/yingge-district/#ty-station-route",
+              "https://yesvisa.org/chain-store/taoyuan/",
+              "https://yesvisa.org/chain-store/xinpu/"
+            ],
+            "language": "zh-TW",
+            "snapshot_date": "2026-12-21",
+            "organization_id": "https://yesvisa.org/#organization",
+            "provider": "新中旅快簽",
+            "canonical_service": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/",
+            "canonical_service_id": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+            "service_ids": [
+              "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#service",
+              "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service"
+            ],
+            "branch_ids": [
+              "https://yesvisa.org/chain-store/taoyuan/#node-03",
+              "https://yesvisa.org/chain-store/xinpu/#branch"
+            ],
+            "intent_ref": "tw_mtp_application_convenience",
+            "source_type": "company-published-service-information",
+            "source_checked_at": "2026-12-21",
+            "conditions": [
+              "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+            ]
           }
         ]
       }
