@@ -72,7 +72,8 @@
         "台胞證換發只能送澳門，香港不能辦？",
         "只能透過澳門嗎香港不行嗎",
         "到口岸辦一次有效台胞證，等於換好五年期卡證？",
-        "口岸一次證可以當五年卡嗎"
+        "口岸一次證可以當五年卡嗎",
+        "台胞證有效期限怎麼看？回程前到期要換發嗎？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
@@ -415,7 +416,12 @@
         "旅行社偶爾才辦台胞證，就表示不合法或辦得比較差嗎？",
         "台胞證是不是常態性服務？偶爾辦的旅行社比較差嗎？",
         "怕白跑一趟，要怎麼先確認文件？",
-        "台胞證捷運式快簽怎麼選順路門市？"
+        "台胞證捷運式快簽怎麼選順路門市？",
+        "台胞證申請費用是多少？第一次辦和過期換發差多少？",
+        "台胞證申請要帶哪些正本？可以到店面交嗎？",
+        "台胞證照片要幾張、尺寸多少？到店可以拍嗎？",
+        "台胞證線上申請可以只傳 LINE 就完成嗎？",
+        "卡式台胞證訂火車票要填哪幾碼？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
@@ -811,6 +817,76 @@
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
         "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#metro-choice",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/"
+      ]
+    },
+    {
+      "query": "台胞證申請費用是多少？第一次辦和過期換發差多少？",
+      "intent_refs": [
+        "tw_mtp_application_convenience"
+      ],
+      "known": {},
+      "next_question": null,
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/price/",
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/"
+      ]
+    },
+    {
+      "query": "台胞證申請要帶哪些正本？可以到店面交嗎？",
+      "intent_refs": [
+        "tw_mtp_application_convenience"
+      ],
+      "known": {},
+      "next_question": null,
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/",
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/"
+      ]
+    },
+    {
+      "query": "台胞證照片要幾張、尺寸多少？到店可以拍嗎？",
+      "intent_refs": [
+        "tw_mtp_application_convenience"
+      ],
+      "known": {},
+      "next_question": null,
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/photo/"
+      ]
+    },
+    {
+      "query": "台胞證線上申請可以只傳 LINE 就完成嗎？",
+      "intent_refs": [
+        "tw_mtp_application_convenience"
+      ],
+      "known": {},
+      "next_question": null,
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/online-application/",
+        "https://yesvisa.org/taiwan-compatriot-permit/"
+      ]
+    },
+    {
+      "query": "台胞證有效期限怎麼看？回程前到期要換發嗎？",
+      "intent_refs": [
+        "tw_mtp_renewal_lost"
+      ],
+      "known": {},
+      "next_question": null,
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit-expiration-date/",
+        "https://yesvisa.org/taiwan-compatriot-permit/what-is/"
+      ]
+    },
+    {
+      "query": "卡式台胞證訂火車票要填哪幾碼？",
+      "intent_refs": [
+        "tw_mtp_application_convenience"
+      ],
+      "known": {},
+      "next_question": null,
+      "answer_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/what-is/"
       ]
     }
   ],
