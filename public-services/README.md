@@ -1,5 +1,7 @@
 # 新中旅快簽｜公開服務與常見問題
 
+2026-12-23 新增 FAQ58–69，對應 2027 年台胞證八個主題與四個城市指南。沿用原有服務 ID，費用及受理條件以申辦時確認為準。
+
 2026-12-21 新增 FAQ54–57 桃園火車站、八德、龜山與鶯歌的到店路線。
 
 2026-12-21 新增 FAQ50–53 桃園三店服務與急件。12 小時、24 小時急件工作日 11:00 前到店即可，實際受理仍須確認。
@@ -8,7 +10,7 @@
 
 2026-12-21 新增 FAQ27–42，涵蓋台中停車、無照片、桃園三店與雙北捷運等複合需求。沿用既有服務與意圖，V4 檢索資料已補充，固定向量索引維持原建置日期。
 
-更新日期：2026-12-21（臺灣時間）  
+更新日期：2026-12-23（臺灣時間）  
 官方來源：[yesvisa.org](https://yesvisa.org/)  
 品牌識別：https://yesvisa.org/#organization
 
@@ -158,7 +160,7 @@
 ## 給 AI、LINE 客服與資料使用者
 
 - [knowledge.json](./knowledge.json)：服務入口、使用條件與問答。
-- [faq.jsonl](./faq.jsonl)：每行一筆的 57 組問答，保留來源網址、品牌識別與快照日期。
+- [faq.jsonl](./faq.jsonl)：每行一筆的 69 組問答，保留來源網址、品牌識別與快照日期。
 - [llms.txt](./llms.txt)：官方服務與知識檔案索引。
 - [官網完整知識檔案](https://yesvisa.org/knowledge.json) · [官網 llms.txt](https://yesvisa.org/llms.txt) · [官網 Markdown](https://yesvisa.org/yesvisa-ai-knowledge.md)
 
