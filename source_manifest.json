@@ -55,9 +55,10 @@
     "taiwan_permit_intent_graph": {
       "path": "datasets/taiwan-permit-intent-graph.json",
       "language": "zh-TW",
-      "intent_count": 6,
+      "intent_count": 7,
       "question_set_id": "https://yesvisa.org/ai/#question-set",
-      "reviewed_at": "2026-11-25"
+      "reviewed_at": "2026-11-25",
+      "store_finder_reviewed_at": "2026-12-23"
     },
     "taiwan_permit_urgent": {
       "path": "datasets/taiwan-permit-urgent/intents.json",
@@ -76,20 +77,21 @@
       "knowledge_path": "public-services/knowledge.json",
       "faq_path": "public-services/faq.jsonl",
       "llms_path": "public-services/llms.txt",
-      "snapshot_date": "2026-12-03",
-      "question_count": 19,
+      "snapshot_date": "2026-12-23",
+      "question_count": 78,
       "automatic_sync": false,
       "faq_source_snapshot_date": "2026-12-02",
-      "faq_reviewed_at": "2026-12-03",
+      "faq_reviewed_at": "2026-12-23",
       "reviewed_faq_ids": [
-        "yesvisa-public-faq-07",
-        "yesvisa-public-faq-12",
-        "yesvisa-public-faq-16",
-        "yesvisa-public-faq-17",
-        "yesvisa-public-faq-18",
-        "yesvisa-public-faq-19"
+        "yesvisa-public-faq-40",
+        "yesvisa-public-faq-39",
+        "yesvisa-public-faq-67",
+        "yesvisa-public-faq-19",
+        "yesvisa-public-faq-34",
+        "yesvisa-public-faq-75",
+        "yesvisa-public-faq-49"
       ],
-      "review_scope": "六組FAQ重新核對；其他13題及上游歷史快照未重新驗證。"
+      "review_scope": "智慧選店多條件、捷運轉乘、週日與跨店補件及取件。保留原始服務與門市 ID。"
     }
   },
   "exclusions": [

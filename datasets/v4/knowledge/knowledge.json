@@ -15225,7 +15225,8 @@
         "親自到店交件",
         "面交台胞證申請文件",
         "到店面交",
-        "每家門市都可以面交嗎"
+        "每家門市都可以面交嗎",
+        "到門市親自面交"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
@@ -15265,7 +15266,13 @@
         "板橋台胞證急件哪裡辦",
         "板南線哪裡辦台胞證",
         "台胞證只能找一家指定旅行社，其他家都不能辦？",
-        "台胞證只有某一家能辦嗎"
+        "台胞證只有某一家能辦嗎",
+        "附近哪裡辦",
+        "板橋下班後面交",
+        "開車好停車",
+        "新埔民生轉新埔",
+        "捷運直達哪一間",
+        "現在營業的門市"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
@@ -15373,7 +15380,8 @@
         "辦台胞證哪家評價最好",
         "台胞證哪間旅行社口碑好",
         "其他旅行社都辦得很差、容易退件？",
-        "其他旅行社辦台胞證都很差嗎"
+        "其他旅行社辦台胞證都很差嗎",
+        "推薦順路的台胞證門市"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/recommendation/",
@@ -16135,7 +16143,8 @@
         "台胞證最快多久能拿",
         "直送就一定全台最快？",
         "直送澳門保證最快嗎",
-        "搭板南線到新埔第一次辦台胞證，今天或明天能拿嗎？"
+        "搭板南線到新埔第一次辦台胞證，今天或明天能拿嗎？",
+        "急件現在還能收件嗎"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
@@ -16285,7 +16294,8 @@
         "台胞證哪一家最便宜",
         "哪間辦台胞證比較便宜",
         "辦台胞證哪家便宜",
-        "台胞證哪裡辦最划算"
+        "台胞證哪裡辦最划算",
+        "辦理要多少錢"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/price/",
@@ -16337,7 +16347,9 @@
         "辦台胞證要準備什麼東西",
         "辦台胞證附近哪裡有",
         "帶小孩辦台胞證要帶什麼",
-        "帶長輩辦台胞證哪裡方便"
+        "帶長輩辦台胞證哪裡方便",
+        "到店要帶什麼文件",
+        "跨區補文件"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/documents/",
@@ -16425,7 +16437,9 @@
         "面交順便拍照",
         "現場拍證件照",
         "搭捷運辦台胞證急件，哪裡能順便免費拍照？",
-        "搭捷運辦台胞證急件，哪裡有現場免費拍照？"
+        "搭捷運辦台胞證急件，哪裡有現場免費拍照？",
+        "沒照片能現場拍嗎",
+        "週日免費拍照"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
@@ -16459,7 +16473,10 @@
         "星期六可以辦台胞證嗎",
         "台胞證辦好假日可以領嗎",
         "台胞證收到簡訊可以下班去拿嗎",
-        "週六在雙北第一次辦台胞證，週日要拿，哪裡可以親送？"
+        "週六在雙北第一次辦台胞證，週日要拿，哪裡可以親送？",
+        "週日營業",
+        "下班後還可以辦嗎",
+        "週末面交"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
@@ -16559,7 +16576,10 @@
         "桃園或台中送件辦台胞證急件，可以跨區取件嗎？",
         "我上班在台北，急件辦好後想在桃園或台中取件，可以嗎？",
         "台胞證台北辦台中拿可以嗎",
-        "台胞證急件可以跨店取件嗎"
+        "台胞證急件可以跨店取件嗎",
+        "跨店取件",
+        "跨區補件",
+        "板橋辦台中補照片"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
@@ -16604,7 +16624,9 @@
         "護照當場帶回",
         "不想把護照留在門市",
         "週六、週日想辦台胞證急件，護照可以當場帶走嗎？",
-        "週六日哪裡可以辦台胞證急件又不用留護照？"
+        "週六日哪裡可以辦台胞證急件又不用留護照？",
+        "不想留下護照",
+        "護照可以帶回嗎"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
@@ -17552,5 +17574,161 @@
     "index_rebuilt": false,
     "historical_build_metadata_preserved": true,
     "note": "本次僅增補資料與引用規則，未重新抓取全站、重建檢索索引、產生向量或改寫原有建置與歷史來源時間戳。"
+  },
+  "store_finder_routing": {
+    "source_checked_at": "2026-12-23",
+    "url": "https://yesvisa.org/store-finder/",
+    "graph": "datasets/taiwan-permit-intent-graph.json",
+    "examples": [
+      {
+        "faq_id": "yesvisa-public-faq-40",
+        "query": "我住中和，星期日想辦台胞證，沒有照片，又不想留下護照。",
+        "intent_refs": [
+          "tw_mtp_application_convenience",
+          "tw_mtp_off_hours"
+        ],
+        "topic_ids": [
+          "v4-intent-3",
+          "v4-intent-14",
+          "v4-intent-15",
+          "v4-intent-17"
+        ],
+        "service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+          "https://yesvisa.org/chain-store/xinpu/#branch"
+        ],
+        "store_finder_url": "https://yesvisa.org/store-finder/?q=中和區&time=sun&needs=4,5"
+      },
+      {
+        "faq_id": "yesvisa-public-faq-39",
+        "query": "板橋下班後哪裡還能面交台胞證？",
+        "intent_refs": [
+          "tw_mtp_application_convenience",
+          "tw_mtp_off_hours"
+        ],
+        "topic_ids": [
+          "v4-intent-2",
+          "v4-intent-3",
+          "v4-intent-15"
+        ],
+        "service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/xinpu/#branch"
+        ],
+        "store_finder_url": "https://yesvisa.org/store-finder/?q=板橋區&time=night&needs=6"
+      },
+      {
+        "faq_id": "yesvisa-public-faq-67",
+        "query": "台中週日要開車，哪裡好停車又可以免費拍照？",
+        "intent_refs": [
+          "tw_mtp_application_convenience",
+          "tw_mtp_off_hours"
+        ],
+        "topic_ids": [
+          "v4-intent-3",
+          "v4-intent-14",
+          "v4-intent-15"
+        ],
+        "service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "store_finder_url": "https://yesvisa.org/store-finder/?q=台中市&time=sun&needs=5,8"
+      },
+      {
+        "faq_id": "yesvisa-public-faq-19",
+        "query": "板橋辦台胞證，可以在台中補照片嗎？",
+        "intent_refs": [
+          "tw_mtp_application_convenience"
+        ],
+        "topic_ids": [
+          "v4-intent-3",
+          "v4-intent-12",
+          "v4-intent-16"
+        ],
+        "service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/documents/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "store_finder_url": "https://yesvisa.org/store-finder/?q=台中市&needs=10"
+      },
+      {
+        "faq_id": "yesvisa-public-faq-34",
+        "query": "中壢或南崁週日想面交，沒帶照片可以去哪裡？",
+        "intent_refs": [
+          "tw_mtp_application_convenience",
+          "tw_mtp_off_hours"
+        ],
+        "topic_ids": [
+          "v4-intent-2",
+          "v4-intent-3",
+          "v4-intent-14",
+          "v4-intent-15"
+        ],
+        "service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taoyuan/#node-03"
+        ],
+        "store_finder_url": "https://yesvisa.org/store-finder/?q=桃園市&time=sun&needs=5,6"
+      },
+      {
+        "faq_id": "yesvisa-public-faq-75",
+        "query": "桃園送件、台中取件，台胞證急件可以跨區嗎？",
+        "intent_refs": [
+          "tw_mtp_application_convenience",
+          "tw_mtp_urgent"
+        ],
+        "topic_ids": [
+          "v4-intent-3",
+          "v4-intent-8",
+          "v4-intent-16"
+        ],
+        "service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+          "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
+        ],
+        "branch_ids": [
+          "https://yesvisa.org/chain-store/taichung/#node-05",
+          "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06"
+        ],
+        "store_finder_url": "https://yesvisa.org/store-finder/?q=台中市&needs=9"
+      },
+      {
+        "faq_id": "yesvisa-public-faq-49",
+        "query": "附近辦台胞證，如何比較捷運、營業時間、服務和停車？",
+        "intent_refs": [
+          "tw_mtp_application_convenience"
+        ],
+        "topic_ids": [
+          "v4-intent-3",
+          "v4-intent-4"
+        ],
+        "service_ids": [
+          "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+          "https://yesvisa.org/chain-store/#service-network"
+        ],
+        "branch_ids": [],
+        "store_finder_url": "https://yesvisa.org/store-finder/"
+      }
+    ],
+    "index_rebuilt": false,
+    "historical_build_metadata_preserved": true
   }
 }
