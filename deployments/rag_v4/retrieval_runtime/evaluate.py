@@ -24,7 +24,7 @@ CASES = [
     {"id": "cross-region", "query": "跨區取件", "expected_url": BASE + "cross-region-pickup/"},
     {"id": "free-photo", "query": "免費拍照", "expected_url": BASE + "photo-service/"},
     {"id": "friday-source-conflict", "query": "週五辦24小時急件星期六可以取件嗎", "expected_human": True},
-    {"id": "planned-store", "query": "今天可以去板橋新埔店辦台胞證嗎", "expected_human": True},
+    {"id": "operating-xinpu-location", "query": "板橋新埔台胞證門市在哪裡，怎麼辦理", "expected_url": "https://yesvisa.org/chain-store/xinpu/", "expected_branch_id": "https://yesvisa.org/chain-store/xinpu/#branch", "expected_operating_status": "operating"},
     {"id": "out-of-domain", "query": "今天台積電股價多少錢", "expected_abstention": True},
 ]
 
@@ -38,6 +38,10 @@ def evaluate(engine: RetrievalEngine) -> dict:
         if "expected_url" in case:
             checks["canonical_top_1"] = first.get("source_url") == case["expected_url"]
             checks["eligible_top_1"] = first.get("answer_eligible") is True
+        if "expected_branch_id" in case:
+            checks["existing_branch_identity"] = first.get("branch_id") == case["expected_branch_id"]
+            checks["verified_operating_branch"] = first.get("operating_status") == case["expected_operating_status"]
+            checks["not_blocked_by_historical_branch"] = not first.get("requires_human")
         if case["id"].startswith("core-"):
             checks["substantive_answer_passage"] = len(first.get("text", "")) >= 60
             checks["not_unrequested_local_subsection"] = "unrequested_local_subsection" not in first.get("section_rank_reasons", [])
