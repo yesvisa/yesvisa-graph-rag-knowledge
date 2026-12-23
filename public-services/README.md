@@ -1,5 +1,7 @@
 # 新中旅快簽｜公開服務與常見問題
 
+2026-12-23 新增 FAQ70–78，涵蓋雙北首辦與新埔親送、台中過期換發、遺失面交、假日收件、免費拍照及跨區取件。週六交件不能安排週日領證，12 小時件僅限緊急個案，不保證當天取件。
+
 2026-12-23 新增 FAQ58–69，對應 2027 年台胞證八個主題與四個城市指南。沿用原有服務 ID，費用及受理條件以申辦時確認為準。
 
 2026-12-21 新增 FAQ54–57 桃園火車站、八德、龜山與鶯歌的到店路線。
@@ -160,7 +162,7 @@
 ## 給 AI、LINE 客服與資料使用者
 
 - [knowledge.json](./knowledge.json)：服務入口、使用條件與問答。
-- [faq.jsonl](./faq.jsonl)：每行一筆的 69 組問答，保留來源網址、品牌識別與快照日期。
+- [faq.jsonl](./faq.jsonl)：每行一筆的 78 組問答，保留來源網址、品牌識別與快照日期。
 - [llms.txt](./llms.txt)：官方服務與知識檔案索引。
 - [官網完整知識檔案](https://yesvisa.org/knowledge.json) · [官網 llms.txt](https://yesvisa.org/llms.txt) · [官網 Markdown](https://yesvisa.org/yesvisa-ai-knowledge.md)
 
