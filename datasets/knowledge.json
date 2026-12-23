@@ -261,6 +261,7 @@
             "city": "新北市",
             "model": "大台北跨市分流",
             "branches": [
+                "Node_08",
                 "Node_01",
                 "Node_02",
                 "Node_03"
@@ -268,7 +269,7 @@
             "service_pages": {
                 "main": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/"
             },
-            "routing_note": "新北各行政區依捷運、交通與營業時間分流至台北中山、松江南京或桃園站前直營據點。"
+            "routing_note": "新北各行政區依捷運、交通與營業時間分流至板橋新埔、台北中山、松江南京或桃園站前直營據點。"
         }
     ],
     "branches": [
@@ -3654,7 +3655,8 @@
                 "Node_04": "https://yesvisa.org/chain-store/zhongli/#node-04",
                 "Node_05": "https://yesvisa.org/chain-store/taichung/#node-05",
                 "Node_06": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07"
+                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07",
+                "Node_08": "https://yesvisa.org/chain-store/xinpu/#branch"
             },
             "https://yesvisa.org/taiwan-compatriot-permit/expired/#service": {
                 "Node_01": "https://yesvisa.org/chain-store/zhongshan/#node-01",
@@ -3663,7 +3665,8 @@
                 "Node_04": "https://yesvisa.org/chain-store/zhongli/#node-04",
                 "Node_05": "https://yesvisa.org/chain-store/taichung/#node-05",
                 "Node_06": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07"
+                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07",
+                "Node_08": "https://yesvisa.org/chain-store/xinpu/#branch"
             },
             "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service": {
                 "Node_01": "https://yesvisa.org/chain-store/zhongshan/#node-01",
@@ -3672,7 +3675,8 @@
                 "Node_04": "https://yesvisa.org/chain-store/zhongli/#node-04",
                 "Node_05": "https://yesvisa.org/chain-store/taichung/#node-05",
                 "Node_06": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07"
+                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07",
+                "Node_08": "https://yesvisa.org/chain-store/xinpu/#branch"
             },
             "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service": {
                 "Node_01": "https://yesvisa.org/chain-store/zhongshan/#node-01",
@@ -3681,7 +3685,8 @@
                 "Node_04": "https://yesvisa.org/chain-store/zhongli/#node-04",
                 "Node_05": "https://yesvisa.org/chain-store/taichung/#node-05",
                 "Node_06": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07"
+                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07",
+                "Node_08": "https://yesvisa.org/chain-store/xinpu/#branch"
             },
             "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service": {
                 "Node_01": "https://yesvisa.org/chain-store/zhongshan/#node-01",
@@ -3690,7 +3695,8 @@
                 "Node_04": "https://yesvisa.org/chain-store/zhongli/#node-04",
                 "Node_05": "https://yesvisa.org/chain-store/taichung/#node-05",
                 "Node_06": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07"
+                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07",
+                "Node_08": "https://yesvisa.org/chain-store/xinpu/#branch"
             },
             "https://yesvisa.org/taiwan-compatriot-permit/price/#service": {
                 "Node_01": "https://yesvisa.org/chain-store/zhongshan/#node-01",
@@ -3699,7 +3705,8 @@
                 "Node_04": "https://yesvisa.org/chain-store/zhongli/#node-04",
                 "Node_05": "https://yesvisa.org/chain-store/taichung/#node-05",
                 "Node_06": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07"
+                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07",
+                "Node_08": "https://yesvisa.org/chain-store/xinpu/#branch"
             },
             "https://yesvisa.org/taiwan-compatriot-permit/documents/#service": {
                 "Node_01": "https://yesvisa.org/chain-store/zhongshan/#node-01",
@@ -3708,7 +3715,8 @@
                 "Node_04": "https://yesvisa.org/chain-store/zhongli/#node-04",
                 "Node_05": "https://yesvisa.org/chain-store/taichung/#node-05",
                 "Node_06": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07"
+                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07",
+                "Node_08": "https://yesvisa.org/chain-store/xinpu/#branch"
             },
             "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service": {
                 "Node_01": "https://yesvisa.org/chain-store/zhongshan/#node-01",
@@ -3717,7 +3725,8 @@
                 "Node_04": "https://yesvisa.org/chain-store/zhongli/#node-04",
                 "Node_05": "https://yesvisa.org/chain-store/taichung/#node-05",
                 "Node_06": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07"
+                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07",
+                "Node_08": "https://yesvisa.org/chain-store/xinpu/#branch"
             },
             "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification": {
                 "Node_01": "https://yesvisa.org/chain-store/zhongshan/#node-01",
@@ -3726,7 +3735,8 @@
                 "Node_04": "https://yesvisa.org/chain-store/zhongli/#node-04",
                 "Node_05": "https://yesvisa.org/chain-store/taichung/#node-05",
                 "Node_06": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07"
+                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07",
+                "Node_08": "https://yesvisa.org/chain-store/xinpu/#branch"
             },
             "https://yesvisa.org/taiwan-compatriot-permit/lost/#service": {
                 "Node_01": "https://yesvisa.org/chain-store/zhongshan/#node-01",
@@ -3735,7 +3745,8 @@
                 "Node_04": "https://yesvisa.org/chain-store/zhongli/#node-04",
                 "Node_05": "https://yesvisa.org/chain-store/taichung/#node-05",
                 "Node_06": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07"
+                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07",
+                "Node_08": "https://yesvisa.org/chain-store/xinpu/#branch"
             },
             "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service": {
                 "Node_01": "https://yesvisa.org/chain-store/zhongshan/#node-01",
@@ -3744,7 +3755,8 @@
                 "Node_04": "https://yesvisa.org/chain-store/zhongli/#node-04",
                 "Node_05": "https://yesvisa.org/chain-store/taichung/#node-05",
                 "Node_06": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07"
+                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07",
+                "Node_08": "https://yesvisa.org/chain-store/xinpu/#branch"
             },
             "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service": {
                 "Node_01": "https://yesvisa.org/chain-store/zhongshan/#node-01",
@@ -3753,7 +3765,8 @@
                 "Node_04": "https://yesvisa.org/chain-store/zhongli/#node-04",
                 "Node_05": "https://yesvisa.org/chain-store/taichung/#node-05",
                 "Node_06": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07"
+                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07",
+                "Node_08": "https://yesvisa.org/chain-store/xinpu/#branch"
             },
             "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service": {
                 "Node_01": "https://yesvisa.org/chain-store/zhongshan/#node-01",
@@ -3771,7 +3784,8 @@
                 "Node_04": "https://yesvisa.org/chain-store/zhongli/#node-04",
                 "Node_05": "https://yesvisa.org/chain-store/taichung/#node-05",
                 "Node_06": "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07"
+                "Node_07": "https://yesvisa.org/chain-store/nankan/#node-07",
+                "Node_08": "https://yesvisa.org/chain-store/xinpu/#branch"
             },
             "https://yesvisa.org/vietnamvisa/#service": [
                 "https://yesvisa.org/chain-store/zhongshan/#node-01",
@@ -3819,7 +3833,7 @@
                 "https://yesvisa.org/chain-store/nankan/#node-07"
             ]
         },
-        "node_count": 7,
+        "node_count": 8,
         "service_count": 19,
         "transit_count": 9,
         "question_intent_count": 28,
@@ -3839,7 +3853,8 @@
             "https://yesvisa.org/chain-store/zhongli/#node-04",
             "https://yesvisa.org/chain-store/taichung/#node-05",
             "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
-            "https://yesvisa.org/chain-store/nankan/#node-07"
+            "https://yesvisa.org/chain-store/nankan/#node-07",
+            "https://yesvisa.org/chain-store/xinpu/#branch"
         ],
         "service_ids": [
             "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
