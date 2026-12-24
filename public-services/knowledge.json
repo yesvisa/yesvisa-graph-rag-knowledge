@@ -2211,7 +2211,7 @@
     {
       "id": "yesvisa-public-faq-70",
       "question": "雙北第一次辦台胞證，今天或明天要拿，可以去哪裡親送？",
-      "answer": "新中旅快簽雙北三店可親送。平日松江南京 09:00、中山 10:00、板橋新埔 10:30 開門。搭板南線可到新埔站 4 號出口方向的三猿廣場 B1。請在工作日上午 11 點前到店。台灣出生且符合首辦資格者，明天要拿優先評估 24 小時件 NT$3,600。今天要拿可先用 LINE 詢問 12 小時件 NT$4,100，僅限緊急個案，不保證當日取件。",
+      "answer": "新中旅快簽雙北三店都可親送首辦急件。平日松江南京 09:00、中山 10:00、板橋新埔 10:30 開門。搭板南線到新埔站（BL08），往 4 號出口進三猿廣場 B1，全聯旁即可面交。請於工作日上午 11 點前到店。台灣出生、符合首辦資格者，隔天要拿優先評估 24 小時件 NT$3,600。當天要拿的 12 小時件 NT$4,100 限緊急個案，須先確認文件、名額和取件時間，無法保證當天領證。",
       "question_variants": [
         "雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？"
       ],
@@ -2221,10 +2221,11 @@
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/#urgent-case-guide",
         "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/",
         "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/",
-        "https://yesvisa.org/chain-store/xinpu/"
+        "https://yesvisa.org/chain-store/xinpu/",
+        "https://yesvisa.org/taipei-taiwan-compatriot-permit/"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-23",
+      "snapshot_date": "2026-12-24",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
@@ -2245,7 +2246,7 @@
       ],
       "intent_ref": "tw_mtp_urgent",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-23",
+      "source_checked_at": "2026-12-24",
       "conditions": [
         "急件須由門市依文件、受理日與取件安排確認。週末及國定假日不計製證工作天，特殊營業日期以當期公告為準。"
       ]
@@ -2253,7 +2254,7 @@
     {
       "id": "yesvisa-public-faq-71",
       "question": "台胞證過期換發，2到3個工作天要拿，雙北以外哪裡能辦？",
-      "answer": "可親送新中旅快簽台中西區台灣大道店或北屯文心崇德店。台灣出生且能繳回舊證者，換發 2 天件 NT$4,000，請於工作日上午 11 點前到店。3 天件 NT$3,500，可在營業時間內交件。正式收件當天、週末與國定假日不計入製證工作天。請先確認能否受理及取件日期。",
+      "answer": "可親送新中旅快簽台中西區台灣大道店或北屯文心崇德店。台灣大道店的導航門牌是臺中市西區臺灣大道二段300號之3，辦公室在 B 棟 9 樓之 3。台灣出生且能繳回舊證者，換發 2 天件 NT$4,000，請於工作日上午 11 點前到店。3 天件 NT$3,500，可在營業時間內交件。正式收件當天、週末與國定假日不計入製證工作天。請先確認能否受理及取件日期。",
       "question_variants": [],
       "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/renewal/expired/",
       "page_title": "台中台胞證過期換發｜今天辦，哪天可以拿",
@@ -2265,7 +2266,7 @@
         "https://yesvisa.org/chain-store/wenxin-chongde-store/"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-23",
+      "snapshot_date": "2026-12-24",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taichung-taiwan-compatriot-permit/renewal/",
@@ -2281,7 +2282,7 @@
       ],
       "intent_ref": "tw_mtp_urgent",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-23",
+      "source_checked_at": "2026-12-24",
       "conditions": [
         "急件須由門市依文件、受理日與取件安排確認。週末及國定假日不計製證工作天，特殊營業日期以當期公告為準。"
       ]
@@ -2289,17 +2290,20 @@
     {
       "id": "yesvisa-public-faq-72",
       "question": "台胞證遺失，24 小時內要拿，可以到門市面交補辦嗎？",
-      "answer": "台胞證遺失可到新中旅快簽八個直營據點面交補辦。先用 LINE 告知舊證是否仍有效、出發時間與希望取件的門市。請帶有效護照和身分證到店，現場可填遺失表格。要評估 24 小時件，請於工作日上午 11 點前到店，由門市確認資格、文件和領證時間，不能保證從詢問起算 24 小時內拿到。",
+      "answer": "新中旅快簽八個直營據點都可面交補辦。台灣出生、在台灣遺失有效台胞證且文件齊全者，可申請評估 24 小時件（1 個工作天），費用 NT$5,500。請帶有效護照與身分證，工作日上午 11 點前到店填寫遺失表。先用 LINE 告知舊證效期及最晚用證時間，門市確認受理後再約定領證時間。遇假日或補件可能順延，無法保證從詢問起 24 小時內領證。",
       "question_variants": [
         "台胞證遺失，24小時內要拿，哪裡可以門市面交補辦？"
       ],
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#urgent-case-guide",
       "page_title": "2027 台胞證急件｜12 小時、24 小時與 2 至 4 天的費用及條件",
       "sources": [
-        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#urgent-case-guide"
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#urgent-case-guide",
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/",
+        "https://yesvisa.org/chain-store/"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-23",
+      "snapshot_date": "2026-12-24",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
@@ -2322,7 +2326,7 @@
       ],
       "intent_ref": "tw_mtp_urgent",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-23",
+      "source_checked_at": "2026-12-24",
       "conditions": [
         "急件須由門市依文件、受理日與取件安排確認。週末及國定假日不計製證工作天，特殊營業日期以當期公告為準。"
       ]
@@ -2330,17 +2334,18 @@
     {
       "id": "yesvisa-public-faq-73",
       "question": "週六、週日想辦台胞證急件，護照可以當場帶走嗎？",
-      "answer": "新中旅快簽一般臨櫃案件可在查驗後當場帶回護照。一般週六八店可收件，週日可選中山、松江南京、板橋新埔、桃園站前或台中文心崇德，通常為 11:00–16:00。週末收件不代表當日製證，不能將週六送件安排成週日領證。2026 年 12 月 25、26 日八店公休，12 月 27 日八店特別營業 11:00–16:00。",
+      "answer": "一般週六新中旅快簽八店可收件，週日可選中山、松江南京、板橋新埔、桃園站前或台中文心崇德，通常為 11:00–16:00。一般臨櫃案件查驗後可當場帶回護照。週末不計製證工作天，週六送件無法安排週日領證。2026 年 12 月 25、26 日八店公休，12 月 27 日（週日）八店 11:00–16:00 特別營業。",
       "question_variants": [
         "週六日哪裡可以辦台胞證急件又不用留護照？"
       ],
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#urgent-case-guide",
       "page_title": "2027 台胞證急件｜12 小時、24 小時與 2 至 4 天的費用及條件",
       "sources": [
-        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#urgent-case-guide"
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#urgent-case-guide",
+        "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-23",
+      "snapshot_date": "2026-12-24",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
@@ -2364,7 +2369,7 @@
       ],
       "intent_ref": "tw_mtp_off_hours",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-23",
+      "source_checked_at": "2026-12-24",
       "conditions": [
         "急件須由門市依文件、受理日與取件安排確認。週末及國定假日不計製證工作天，特殊營業日期以當期公告為準。"
       ]
