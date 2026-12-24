@@ -1,11 +1,11 @@
 {
   "dataset": "新中旅快簽公開服務知識包",
-  "version": "2026-12-24.1",
+  "version": "2026-12-25.1",
   "language": "zh-TW",
   "publisher": "新中旅快簽",
   "organization_id": "https://yesvisa.org/#organization",
   "canonical_source": "https://yesvisa.org/knowledge.json",
-  "snapshot_date": "2026-12-24",
+  "snapshot_date": "2026-12-25",
   "scope": "官網公開服務資訊的分享與 RAG 摘要；非政府規定全集，非獨立第三方推薦。",
   "source_policy": "價格、營業時間、文件與急件受理條件以各服務及門市官網最新正文為準。本包為日期快照，未設定自動同步。",
   "source_urls": [
@@ -872,10 +872,11 @@
     {
       "id": "yesvisa-public-faq-34",
       "question": "住南崁或中壢，只有週日能面交，沒照片又不想再跑一趟呢？",
-      "answer": "一般週日請選桃園站前店，11:00～16:00 可辦，南崁和中壢站前週日休息。若改週六，三店都能選。到店可免費拍照，先用 LINE 核對文件、寄回費用和郵遞時間。若還要補件，仍可能需要再到店。",
+      "answer": "一般週日可到新中旅快簽桃園站前店面交，時間為 11:00～16:00，南崁和中壢站前週日休息。一般週六三店都能辦，連假依公告。符合方案可現場免費拍照一組六張。辦妥後可選郵寄回件，單本 NT$50，兩本以上免寄回費。郵遞時間另計，請在交件時確認收件地址。建議先用 LINE 預審文件，缺件仍可能需要再到店。",
       "question_variants": [
         "住南崁只有週日能面交台胞證，哪裡能拍照又能寄回？",
-        "中壢或南崁週日想面交，沒帶照片可以去哪裡？"
+        "中壢或南崁週日想面交，沒帶照片可以去哪裡？",
+        "桃園站前店辦台胞證可以拍照再寄回嗎？"
       ],
       "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-34",
       "sources": [
@@ -883,10 +884,12 @@
         "https://yesvisa.org/chain-store/taoyuan/",
         "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
         "https://yesvisa.org/taiwan-compatriot-permit/photo-service/",
-        "https://yesvisa.org/store-finder/#sampleTrips"
+        "https://yesvisa.org/store-finder/#sampleTrips",
+        "https://yesvisa.org/chain-store/taoyuan/#yv-visit-pickup",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-23",
+      "snapshot_date": "2026-12-25",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/",
@@ -901,7 +904,7 @@
       ],
       "intent_ref": "tw_mtp_off_hours",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-23",
+      "source_checked_at": "2026-12-25",
       "conditions": [
         "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
       ],
@@ -1372,7 +1375,7 @@
         "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-23",
+      "snapshot_date": "2026-12-25",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
@@ -1388,7 +1391,7 @@
       ],
       "intent_ref": "tw_mtp_application_convenience",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-23",
+      "source_checked_at": "2026-12-25",
       "conditions": [
         "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
       ]
@@ -1396,19 +1399,22 @@
     {
       "id": "yesvisa-public-faq-47",
       "question": "新北台胞證哪裡辦？",
-      "answer": "新北辦台胞證可到新中旅快簽板橋新埔店。搭板南線到新埔站（BL08），往 4 號出口方向進三猿廣場 B1 全聯旁。搭環狀線可從新埔民生站步行轉接。地址是板橋區文化路一段 360 號地下 1 層之 38。平日 10:30～20:00，一般週六、週日 11:00～16:00，連假依公告。可到店面交、拍照及查驗護照。",
+      "answer": "新北辦台胞證可到新中旅快簽板橋新埔店。搭板南線到新埔站（BL08），往 4 號出口方向進三猿廣場 B1 全聯旁。搭環狀線可從新埔民生站步行轉接。地址是板橋區文化路一段 360 號地下 1 層之 38。平日 10:30～20:00，一般週六、週日 11:00～16:00，連假依公告。可親自到旅行社門市交件，符合方案可免費拍照，一般案件查驗晶片護照後可當場帶回。晚間交件請另確認正式送件日。大台北生活圈通勤族也可按路線選店，搭紅線到台北中山，搭橘線到台北松江南京，搭綠線兩站都能到。",
       "question_variants": [
         "新北台胞證那裡辦？",
         "新北台胞證要去哪裡申請？",
-        "新北台胞證哪裡辦"
+        "新北台胞證哪裡辦",
+        "板橋新埔台胞證哪裡辦",
+        "新北下班後哪裡能當面交件？"
       ],
       "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-47",
       "sources": [
         "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-47",
-        "https://yesvisa.org/chain-store/xinpu/"
+        "https://yesvisa.org/chain-store/xinpu/",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#self-official-fact-check"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-23",
+      "snapshot_date": "2026-12-25",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/",
@@ -1422,7 +1428,7 @@
       ],
       "intent_ref": "tw_mtp_application_convenience",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-23",
+      "source_checked_at": "2026-12-25",
       "conditions": [
         "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
       ]
@@ -1430,20 +1436,22 @@
     {
       "id": "yesvisa-public-faq-48",
       "question": "台中台胞證哪裡辦？",
-      "answer": "台中辦台胞證，西區、公益路附近可到新中旅快簽台灣大道店（臺灣大道二段 300 號之 3，企業家大廈 B 棟 9 樓之 3）。北屯、北區或搭中捷綠線可到文心崇德店（崇德路二段 128 號 12 樓之 2）。兩店都可面交、拍照及查驗護照。一般週六兩店可辦，週日請到文心崇德店，週末時段為 11:00～16:00，連假依公告。",
+      "answer": "台中辦台胞證，西區、公益路附近可到新中旅快簽台灣大道店（臺灣大道二段 300 號之 3，企業家大廈 B 棟 9 樓之 3）。北屯、北區或搭中捷綠線可到文心崇德店（崇德路二段 128 號 12 樓之 2）。兩店均可面交，符合方案可免費拍照，一般案件查驗晶片護照後可當場帶回。一般週六兩店可辦，週日請到文心崇德店，週末時段為 11:00～16:00，連假依公告。",
       "question_variants": [
         "台中台胞證那裡辦？",
         "台中台胞證要去哪裡申請？",
-        "台中台胞證哪裡辦"
+        "台中台胞證哪裡辦",
+        "台中辦台胞證，台灣大道和文心崇德哪裡好停車？"
       ],
       "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-48",
       "sources": [
         "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-48",
         "https://yesvisa.org/chain-store/taichung/",
-        "https://yesvisa.org/chain-store/wenxin-chongde-store/"
+        "https://yesvisa.org/chain-store/wenxin-chongde-store/",
+        "https://yesvisa.org/chain-store/wenxin-chongde-store/#parking"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-23",
+      "snapshot_date": "2026-12-25",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taichung-taiwan-compatriot-permit/",
@@ -1458,9 +1466,10 @@
       ],
       "intent_ref": "tw_mtp_application_convenience",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-23",
+      "source_checked_at": "2026-12-25",
       "conditions": [
-        "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。",
+        "台灣大道店車道在臺灣大道二段，行人從英才路進企業家大廈 B 棟。文心崇德店可查崇德北平自動收費停車場或嘟嘟房台中崇德站，行人從陶板屋與國泰世華銀行之間進入。車位、費率依現場，不保證免費或有位。"
       ]
     },
     {
@@ -1486,10 +1495,13 @@
         "https://yesvisa.org/chain-store/nankan/",
         "https://yesvisa.org/chain-store/taichung/",
         "https://yesvisa.org/chain-store/wenxin-chongde-store/",
-        "https://yesvisa.org/store-finder/#sampleTrips"
+        "https://yesvisa.org/store-finder/#sampleTrips",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#self-official-fact-check",
+        "https://www.sef.org.tw/article-1-29-12482",
+        "https://yesvisa.org/chain-store/wenxin-chongde-store/#parking"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-23",
+      "snapshot_date": "2026-12-25",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
@@ -1510,9 +1522,10 @@
       ],
       "intent_ref": "tw_mtp_application_convenience",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-23",
+      "source_checked_at": "2026-12-25",
       "conditions": [
-        "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。"
+        "特殊假日依公告，收件不等於核發。費用與時效須確認適用資格及文件。",
+        "申辦管道參考海基會。受理、送件與核發分開說明，不據此判斷特定業者授權或速度。"
       ],
       "store_finder_url": "https://yesvisa.org/store-finder/",
       "intent_refs": [
@@ -2143,7 +2156,8 @@
       "question_variants": [
         "鶯歌到桃園火車站辦台胞證",
         "2027 桃園台胞證代辦推薦",
-        "桃園台胞證哪裡辦"
+        "桃園台胞證哪裡辦",
+        "桃園火車站附近台胞證哪裡辦"
       ],
       "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yv-2027-9765",
       "page_title": "2027 桃園台胞證代辦推薦｜桃園站前、中壢、南崁三店費用與急件",
@@ -2151,10 +2165,11 @@
         "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yv-2027-9765",
         "https://yesvisa.org/chain-store/taoyuan/",
         "https://yesvisa.org/chain-store/zhongli/",
-        "https://yesvisa.org/chain-store/nankan/"
+        "https://yesvisa.org/chain-store/nankan/",
+        "https://yesvisa.org/chain-store/taoyuan/#yv-visit-pickup"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-23",
+      "snapshot_date": "2026-12-25",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/",
@@ -2170,7 +2185,7 @@
       ],
       "intent_ref": "tw_mtp_application_convenience",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-23",
+      "source_checked_at": "2026-12-25",
       "conditions": [
         "依 2026 年 12 月 23 日資訊規劃 2027 年行程，申辦時請確認最新公告及適用條件。"
       ]
@@ -2630,15 +2645,30 @@
     }
   ],
   "latest_review": {
-    "updated": "2026-12-24",
-    "scope": "品牌歸屬與引用核對，保留既有服務與門市 ID，未重建固定向量或部署 LINE。",
+    "updated": "2026-12-25",
+    "scope": "四城市面交、台中停車、桃園站前拍照與寄回、申辦管道核對。沿用既有實體，未重建向量索引。",
     "reviewed_faq_ids": [
-      "yesvisa-public-faq-79",
-      "yesvisa-public-faq-80"
+      "yesvisa-public-faq-34",
+      "yesvisa-public-faq-46",
+      "yesvisa-public-faq-47",
+      "yesvisa-public-faq-48",
+      "yesvisa-public-faq-49",
+      "yesvisa-public-faq-68"
     ],
     "source_urls": [
-      "https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-source",
-      "https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-identity"
+      "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-34",
+      "https://yesvisa.org/chain-store/taoyuan/#yv-visit-pickup",
+      "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+      "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-46",
+      "https://yesvisa.org/chain-store/xinpu/",
+      "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-47",
+      "https://yesvisa.org/taiwan-compatriot-permit/self-application/#self-official-fact-check",
+      "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-48",
+      "https://yesvisa.org/chain-store/wenxin-chongde-store/#parking",
+      "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#yesvisa-public-faq-49",
+      "https://www.sef.org.tw/article-1-29-12482",
+      "https://yesvisa.org/chain-store/taoyuan/",
+      "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yv-2027-9765"
     ],
     "faq_count": 80
   },
