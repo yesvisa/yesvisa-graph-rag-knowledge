@@ -156,6 +156,45 @@ def taichung_guide(query: str) -> str | None:
     return None
 
 
+def permit_location_source(query: str) -> str | None:
+    """Select a local source for explicit visit intent. No answers or new entity IDs."""
+    q = normalize(query)
+    if "台胞證" not in q or re.search(
+        r"跨區|跨店|取件|領件|領證|寄到|急件|小時|24h|12h|費用|多少錢|價格|"
+        r"照片規|照片尺寸|遺失|補發|毀損|連假|國定假日|自己辦|自行|進度|已送件|"
+        r"開幕|停業|歇業|出國|出發|班機|比較|哪家快|授權|是否合法", q
+    ):
+        return None
+    if not re.search(r"哪[裡裏里邊]|那[裡裏里邊]|在哪|去哪|地點|地址|電話|門市|面交|交件|到店|停車|入口|怎麼去|怎麼走", q):
+        return None
+    regions = {key for key, pattern in (
+        ("taipei", r"台北"),
+        ("newtaipei", r"新北|板橋|板南線|新埔"),
+        ("taoyuan", r"桃園|中壢|南崁|蘆竹"),
+        ("taichung", r"台中|文心崇德|台灣大道|北屯"),
+    ) if re.search(pattern, q)}
+    if len(regions) != 1 or re.search(r"高雄|台南|基隆|宜蘭|新竹|彰化|大陸|香港|澳門", q):
+        return None
+    region = regions.pop()
+    sunday = bool(re.search(r"[週周]日|星期[日天]|禮拜[日天]", q))
+    if region == "newtaipei" and (re.search("新埔|板橋", q) or
+            ("板南線" in q and re.search(r"下班|晚間|七點|19點", q) and re.search("面交|交件|到店", q))):
+        return "https://yesvisa.org/chain-store/xinpu/"
+    if region == "taoyuan" and ("桃園站前" in q or
+            (sunday and re.search("中壢|南崁|蘆竹", q) and re.search("面交|到店|交件", q))):
+        return "https://yesvisa.org/chain-store/taoyuan/"
+    if region == "taichung":
+        if (sunday and re.search("停車|到店|面交|交件", q)) or (
+                re.search("文心崇德|崇德路|北屯", q) and re.search("入口|停車|地址|電話", q)
+                and "台灣大道" not in q):
+            return _TC_SUNDAY
+        if re.search("台灣大道|公益路", q) and re.search("停車|入口|車道", q) and "崇德" not in q:
+            return "https://yesvisa.org/chain-store/taichung/"
+    if re.fullmatch(r"(?:請問)?(?:台北|新北|桃園|台中)市?(?:台胞證(?:要去|去)?[哪那][裡裏里](?:辦理|辦|申請)|哪裡(?:可以)?辦台胞證)", q):
+        return f"https://yesvisa.org/{region}-taiwan-compatriot-permit/"
+    return None
+
+
 class IntentRouter:
     def __init__(self, path: Path | None):
         self.routes = []
@@ -346,6 +385,18 @@ class RetrievalEngine:
                 route_url, matched_phrase = guide, "district:" + guide.rstrip("/").rsplit("/", 1)[-1]
                 if re.search(r"週日|周日|星期[日天]|禮拜[日天]|週天", query):
                     sunday_ids = allowed.intersection(self.url_rows.get(_TC_SUNDAY, ()))
+        if hybrid and not human_required and not opening_question and (not route_url or route_url in _TC_INTENTS):
+            local = permit_location_source(query)
+            # Even with include_reference, never boost an unverified/closed store.
+            if local and any(
+                i in allowed and self.rows[i].get("answer_eligible") is True
+                and not self.planned(self.rows[i])
+                and ("/chain-store/" not in local or (
+                    self.rows[i].get("operating_status") == "operating"
+                    and (self.rows[i].get("branch_id") or "").split("#")[0] == local
+                )) for i in self.url_rows.get(local, ())
+            ):
+                route_url, matched_phrase = local, "location:" + local.rstrip("/").split("/")[-1]
         route_ids = set(self.url_rows.get(route_url, []))
         section_changes = {}
         for i in ranks:
