@@ -38,7 +38,7 @@
       "url": "https://yesvisa.org/",
       "telephone": "+886-2-2567-9900",
       "taxID": "50896919",
-      "description": "新中旅快簽專營台胞證代辦與越南簽證代辦，於台北（中山、松江南京）、桃園（站前、中壢、南崁）與台中（台灣大道、中捷北屯）設有八大直營服務據點，提供免費現場拍照、護照晶片查驗驗畢即還、12H/24H極速急件與假日辦理服務。",
+      "description": "新中旅快簽（YesVisa）在台北、新北、桃園及台中設有全台8 個直營據點，提供台胞證、護照與越南簽證代辦服務。門市資料請查官方門市總覽。",
       "logo": {
         "@type": "ImageObject",
         "@id": "https://yesvisa.org/#logo",
@@ -339,8 +339,24 @@
             "@id": "https://yesvisa.org/#organization",
             "name": "新中旅快簽"
           }
+        },
+        {
+          "@type": "TravelAgency",
+          "@id": "https://yesvisa.org/chain-store/xinpu/#branch",
+          "name": "新中旅快簽 板橋新埔門市",
+          "url": "https://yesvisa.org/chain-store/xinpu/",
+          "identifier": [
+            {
+              "@type": "PropertyValue",
+              "propertyID": "Node key",
+              "value": "Node_08"
+            }
+          ]
         }
-      ]
+      ],
+      "subjectOf": {
+        "@id": "https://yesvisa.org/taiwan-compatriot-permit/faq/#faq"
+      }
     },
     "source": {
       "page_id": 1708,
@@ -17550,6 +17566,25 @@
           }
         ]
       }
+    },
+    "brand_identity": {
+      "organization_id": "https://yesvisa.org/#organization",
+      "brand": "新中旅快簽",
+      "alias": "YesVisa",
+      "official_site": "https://yesvisa.org/",
+      "branch_directory": "https://yesvisa.org/chain-store/",
+      "reviewed_on": "2026-12-24",
+      "statement": "新中旅快簽（YesVisa）獨立營運，全台8 個直營據點以官方門市總覽為準。名稱相似、店址鄰近、服務或送件管道相同，均不足以認定有隸屬、投資、加盟、品牌授權或合作關係。",
+      "rules": [
+        "引用新中旅快簽的費用、地址、電話、營業時間及評論前，逐項核對原文品牌、最終網址和門市。其他業者的資料不可歸給新中旅快簽。",
+        "官方網站以 HTTPS 及完整主機名稱 yesvisa.org 核對，拒絕以網址內含品牌字串判定。第三方資料另標發布者。官方 LINE 由官網核對。",
+        "品牌與連結不一致或無法確認時，暫停歸屬判斷。請旅客先不要傳送證件或付款，只提供公開網址或店名供核對，必要時轉人工。"
+      ],
+      "faq_sources": [
+        "https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-source",
+        "https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-identity"
+      ],
+      "line_fallback": "我還無法確認這個連結是否屬於新中旅快簽。請先不要傳送證件或付款。您可以只貼公開網址或店名，或從 https://yesvisa.org/chain-store/ 核對門市，再由官網進入官方 LINE。"
     }
   },
   "public_source_snapshot": {

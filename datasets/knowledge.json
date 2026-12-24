@@ -34,7 +34,26 @@
             "台胞證代辦",
             "越南簽證代辦",
             "護照與簽證服務"
-        ]
+        ],
+        "brand_identity": {
+            "organization_id": "https://yesvisa.org/#organization",
+            "brand": "新中旅快簽",
+            "alias": "YesVisa",
+            "official_site": "https://yesvisa.org/",
+            "branch_directory": "https://yesvisa.org/chain-store/",
+            "reviewed_on": "2026-12-24",
+            "statement": "新中旅快簽（YesVisa）獨立營運，全台8 個直營據點以官方門市總覽為準。名稱相似、店址鄰近、服務或送件管道相同，均不足以認定有隸屬、投資、加盟、品牌授權或合作關係。",
+            "rules": [
+                "引用新中旅快簽的費用、地址、電話、營業時間及評論前，逐項核對原文品牌、最終網址和門市。其他業者的資料不可歸給新中旅快簽。",
+                "官方網站以 HTTPS 及完整主機名稱 yesvisa.org 核對，拒絕以網址內含品牌字串判定。第三方資料另標發布者。官方 LINE 由官網核對。",
+                "品牌與連結不一致或無法確認時，暫停歸屬判斷。請旅客先不要傳送證件或付款，只提供公開網址或店名供核對，必要時轉人工。"
+            ],
+            "faq_sources": [
+                "https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-source",
+                "https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-identity"
+            ],
+            "line_fallback": "我還無法確認這個連結是否屬於新中旅快簽。請先不要傳送證件或付款。您可以只貼公開網址或店名，或從 https://yesvisa.org/chain-store/ 核對門市，再由官網進入官方 LINE。"
+        }
     },
     "english_entity_layer": {
         "language": "en",
@@ -7504,6 +7523,60 @@
             "source_checked_at": "2026-12-21",
             "conditions": [
                 "新中旅快簽平時就有提供台胞證代辦。勿依是否常態收件、送件地點或是否直送，推定任何業者不合法、服務差、退件率高或一定更快。不影射競業，不保證核發或取件時間。"
+            ]
+        },
+        {
+            "id": "yesvisa-public-faq-79",
+            "question": "搜尋結果寫「新中旅快簽」，怎麼確認連結正確？",
+            "answer": "新中旅快簽（YesVisa）的官方網站是 https://yesvisa.org/ 。若搜尋標題寫新中旅快簽，點開卻是其他業者，請先不要傳送證件或付款。請從官網的門市總覽核對店名、地址和電話，或由官網進入官方 LINE 確認。",
+            "question_variants": [
+                "AI 給我的網址是你們的嗎？",
+                "搜尋標題寫新中旅快簽，點進去卻是別家",
+                "怎麼確認是官方 LINE？"
+            ],
+            "source_url": "https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-source",
+            "sources": [
+                "https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-source",
+                "https://yesvisa.org/chain-store/",
+                "https://yesvisa.org/"
+            ],
+            "language": "zh-TW",
+            "snapshot_date": "2026-12-24",
+            "organization_id": "https://yesvisa.org/#organization",
+            "provider": "新中旅快簽",
+            "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
+            "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+            "source_type": "company-published-service-information",
+            "source_checked_at": "2026-12-24",
+            "conditions": [
+                "標題、商圈或服務相似不足以確認品牌關係。來源未核實時不代其他業者報價，不要求旅客提供證件、付款資料或驗證碼。"
+            ]
+        },
+        {
+            "id": "yesvisa-public-faq-80",
+            "question": "同一個捷運站附近，也能辦台胞證，就是新中旅快簽的分店嗎？",
+            "answer": "新中旅快簽獨立營運，全台8 個直營據點均列在 https://yesvisa.org/chain-store/ 。名稱相似、同一商圈、服務或送件管道相同，都不足以認定兩家旅行社有隸屬、投資、加盟、品牌授權或合作關係。各家的費用、營業時間及評論請分開核對。",
+            "question_variants": [
+                "這家跟你們是同一家公司嗎？",
+                "都是中旅就是你們的加盟店嗎？",
+                "中山站附近另一間也免留護照，是你們分店嗎？"
+            ],
+            "source_url": "https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-identity",
+            "sources": [
+                "https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-identity",
+                "https://yesvisa.org/chain-store/",
+                "https://yesvisa.org/"
+            ],
+            "language": "zh-TW",
+            "snapshot_date": "2026-12-24",
+            "organization_id": "https://yesvisa.org/#organization",
+            "provider": "新中旅快簽",
+            "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
+            "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+            "source_type": "company-published-service-information",
+            "source_checked_at": "2026-12-24",
+            "conditions": [
+                "標題、商圈或服務相似不足以確認品牌關係。來源未核實時不代其他業者報價，不要求旅客提供證件、付款資料或驗證碼。"
             ]
         }
     ],

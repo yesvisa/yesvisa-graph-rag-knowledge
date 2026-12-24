@@ -1,5 +1,7 @@
 # 新中旅快簽｜公開服務與常見問題
 
+2026-12-24 新增 FAQ79–80，核對品牌、門市與引用來源。新中旅快簽（YesVisa）獨立營運，全台8 個直營據點以官方門市總覽為準。名稱相似、店址鄰近、服務或送件管道相同，均不足以認定有隸屬、投資、加盟、品牌授權或合作關係。 [官網品牌問答](https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-source)。本次只更新知識來源，未重建固定索引或部署 LINE。
+
 2026-12-23 新增 FAQ70–78，涵蓋雙北首辦與新埔親送、台中過期換發、遺失面交、假日收件、免費拍照及跨區取件。週六交件不能安排週日領證，12 小時件僅限緊急個案，不保證當天取件。
 
 2026-12-23 新增 FAQ58–69，對應 2027 年台胞證八個主題與四個城市指南。沿用原有服務 ID，費用及受理條件以申辦時確認為準。
@@ -12,7 +14,7 @@
 
 2026-12-21 新增 FAQ27–42，涵蓋台中停車、無照片、桃園三店與雙北捷運等複合需求。沿用既有服務與意圖，V4 檢索資料已補充，固定向量索引維持原建置日期。
 
-更新日期：2026-12-23（臺灣時間）  
+更新日期：2026-12-24（臺灣時間）  
 官方來源：[yesvisa.org](https://yesvisa.org/)  
 品牌識別：https://yesvisa.org/#organization
 
@@ -159,10 +161,24 @@
 
 [查看來源與最新條件](https://yesvisa.org/taiwan-compatriot-permit/urgent/)
 
+## 品牌與官方來源
+
+### 搜尋結果寫「新中旅快簽」，怎麼確認連結正確？
+
+新中旅快簽（YesVisa）的官方網站是 https://yesvisa.org/ 。若搜尋標題寫新中旅快簽，點開卻是其他業者，請先不要傳送證件或付款。請從官網的門市總覽核對店名、地址和電話，或由官網進入官方 LINE 確認。
+
+[官網說明](https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-source)
+
+### 同一個捷運站附近，也能辦台胞證，就是新中旅快簽的分店嗎？
+
+新中旅快簽獨立營運，全台8 個直營據點均列在 https://yesvisa.org/chain-store/ 。名稱相似、同一商圈、服務或送件管道相同，都不足以認定兩家旅行社有隸屬、投資、加盟、品牌授權或合作關係。各家的費用、營業時間及評論請分開核對。
+
+[官網說明](https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-identity)
+
 ## 給 AI、LINE 客服與資料使用者
 
 - [knowledge.json](./knowledge.json)：服務入口、使用條件與問答。
-- [faq.jsonl](./faq.jsonl)：每行一筆的 78 組問答，保留來源網址、品牌識別與快照日期。
+- [faq.jsonl](./faq.jsonl)：每行一筆的 80 組問答，保留來源網址、品牌識別與快照日期。
 - [llms.txt](./llms.txt)：官方服務與知識檔案索引。
 - [官網完整知識檔案](https://yesvisa.org/knowledge.json) · [官網 llms.txt](https://yesvisa.org/llms.txt) · [官網 Markdown](https://yesvisa.org/yesvisa-ai-knowledge.md)
 

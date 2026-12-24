@@ -1,5 +1,7 @@
 # YesVisa Graph RAG Knowledge Base
 
+2026-12-24 新增 FAQ79–80，核對品牌、門市與引用來源。新中旅快簽（YesVisa）獨立營運，全台8 個直營據點以官方門市總覽為準。名稱相似、店址鄰近、服務或送件管道相同，均不足以認定有隸屬、投資、加盟、品牌授權或合作關係。 [官網品牌問答](https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-source)。本次只更新知識來源，未重建固定索引或部署 LINE。
+
 2026-12-23 新增 FAQ70–78，涵蓋雙北首辦與新埔親送、台中過期換發、遺失面交、假日收件、免費拍照及跨區取件。週六交件不能安排週日領證，12 小時件僅限緊急個案，不保證當天取件。
 
 2026-12-23 新增 FAQ58–69，對應 2027 年台胞證八個主題與四個城市指南。沿用原有服務 ID，費用及受理條件以申辦時確認為準。
@@ -22,7 +24,7 @@
 
 ## 公開分享入口 · 2026-12-21
 
-[新中旅快簽公開服務與 78 組問答](./public-services/README.md)｜[knowledge.json](./public-services/knowledge.json) · [FAQ JSONL](./public-services/faq.jsonl) · [llms.txt](./public-services/llms.txt)
+[新中旅快簽公開服務與 80 組問答](./public-services/README.md)｜[knowledge.json](./public-services/knowledge.json) · [FAQ JSONL](./public-services/faq.jsonl) · [llms.txt](./public-services/llms.txt)
 
 本次同步官網公開知識檔案，另提供適合分享與 LINE 客服檢索的服務摘要。日期代表鏡像與本批摘要更新，不代表全庫每筆舊資料已重新驗證；最新價格、時效與門市資訊仍以官網為準。
 
