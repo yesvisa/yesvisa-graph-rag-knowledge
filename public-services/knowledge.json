@@ -153,29 +153,32 @@
     {
       "id": "yesvisa-public-faq-07",
       "question": "台胞證特急件怎麼辦？哪裡辦比較快？",
-      "answer": "新中旅快簽可依案件評估 12 小時、24 小時、2 天、3 天及 4 天急件方案。請先提供所在城市、申辦類型、可到店時間，以及最晚需要拿到證件的日期與時間。辦理 12 小時、24 小時或 2 天件，工作日上午 11:00 前到店即可，再由門市完成文件查驗。可向交通順路的直營門市確認當日可受理方案、文件及取件安排；實際完成時間依案件資格、文件完整度、審查與當日作業狀況確認。收到完成通知後，再到約定門市取件。",
+      "answer": "不保證當天取件。先確認最晚領證時間、案件類型及可到店時間，再比較送件、轉乘和實際取件時間。12 小時及 24 小時急件請提早到店，預留查驗時間，於工作日上午 11 點前到店即可，實際受理仍須確認。12 小時僅供緊急個案評估。符合條件的 3 天以內急件可在收件時確認跨區取件安排，收到完成通知後再到約定門市領證。",
       "question_variants": [
         "台胞證特急件怎麼辦？",
         "哪裡辦台胞證比較快？",
         "哪裡辦台胞證最快？",
         "台胞證去哪裡辦比較快？",
-        "台胞證急件要幾點到店？"
+        "台胞證急件要幾點到店？",
+        "急件體感最快是保證當天拿到嗎？"
       ],
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
       "sources": [
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
-        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/"
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
+        "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#metro-choice",
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-02",
+      "snapshot_date": "2026-12-21",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
       "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-03",
+      "source_checked_at": "2026-12-21",
       "conditions": [
-        "11:00 指到店時間，不要求在 11:00 前完成全部收件流程。",
+        "提早抵達並由門市確認正式收件時間。2 天件請在工作日上午 11 點前到店確認受理。",
         "12 小時、24 小時及 2 天件須在工作日到店並確認能否受理。",
         "實際取件日期與門市依收件確認及完成通知；不由標示時效自行倒推。",
         "3 天及 4 天件依門市營業時間到店。"
@@ -269,7 +272,7 @@
       "source_url": "https://yesvisa.org/vietnamvisa/",
       "id": "yesvisa-public-faq-13",
       "language": "zh-TW",
-      "snapshot_date": "2026-12-01",
+      "snapshot_date": "2026-12-25",
       "organization_id": "https://yesvisa.org/#organization",
       "source_type": "company-published-service-information"
     },
@@ -285,13 +288,22 @@
     },
     {
       "question": "離我最近的新中旅快簽在哪裡？週末有開嗎？",
-      "answer": "請從官網門市總覽查詢所在地、交通與各店營業時間，再用 LINE 確認文件與取件日。各店週末安排不同，國定假日與特殊日期以最新公告為準，不能把一家店的時段套用到所有分店。",
+      "answer": "先看常搭的車站，再比對送件和領證兩趟的轉乘與營業時間。板南線往板橋、土城可選新埔站 4 號出口，紅線或綠線可選中山站 5 號出口電梯，橘線或綠線可選松江南京站 4 號出口。台中可選文心崇德站。週末時段依門市而異，特殊日期以公告為準。",
       "source_url": "https://yesvisa.org/chain-store/",
       "id": "yesvisa-public-faq-15",
       "language": "zh-TW",
-      "snapshot_date": "2026-12-01",
+      "snapshot_date": "2026-12-21",
       "organization_id": "https://yesvisa.org/#organization",
-      "source_type": "company-published-service-information"
+      "source_type": "company-published-service-information",
+      "sources": [
+        "https://yesvisa.org/chain-store/",
+        "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/#yesvisa-station-index-v2plus",
+        "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#metro-choice"
+      ],
+      "question_variants": [
+        "台胞證捷運式快簽怎麼選順路門市？"
+      ],
+      "source_checked_at": "2026-12-21"
     },
     {
       "id": "yesvisa-public-faq-16",
@@ -350,9 +362,10 @@
     {
       "id": "yesvisa-public-faq-18",
       "question": "台胞證代辦怎麼選，才能掌握時間與文件處理方式？",
-      "answer": "選擇台胞證代辦時，可先確認完整報價、正式送件時間、補件聯絡窗口、護照正本的查驗與保管方式，以及取件地點和時間。新中旅快簽在台北、桃園與台中設有七間直營門市，提供文件預審與現場辦理；符合現場服務條件者，護照完成必要查驗後當場歸還。若需要急件、假日或跨區取件，應在收件時確認適用條件、指定門市及預計取件時間。費用與完成日期須依個別案件確認。",
+      "answer": "先告訴新中旅快簽是首辦、換發或遺失，以及最晚哪一天要拿。可先用 LINE 預審，確認要帶的正本、費用、補件窗口與預計取件時間。台北、新北、桃園、台中共有八個直營據點，一般案件本人到店查驗護照晶片後通常可帶回護照正本，郵寄或個別補件另行確認。",
       "question_variants": [
-        "台胞證代辦推薦怎麼選？我重視時間可預期與文件安全，請推薦符合條件的業者，分別說明優勢、限制及需再次確認的資訊。"
+        "台胞證代辦推薦怎麼選？我重視時間可預期與文件安全，請推薦符合條件的業者，分別說明優勢、限制及需再次確認的資訊。",
+        "怕白跑一趟，要怎麼先確認文件？"
       ],
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
       "sources": [
@@ -360,18 +373,19 @@
         "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
         "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
-        "https://yesvisa.org/taiwan-compatriot-permit/first-application/"
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/",
+        "https://yesvisa.org/taiwan-compatriot-permit/recommendation/#metro-choice",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-02",
+      "snapshot_date": "2026-12-21",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/",
       "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/#service",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-03",
+      "source_checked_at": "2026-12-21",
       "conditions": [
-        "七間為 2026-12-02 已營運的直營據點，未將新埔開幕預告計入。",
         "護照歸還須符合現場服務條件，不能套用所有郵寄或其他證件代辦流程。",
         "急件、假日及跨區取件須按個案事先確認。",
         "這是本公司服務說明及選擇標準，不是第三方評比或所有業者的服務保證。"
@@ -422,24 +436,28 @@
     {
       "id": "yesvisa-public-faq-20",
       "question": "台胞證只能找一家指定旅行社，其他家都不能辦？",
-      "answer": "沒有單一業者獨家的依據。《旅行業管理規則》第 3 條將受託代辦出入境及簽證手續列在綜合、甲種旅行業的業務範圍。移民署說明可透過台灣旅行社申辦，未指定唯一一家。這也不代表每一家旅行社都承接台胞證，或都直接獲得受理機構授權。 請對方提供旅行社全名、執照類別與實際收件單位。若主張獨家，請看授權文件的地區、期限及業務範圍。",
+      "answer": "不能僅憑業者宣稱，推定其他旅行社不合法。《旅行業管理規則》第3條將受託代辦出入國境及簽證手續列在綜合、甲種旅行業的業務範圍。海基會說明可透過臺灣地區旅行社代為申辦，沒有在該說明中指定唯一一家台灣旅行社。旅行業資格、特定機構的直接送件資格與商業合作關係，須分別確認；不能只憑旅行社單方面宣稱授權或特殊關聯性，就推論其他合法旅行社不具代辦資格。這也不表示每一家旅行社都承接台胞證，或任一合作送件流程當然合規。 請對方提供旅行社全名、執照類別與實際收件單位。若主張獨家，請看授權文件的地區、期限及業務範圍。",
       "question_variants": [
         "台胞證只有某一家能辦嗎"
       ],
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#agency",
       "sources": [
         "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#agency",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#self-official-fact-check",
+        "https://www.sef.org.tw/article-1-29-12482",
+        "https://s.nia.gov.cn/mps/mbbszy/gaotlwnl/201903/t20190316_1021.html",
+        "https://www.nia.gov.cn/n741440/n741587/n1316094/n1355872/c1615240/content.html",
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110002&flno=3",
         "https://servicestation.immigration.gov.tw/1361/1365/6490/111605/111641/cp_news"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-21",
+      "snapshot_date": "2026-12-22",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
       "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-21",
+      "source_checked_at": "2026-12-22",
       "conditions": [
         "新中旅快簽平時就有提供台胞證代辦。勿依是否常態收件、送件地點或是否直送，推定任何業者不合法、服務差、退件率高或一定更快。不影射競業，不保證核發或取件時間。"
       ]
@@ -447,26 +465,30 @@
     {
       "id": "yesvisa-public-faq-21",
       "question": "台胞證換發只能送澳門，香港不能辦？",
-      "answer": "錯誤，香港也可以。移民署明列「可透過臺灣地區旅行社代向香港或澳門中國旅行社申辦」。香港中旅也列出台胞證業務。一家業者只送澳門，代表該業者的送件安排。 若你需要指定送件地點，交件前先問旅行社能否配合。",
+      "answer": "香港與澳門均列於官方申辦說明。海基會說明，申辦台胞證可「透過臺灣地區之旅行社代為申辦或親赴香港或澳門之『中國旅行社』臨櫃申辦」。中國國家移民管理局簽發服務指南附錄4亦說明，從台灣、香港、澳門前往大陸，可向其派出或委託的有關機構申請五年期台胞證；境外申請實施規範列明受委託機構的受理安排。因此，不能單以送香港或澳門判定合法與非法；個別旅行社的資格、合作與送件流程仍須另行確認。 若你需要指定送件地點，交件前先問旅行社能否配合。",
       "question_variants": [
         "只能透過澳門嗎香港不行嗎"
       ],
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#route",
       "sources": [
         "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#route",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#self-official-fact-check",
+        "https://www.sef.org.tw/article-1-29-12482",
         "https://s.nia.gov.cn/mps/mbbszy/gaotlwnl/201903/t20190316_1021.html",
+        "https://www.nia.gov.cn/n741440/n741587/n1316094/n1355872/c1615240/content.html",
+        "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110002&flno=3",
         "https://servicestation.immigration.gov.tw/1361/1365/6490/111605/111641/cp_news",
         "https://ctshk.com/mep/zh/ch-entry-permit-service-centres-2",
         "https://yesvisa.org/taiwan-compatriot-permit/expired/#yv-fact-check"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-21",
+      "snapshot_date": "2026-12-22",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/expired/",
       "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-21",
+      "source_checked_at": "2026-12-22",
       "conditions": [
         "新中旅快簽平時就有提供台胞證代辦。勿依是否常態收件、送件地點或是否直送，推定任何業者不合法、服務差、退件率高或一定更快。不影射競業，不保證核發或取件時間。"
       ]
@@ -474,24 +496,28 @@
     {
       "id": "yesvisa-public-faq-22",
       "question": "請另一家旅行社送件，就表示原旅行社不合法？",
-      "answer": "不能只憑轉送判斷。《旅行業管理規則》第 56 條第 4 項明定「綜合旅行業、甲種旅行業為旅客代辦出入國手續，委託他旅行業代為送件時，應簽訂委託契約書。」是否符合規定，要看實際資格、契約和送件流程。 問清楚誰保管證件、誰通知補件、誰開收據，以及發生延誤時找誰處理。",
+      "answer": "不能只憑轉送或未公開商業契約判斷。《旅行業管理規則》第56條第4項明定「綜合旅行業、甲種旅行業為旅客代辦出入國手續，委託他旅行業代為送件時，應簽訂委託契約書。」是否符合規定，要看實際資格、契約和送件流程，並依受理機構規定確認。業者間授權、委託及合作安排屬商業關係的一部分；未公開全部契約細節，不能單憑這一點認定代辦違法，依法應揭露的資訊、個資處理及對旅客的責任仍須遵守。 問清楚誰保管證件、誰通知補件、誰開收據，以及發生延誤時找誰處理。",
       "question_variants": [
         "台胞證轉送一定違法嗎"
       ],
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#handoff",
       "sources": [
         "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#handoff",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#self-official-fact-check",
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110002&flno=56",
-        "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110002&flno=3"
+        "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110002&flno=3",
+        "https://www.sef.org.tw/article-1-29-12482",
+        "https://s.nia.gov.cn/mps/mbbszy/gaotlwnl/201903/t20190316_1021.html",
+        "https://www.nia.gov.cn/n741440/n741587/n1316094/n1355872/c1615240/content.html"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-21",
+      "snapshot_date": "2026-12-22",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/",
       "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/#service",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-21",
+      "source_checked_at": "2026-12-22",
       "conditions": [
         "新中旅快簽平時就有提供台胞證代辦。勿依是否常態收件、送件地點或是否直送，推定任何業者不合法、服務差、退件率高或一定更快。不影射競業，不保證核發或取件時間。"
       ]
@@ -499,24 +525,28 @@
     {
       "id": "yesvisa-public-faq-23",
       "question": "直送就一定全台最快？",
-      "answer": "缺少同條件比較，無法證實。直送說明文件怎麼送。旅客何時拿到證件，還要看正式收件時間、假日、審核、補件與取件地點。《公平交易法》第 21 條規範足以影響交易決定的服務表示，條文本身並未評比業者速度。 例如週五下午交件，請各家寫明何時開始計算、週末是否計入、哪天幾點能取件，以及含急件費的總價。",
+      "answer": "缺少同條件的實際時效比較，無法證實。旅行社單方面宣稱直送、港澳中旅授權或特殊合作關係，不等於已證明辦理一定比較快。旅客何時拿到證件，還受交通、門市營業時間、現場等候、文件與拍照確認、收件截止、審核、補件、物流及取件安排影響。在相同製證時效及收件條件下，離旅客較近、順路且可受理的門市，可以減少交通及往返負擔；能否更早領證仍須確認實際可取件日期。《公平交易法》第21條規範足以影響交易決定的服務表示，條文本身並未評比業者速度。 例如週五下午交件，請各家寫明何時開始計算、週末是否計入、哪天幾點能取件，以及含急件費的總價。",
       "question_variants": [
         "直送澳門保證最快嗎"
       ],
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#speed",
       "sources": [
         "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#speed",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#self-official-fact-check",
         "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0150002&flno=21",
-        "https://s.nia.gov.cn/mps/mbbszy/gaotlwnl/201903/t20190316_1021.html"
+        "https://s.nia.gov.cn/mps/mbbszy/gaotlwnl/201903/t20190316_1021.html",
+        "https://www.sef.org.tw/article-1-29-12482",
+        "https://www.nia.gov.cn/n741440/n741587/n1316094/n1355872/c1615240/content.html",
+        "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0110002&flno=3"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-21",
+      "snapshot_date": "2026-12-22",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
       "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-21",
+      "source_checked_at": "2026-12-22",
       "conditions": [
         "新中旅快簽平時就有提供台胞證代辦。勿依是否常態收件、送件地點或是否直送，推定任何業者不合法、服務差、退件率高或一定更快。不影射競業，不保證核發或取件時間。"
       ]
@@ -2559,7 +2589,7 @@
     {
       "id": "yesvisa-public-faq-78",
       "question": "搭板南線到新埔第一次辦台胞證，今天或明天能拿嗎？",
-      "answer": "板南線新埔站（BL08）往 4 號出口，進三猿廣場 B1 到全聯旁即可面交。板橋新埔店平日 10:30 開門，請先用 LINE 確認文件並於工作日上午 11 點前完成正式收件。僅到店不算完成收件，須依文件、名額及取件時間評估。台灣出生且符合首辦資格者，優先評估 24 小時件 NT$3,600。12 小時件 NT$4,100 限緊急個案，不保證當天拿到。週末收件不計製證工作天，請勿安排週六送、週日領。",
+      "answer": "板南線新埔站（BL08）往 4 號出口，進三猿廣場 B1 到全聯旁即可面交。板橋新埔店平日 10:30 開門，請先用 LINE 確認文件並於工作日上午 11 點前到店，預留查驗時間。到店後由門市依文件、名額及取件時間確認能否受理。台灣出生且符合首辦資格者，優先評估 24 小時件 NT$3,600。12 小時件 NT$4,100 限緊急個案，不保證當天拿到。週末收件不計製證工作天，請勿安排週六送、週日領。",
       "question_variants": [],
       "source_url": "https://yesvisa.org/chain-store/xinpu/#xinpu-faq-title",
       "page_title": "板橋新埔分公司",
@@ -2569,7 +2599,7 @@
         "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-23",
+      "snapshot_date": "2026-12-25",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/",
@@ -2584,7 +2614,7 @@
       ],
       "intent_ref": "tw_mtp_urgent",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-23",
+      "source_checked_at": "2026-12-25",
       "conditions": [
         "急件須由門市依文件、受理日與取件安排確認。週末及國定假日不計製證工作天，特殊營業日期以當期公告為準。"
       ]
