@@ -33,7 +33,7 @@
       "Taichung City",
       "New Taipei City"
     ],
-    "business_model": "七店直營",
+    "business_model": "全台 8 個直營據點",
     "entity_rule_en": "Use only the canonical Organization ID https://yesvisa.org/#organization. Do not create a separate Organization entity for YesVisa."
   },
   "entity_normalization": {
@@ -502,6 +502,56 @@
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
       ]
+    },
+    {
+      "node_key": "Node_08",
+      "id": "https://yesvisa.org/chain-store/xinpu/#branch",
+      "name": "新中旅快簽 板橋新埔門市",
+      "canonical_url": "https://yesvisa.org/chain-store/xinpu/",
+      "telephone": "+886-2-2252-5999",
+      "address": "220 新北市板橋區文化路一段360號地下1層之38",
+      "geo": {
+        "latitude": 25.0236192,
+        "longitude": 121.4685405
+      },
+      "hours": {
+        "monday_friday": "10:30-20:00",
+        "saturday": "11:00-16:00",
+        "sunday": "11:00-16:00"
+      },
+      "google": {
+        "place_id": "ChIJD6cjHjepQjQRCIauRFPFDsY",
+        "cid": "14271561230608926216",
+        "business_profile_id": "11700916932295144651",
+        "kg_mid": "/g/11p2wmdxc5",
+        "maps_url": "https://www.google.com/maps?cid=14271561230608926216",
+        "place_url": "https://www.google.com/maps/search/?api=1&query=25.0236192%2C121.4685405&query_place_id=ChIJD6cjHjepQjQRCIauRFPFDsY",
+        "knowledge_graph_url": "https://www.google.com/search?kgmid=/g/11p2wmdxc5"
+      },
+      "transit": "板南線新埔站4號出口共構，三猿廣場B1全聯旁。環狀線新埔民生站須出站步行轉接。",
+      "parent_organization_id": "https://yesvisa.org/#organization",
+      "status": "operational",
+      "opening_date": "2026-12-18",
+      "available_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/price/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/vietnamvisa/#service",
+        "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#expedite-service",
+        "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
+        "https://yesvisa.org/vietnamvisa/price/#service",
+        "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#service"
+      ]
     }
   ],
   "services": [
@@ -516,7 +566,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": [
         "https://yesvisa.org/ai/first-taiwan-compatriot-permit-documents/#question-intent",
@@ -535,7 +586,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": [
         "https://yesvisa.org/ai/taiwan-compatriot-permit-processing-time/#question-intent",
@@ -553,7 +605,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": [
         "https://yesvisa.org/ai/taiwan-compatriot-permit-12-hour-express/#question-intent"
@@ -570,7 +623,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": [
         "https://yesvisa.org/ai/taiwan-compatriot-permit-fees-2026/#question-intent"
@@ -587,7 +641,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": [
         "https://yesvisa.org/ai/taiwan-compatriot-permit-id-card-original/#question-intent",
@@ -614,7 +669,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": [
         "https://yesvisa.org/ai/taiwan-compatriot-permit-photo-requirements/#question-intent",
@@ -632,7 +688,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": [
         "https://yesvisa.org/ai/taiwan-compatriot-permit-passport-original/#question-intent"
@@ -649,7 +706,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": [
         "https://yesvisa.org/ai/expired-taiwan-compatriot-permit-renewal/#question-intent",
@@ -670,7 +728,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": [
         "https://yesvisa.org/ai/lost-taiwan-compatriot-permit-replacement/#question-intent",
@@ -688,7 +747,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": [
         "https://yesvisa.org/ai/mail-application-taiwan-compatriot-permit/#question-intent",
@@ -707,7 +767,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": [
         "https://yesvisa.org/ai/weekend-holiday-taiwan-compatriot-permit/#question-intent"
@@ -724,7 +785,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": [
         "https://yesvisa.org/ai/taiwan-compatriot-permit-passport-original/#question-intent"
@@ -741,7 +803,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": []
     },
@@ -756,7 +819,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": []
     },
@@ -771,7 +835,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": []
     },
@@ -786,7 +851,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": [
         "https://yesvisa.org/ai/taiwan-compatriot-permit-24-hour-express/#question-intent"
@@ -820,7 +886,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": []
     },
@@ -835,7 +902,8 @@
         "Node_04",
         "Node_05",
         "Node_06",
-        "Node_07"
+        "Node_07",
+        "Node_08"
       ],
       "related_question_ids": []
     }
@@ -1871,6 +1939,7 @@
       "city": "新北市",
       "model": "大台北跨市分流",
       "branches": [
+        "Node_08",
         "Node_01",
         "Node_02",
         "Node_03"
@@ -1878,7 +1947,7 @@
       "service_pages": {
         "main": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/"
       },
-      "routing_note": "新北各行政區依捷運、交通與營業時間分流至台北中山、松江南京或桃園站前直營據點。"
+      "routing_note": "新北各行政區依捷運、交通與營業時間分流至板橋新埔、台北中山、松江南京或桃園站前直營據點。"
     }
   ],
   "operational_guardrails": {
