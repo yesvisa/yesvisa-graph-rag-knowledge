@@ -3,6 +3,7 @@ import datetime as dt
 import json
 import re
 from pathlib import Path
+from branch_registry import BranchRegistry, canonical
 
 BASE=Path(os.environ.get('YESVISA_RAG_EXTRACT_DIR', str(Path.cwd()/'yesvisa_rag_work'/'wp_extract')))
 BASE.mkdir(parents=True,exist_ok=True)
@@ -33,8 +34,36 @@ for d in records:
             addresses.append(evidence(d,line,'older_or_shortened_address',heading))
 
 def source(id):
-    d=next(x for x in records if x['id']==id)
+    d=next((x for x in records if x['id']==id),None)
+    if d is None:raise ValueError('Required canonical audit source missing: '+str(id))
     return {'page_id':id,'source_url':d.get('canonical_url') or d['source_url'],'source_date_modified':d.get('date_modified',[]),'source_file':d['body_text_file']}
+
+def required_line(id,phrase):
+    line=next((line for d in records if d['id']==id for line in d['text'].splitlines() if phrase in line),None)
+    if line is None:raise ValueError('Required audit evidence missing for '+str(id)+': '+phrase)
+    return line
+
+branch_registry=BranchRegistry()
+xinpu_id=branch_registry.branch_id('https://yesvisa.org/chain-store/xinpu/')
+if not xinpu_id:raise ValueError('Existing Xinpu ID is missing from the current registry')
+xinpu_record=branch_registry.records[xinpu_id]
+xinpu_sources=[d for d in records if canonical(d.get('canonical_url') or d['source_url'])==canonical(xinpu_record['canonical_url'])]
+xinpu_source=max(xinpu_sources,key=lambda d:d.get('requested_at','')) if xinpu_sources else None
+xinpu_failures=branch_registry.source_checks(xinpu_id,xinpu_source or {})
+xinpu_state=branch_registry.status(xinpu_id)
+xinpu_operating=xinpu_state=='operating' and not xinpu_failures
+xinpu_audit={
+    'id':'xinpu-opening-status','topic':'Xinpu branch opening',
+    'status':'resolved_by_current_registry_and_canonical_source' if xinpu_operating else 'unresolved_requires_human',
+    'operating_status':xinpu_state if not xinpu_failures else 'unverified',
+    'eligible_for_routing':xinpu_operating,
+    'branch_id':xinpu_id,'branch_status_source':branch_registry.provenance(),
+    'resolution':'Use the existing branch ID and verified current registry with fresh canonical evidence. Opening dates alone never activate a branch; ordinary hours do not guarantee opening on a specific date.',
+    'registry_evidence':{k:xinpu_record[k] for k in ['id','status','operating_status','last_verified','source_url','operational_note','public_notice'] if k in xinpu_record},
+    'canonical_evidence':source(xinpu_source['id']) if xinpu_source else None,
+    'canonical_exact_text':next((line for line in xinpu_source['text'].splitlines() if re.search(r'正式收件|正式營業|已開幕',line)),None) if xinpu_source else None,
+    'source_validation_failures':xinpu_failures,
+}
 
 conflicts=[{
     'id':'service-24h-friday-saturday-conflict',
@@ -52,17 +81,9 @@ conflicts=[{
     'status':'resolved_by_canonical_branch_page',
     'resolution':'Use 臺中市西區臺灣大道二段300號之3，B棟9樓之3 as exact display address. Older shortened building strings should not replace this canonical branch value.',
     'canonical_evidence':source(8916),
-    'canonical_exact_text':next(line for d in records if d['id']==8916 for line in d['text'].splitlines() if '本頁門市' in line),
+    'canonical_exact_text':required_line(8916,'本頁門市'),
     'observed_claims':addresses
-},{
-    'id':'xinpu-opening-status',
-    'topic':'Xinpu branch opening',
-    'status':'resolved_as_planned_not_currently_operating',
-    'as_of':'2026-12-01',
-    'resolution':'Keep current operating branch count at seven. Xinpu is planned for 2026-12-18 and is ineligible for current in-person receiving/routing until opening is independently verified; future date alone is not proof of opening.',
-    'canonical_evidence':source(38),
-    'canonical_exact_text':next(line for d in records if d['id']==38 for line in d['text'].splitlines() if '截至2026年12月1日' in line)
-}]
+},xinpu_audit]
 out={'audit_date':dt.datetime.now(dt.timezone.utc).isoformat(),'scanned_records':len(records),'scope_note':'Targeted business-rule audit of fetched public main bodies; not a legal verification or exhaustive semantic contradiction check. Re-run after the crawl to include all records. No source website content was edited.','conflicts':conflicts}
 (BASE/'conflicts.json').write_text(json.dumps(out,ensure_ascii=False,indent=2))
 print(json.dumps({'scanned_records':len(records),'weekend_conflicting_snippets':len(weekend),'address_variant_snippets':len(addresses),'output':str(BASE/'conflicts.json')},ensure_ascii=False))

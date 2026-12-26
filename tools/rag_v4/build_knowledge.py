@@ -7,6 +7,7 @@ import re
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import unquote
+from branch_registry import BranchRegistry
 
 BASE=Path(os.environ.get('YESVISA_RAG_EXTRACT_DIR', str(Path.cwd()/'yesvisa_rag_work'/'wp_extract')))
 BASE.mkdir(parents=True,exist_ok=True)
@@ -16,8 +17,10 @@ DRAFT=json.loads((REPO/'datasets/v4/entity-registry.draft.json').read_text())
 PAGES=json.loads((BASE/'crawl-manifest.json').read_text())['pages']
 NOW=dt.datetime.now(dt.timezone.utc).isoformat()
 ORG='https://yesvisa.org/#organization'
-BRANCHES=[b['id'] for b in LEGACY['branches']]
-PENDING='https://yesvisa.org/chain-store/xinpu/#branch'
+BRANCH_REGISTRY=BranchRegistry()
+BRANCHES=list(BRANCH_REGISTRY.records)
+if not {b['id'] for b in LEGACY['branches']}.issubset(BRANCHES):
+    raise ValueError('Current branch registry must preserve existing branch IDs')
 
 def norm(u):return unquote((u or '').split('#')[0]).rstrip('/')
 def types(o):
@@ -41,7 +44,7 @@ for page in PAGES:
     text=(BASE/page['body_text_file']).read_text()
     for order,node in enumerate(walk(page.get('jsonld',[]))):
         if node.get('@id') and node.get('@type'):
-            obs[node['@id']].append({'page_id':page['id'],'source_url':canonical,'requested_url':page['source_url'],'date_modified':page.get('date_modified',[]),'retrieved_at':page['requested_at'],'owns_node':norm(node['@id'])==norm(canonical),'native_canonical_request':norm(page['source_url'])==norm(canonical),'noindex':any('noindex' in r.lower() for r in page.get('robots',[])),'node':node,'node_order':order,'body_text':text})
+            obs[node['@id']].append({'page_id':page['id'],'source_url':canonical,'requested_url':page['source_url'],'date_modified':page.get('date_modified',[]),'retrieved_at':page['requested_at'],'owns_node':norm(node['@id'])==norm(canonical),'native_canonical_request':norm(page['source_url'])==norm(canonical),'noindex':any('noindex' in r.lower() for r in page.get('robots',[])),'node':node,'node_order':order,'body_text':text,'_capture':page})
 
 def rank(o,kind):
     n=o['node']
@@ -53,12 +56,16 @@ def rank(o,kind):
     return basic+(bool(n.get('name')),len(n),len(compact(n)))
 
 def select(id,kind):
-    return max(obs[id],key=lambda o:rank(o,kind))
+    candidates=obs[id]
+    if kind=='branch' and BRANCH_REGISTRY.status(id)=='operating':
+        verified=[o for o in candidates if o['owns_node'] and o['native_canonical_request'] and not o['noindex'] and not BRANCH_REGISTRY.source_checks(id,o['_capture'])]
+        if verified:candidates=verified
+    return max(candidates,key=lambda o:rank(o,kind))
 def source(o):
     return {k:o[k] for k in ['page_id','source_url','requested_url','date_modified','retrieved_at','owns_node','native_canonical_request','noindex']}
 
 selected={ORG:select(ORG,'org')}
-selected.update({id:select(id,'branch') for id in BRANCHES+[PENDING]})
+selected.update({id:select(id,'branch') for id in BRANCHES if obs[id]})
 service_ids=sorted(id for id,rs in obs.items() if any('Service' in types(o['node']) for o in rs))
 for id in service_ids:
     candidates=[o for o in obs[id] if 'Service' in types(o['node'])]
@@ -88,9 +95,23 @@ for id in service_ids:
     services.append({'id':id,'name':n.get('name'),'canonical_url':id.split('#')[0],'schema':copy.deepcopy(n),'observed_provider_id':provider_id,'observed_provider_ids':provider_ids,'provider_relation_status':'observed' if provider_ids else 'not_present_in_selected_node','definition_status':'observed_on_owning_canonical_page' if o['owns_node'] else 'observed_on_other_page_only','source':source(o),'source_pages':sorted(set(x['source_url'] for x in obs[id])),'legacy_service_id':id in {x['id'] for x in LEGACY['services']},'source_has_unresolved_business_rule_conflict':o['page_id'] in conflict_page_ids,'fact_verification':'official_page_observed_not_independent_fact_verification','automatic_answer_policy':'apply_chunk_level_conflict_guards_and_source_priority','source_noindex':o['noindex'],'eligible_for_production_graph':not o['noindex']})
 
 branches=[]
-for old in LEGACY['branches']:
-    id=old['id'];o=selected[id];n=o['node'];new=copy.deepcopy(old)
+pending=[]
+for old in BRANCH_REGISTRY.records.values():
+    id=old['id'];o=selected.get(id);new=copy.deepcopy(old)
+    state=BRANCH_REGISTRY.status(id)
+    if state!='operating':
+        new.update({'operating_status':state,'eligible_for_routing':False,'opening_must_be_verified_before_activation':True,'branch_status_source':BRANCH_REGISTRY.provenance()})
+        if o:new.update({'schema':copy.deepcopy(o['node']),'source':source(o)})
+        pending.append(new)
+        continue
+    failures=BRANCH_REGISTRY.source_checks(id,o['_capture'] if o else {})
+    if not o or not o['owns_node'] or not o['native_canonical_request'] or o['noindex']:
+        failures.append('missing_owning_canonical_branch_schema')
+    if failures:
+        raise ValueError('Branch '+id+' requires fresh canonical evidence: '+', '.join(failures))
+    n=o['node']
     new.update({'name':n.get('name',old['name']),'canonical_url':n.get('url',old['canonical_url']),'telephone':n.get('telephone',old['telephone']),'observed_schema':n,'source':source(o),'operating_status':'operating','eligible_for_routing':True,'identity_observed_at':NOW,'external_identifier_validation':'observed_on_official_site; external Google/Bing records not independently matched in this build'})
+    new['branch_status_source']=BRANCH_REGISTRY.provenance()
     new['telephone_observed']=n.get('telephone')
     phone_match=re.fullmatch(r'0([2-8])[- ]?(\d{3,4})[- ]?(\d{4})',str(new['telephone']))
     if phone_match:
@@ -102,9 +123,6 @@ for old in LEGACY['branches']:
     bv=bing_values(n)
     new['bing']={'ypid':bv[0] if bv else None,'observed_source_url':o['source_url'],'externally_verified':False}
     branches.append(new)
-
-pending_node=selected[PENDING]
-pending={'node_key':'Node_08','id':PENDING,'name':pending_node['node'].get('name'),'canonical_url':pending_node['source_url'],'schema':pending_node['node'],'operating_status':'planned','planned_opening_date':'2026-12-18','status_as_of':'2026-12-01','eligible_for_routing':False,'opening_must_be_verified_before_activation':True,'source':source(pending_node)}
 
 intents=[]
 for old in DRAFT['topic_index']:
@@ -133,20 +151,22 @@ legacy_alias_candidates=[
 for x in legacy_alias_candidates:
     x['source']='IDs in user-provided initial dataset; mapping candidates inferred from current canonical page/topic, not published identity aliases.'
 
-summary={'public_records_fetched':len(PAGES),'actual_Service_ids_observed':len(services),'Service_definitions_on_owning_canonical_page':sum(s['definition_status']=='observed_on_owning_canonical_page' for s in services),'Service_definitions_observed_elsewhere_only':sum(s['definition_status']!='observed_on_owning_canonical_page' for s in services),'Service_nodes_from_noindex_pages_excluded_from_production':sum(s['source_noindex'] for s in services),'production_eligible_observed_Service_ids':sum(s['eligible_for_production_graph'] for s in services),'legacy_service_ids_preserved':len(legacy_service_ids)-len(missing),'legacy_service_ids_missing':missing,'operating_branches':len(branches),'planned_branches':1,'search_intents':len(intents),'branch_bing_ypids_observed':sum(bool(b['bing']['ypid']) for b in branches),'same_owner_duplicate_entities_with_field_variants':len(duplicate_audit)}
+summary={'public_records_fetched':len(PAGES),'actual_Service_ids_observed':len(services),'Service_definitions_on_owning_canonical_page':sum(s['definition_status']=='observed_on_owning_canonical_page' for s in services),'Service_definitions_observed_elsewhere_only':sum(s['definition_status']!='observed_on_owning_canonical_page' for s in services),'Service_nodes_from_noindex_pages_excluded_from_production':sum(s['source_noindex'] for s in services),'production_eligible_observed_Service_ids':sum(s['eligible_for_production_graph'] for s in services),'legacy_service_ids_preserved':len(legacy_service_ids)-len(missing),'legacy_service_ids_missing':missing,'operating_branches':len(branches),'planned_branches':sum(b['operating_status']=='planned' for b in pending),'non_operating_branches':len(pending),'search_intents':len(intents),'branch_bing_ypids_observed':sum(bool(b['bing']['ypid']) for b in branches),'same_owner_duplicate_entities_with_field_variants':len(duplicate_audit)}
 
-knowledge={'schema_version':'4.0','build_timestamp':NOW,'build_status':'rebuilt_from_complete_public_body_crawl_with_explicit_conflict_guards','language':'zh-TW','source_authority_policy':'Published canonical owner page and visible body take precedence for site identity. Observation timestamps are not verification timestamps. Unresolved operational contradictions require staff confirmation. Google/Bing identifiers are observed, not independently validated.','source_manifest':'crawl-manifest.json','source_schema_inventory':'schema-services.json','source_conflicts':'conflicts.json','summary':summary,'organization':{'id':ORG,'schema':selected[ORG]['node'],'source':source(selected[ORG])},'branches':branches,'pending_branches':[pending],'services':services,'topic_index':intents,'preserved_legacy_service_records':LEGACY['services'],'legacy_unresolved_service_ids':missing,'legacy_alias_candidates':legacy_alias_candidates,'operational_guardrails':{'eleven_am':'工作日上午11點前到店即可；不要求11點前完成收件，仍須符合案件、文件與當日受理條件。','friday_24h_saturday_pickup':'Current official sources conflict. Do not automatically promise pickup day; collect dates/deadlines and obtain staff confirmation.','cross_region_pickup':'Only eligible plans and designated pickup branch confirmed at submission; completion does not permit arbitrary later branch changes.','planned_branch':'Do not route current in-person cases to Xinpu until actual opening and hours are verified.','unverified_operational_facts':'Retrieval evidence is not a guarantee of issuance or boarding.'}}
-(BASE/'reconstructed-knowledge-v4.json').write_text(json.dumps(knowledge,ensure_ascii=False,indent=2))
+knowledge={'schema_version':'4.0','build_timestamp':NOW,'build_status':'rebuilt_from_complete_public_body_crawl_with_explicit_conflict_guards','language':'zh-TW','source_authority_policy':'Published canonical owner page and visible body take precedence for site identity. Observation timestamps are not verification timestamps. Unresolved operational contradictions require staff confirmation. Google/Bing identifiers are observed, not independently validated.','source_manifest':'crawl-manifest.json','source_schema_inventory':'schema-services.json','source_conflicts':'conflicts.json','summary':summary,'organization':{'id':ORG,'schema':selected[ORG]['node'],'source':source(selected[ORG])},'branches':branches,'pending_branches':pending,'branch_status_source':BRANCH_REGISTRY.provenance(),'services':services,'topic_index':intents,'preserved_legacy_service_records':LEGACY['services'],'legacy_unresolved_service_ids':missing,'legacy_alias_candidates':legacy_alias_candidates,'operational_guardrails':{'eleven_am':'工作日上午11點前到店即可；不要求11點前完成收件，仍須符合案件、文件與當日受理條件。','friday_24h_saturday_pickup':'Current official sources conflict. Do not automatically promise pickup day; collect dates/deadlines and obtain staff confirmation.','cross_region_pickup':'Only eligible plans and designated pickup branch confirmed at submission; completion does not permit arbitrary later branch changes.','planned_branch':'Do not route current in-person cases to planned, closed or unverified branches; an opening date alone is not verification.','unverified_operational_facts':'Retrieval evidence is not a guarantee of issuance or boarding.'}}
 
 # Observed graph preserves selected source nodes verbatim; custom guardrails stay in the knowledge wrapper.
 graph={'@context':'https://schema.org','@graph':[copy.deepcopy(o['node']) for id,o in sorted(selected.items())]}
-(BASE/'observed-schema-v4.jsonld').write_text(json.dumps(graph,ensure_ascii=False,indent=2))
-(BASE/'schema-duplicate-audit.json').write_text(json.dumps({'audited_at':NOW,'summary':summary,'node_selection_provenance':[{'id':id,**source(o)} for id,o in sorted(selected.items())],'duplicate_entities':duplicate_audit},ensure_ascii=False,indent=2))
-
-assert len(branches)==7 and pending['eligible_for_routing'] is False
+assert {b['id'] for b in branches}==BRANCH_REGISTRY.operating_ids
+assert all(b['eligible_for_routing'] is False for b in pending)
+assert len(branches)+len(pending)==len(BRANCHES)
 assert not missing,missing
 assert len(graph['@graph'])==len({n['@id'] for n in graph['@graph']})
 assert next(t for t in intents if t['name']=='台胞證推薦')['related_service_ids']==[]
-assert branches[4]['address_components']['streetAddress']=='臺灣大道二段300號之3，B棟9樓之3'
+taichung=next(b for b in branches if b['id']=='https://yesvisa.org/chain-store/taichung/#node-05')
+assert taichung['address_components']['streetAddress']=='臺灣大道二段300號之3，B棟9樓之3'
+(BASE/'reconstructed-knowledge-v4.json').write_text(json.dumps(knowledge,ensure_ascii=False,indent=2))
+(BASE/'observed-schema-v4.jsonld').write_text(json.dumps(graph,ensure_ascii=False,indent=2))
+(BASE/'schema-duplicate-audit.json').write_text(json.dumps({'audited_at':NOW,'summary':summary,'node_selection_provenance':[{'id':id,**source(o)} for id,o in sorted(selected.items())],'duplicate_entities':duplicate_audit},ensure_ascii=False,indent=2))
 print(json.dumps(summary,ensure_ascii=False))
 print(json.dumps({'graph_nodes':len(graph['@graph']),'graph_unique_ids':len({n['@id'] for n in graph['@graph']}),'files':['reconstructed-knowledge-v4.json','observed-schema-v4.jsonld','schema-duplicate-audit.json']},ensure_ascii=False))
