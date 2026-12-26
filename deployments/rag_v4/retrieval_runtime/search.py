@@ -122,6 +122,27 @@ _TC_INTENTS = {
 _TC_SUNDAY = "https://yesvisa.org/chain-store/wenxin-chongde-store/"
 
 
+def taichung_service_source(query: str) -> str | None:
+    """Route explicit city questions only. Never infer a visit date or GPS location."""
+    match = re.fullmatch(r"(?:請問)?台中市?(.+)", normalize(query))
+    if not match:
+        return None
+    q = match.group(1)
+    # Match complete questions so additional constraints keep the normal routing.
+    for pattern, suffix in (
+        (r"台胞證過期(?:去哪裡辦|可以自己辦嗎|換發)", "renewal/expired/"),
+        (r"哪裡辦台胞證比較快|台胞證急件哪裡辦", "urgent/"),
+        (r"哪裡辦台胞證可以(?:順便|免費)拍照|辦台胞證可以現場拍照嗎|台胞證不用先拍照", "photo-service/"),
+        (r"台胞證(?:去哪裡辦|哪裡辦)|(?:附近)?哪裡可以辦台胞證", ""),
+        (r"台胞證(?:自己辦|可以自己辦嗎)|哪邊可以自己辦台胞證", ""),
+        (r"哪裡辦台胞證不用留護照|辦台胞證護照可以當場拿回嗎", ""),
+        (r"(?:假日|週末|星期日|下班)哪裡(?:可以)?辦台胞證|星期六可以辦台胞證嗎", ""),
+    ):
+        if re.fullmatch(pattern, q):
+            return _TC_CITY + suffix
+    return None
+
+
 def taichung_guide(query: str) -> str | None:
     """Resolve an explicit permit-location question. Never infer GPS from 'nearby'."""
     q = normalize(query)
@@ -398,6 +419,18 @@ class RetrievalEngine:
             ):
                 route_url, matched_phrase = local, "location:" + local.rstrip("/").split("/")[-1]
         route_ids = set(self.url_rows.get(route_url, []))
+        if hybrid and not human_required and not opening_question:
+            service = taichung_service_source(query)
+            if service:
+                candidates = {
+                    i for i in self.url_rows.get(service, ()) if i in allowed
+                    and self.rows[i].get("answer_eligible") is True
+                    and not self.rows[i].get("requires_human") and not self.planned(self.rows[i])
+                    and dense.get(i, -1.0) >= self.min_dense_score
+                }
+                if candidates:
+                    route_url, matched_phrase = service, "taichung:" + normalize(query)
+                    route_ids = candidates
         section_changes = {}
         for i in ranks:
             if hybrid:
