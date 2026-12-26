@@ -34,3 +34,27 @@ class PermitLocationTests(unittest.TestCase):
                       "中壢辦台胞證，週日出發，能到店嗎", "板南線台北台胞證門市", "文心崇德台胞證門市照片規格"):
             with self.subTest(query=query):
                 self.assertIsNone(runtime.permit_location_source(query))
+
+
+    def test_taichung_services(self):
+        for query, suffix in (
+            ("臺中市台胞證去哪裡辦？", ""),
+            ("台中附近哪裡可以辦台胞證", ""),
+            ("台中台胞證過期去哪裡辦", "renewal/expired/"),
+            ("台中台胞證可以自己辦嗎", ""),
+            ("請問台中哪裡辦台胞證比較快", "urgent/"),
+            ("台中假日哪裡可以辦台胞證", ""),
+            ("台中哪裡辦台胞證不用留護照", ""),
+            ("台中哪裡辦台胞證可以順便拍照", "photo-service/"),
+        ):
+            with self.subTest(query=query):
+                self.assertEqual(runtime.taichung_service_source(query),
+                                 "https://yesvisa.org/taichung-taiwan-compatriot-permit/" + suffix)
+
+    def test_taichung_service_boundaries(self):
+        for query in ("附近哪裡可以辦台胞證", "桃園台胞證去哪裡辦", "台中台胞證去哪裡辦桃園取件",
+                      "台中12/26假日哪裡可以辦台胞證", "台中國定假日哪裡可以辦台胞證",
+                      "台中週五24小時台胞證急件哪裡辦", "台中台胞證照片規格",
+                      "台中台灣大道台胞證停車入口", "台中台胞證急件哪裡辦今天能取嗎"):
+            with self.subTest(query=query):
+                self.assertIsNone(runtime.taichung_service_source(query))
