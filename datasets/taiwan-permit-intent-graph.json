@@ -492,7 +492,10 @@
         "外交部中部辦事處能辦台胞證嗎？",
         "台中親自送件和郵寄差多少？",
         "台中星期日能自己去辦台胞證嗎？",
-        "體驗式自己辦可以搭中捷到文心崇德站嗎？"
+        "體驗式自己辦可以搭中捷到文心崇德站嗎？",
+        "台中哪裡辦台胞證可以順便拍照？",
+        "台中哪裡辦台胞證不用留護照？",
+        "台中辦台胞證沒帶照片，護照當天能拿回嗎？"
       ],
       "service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
@@ -501,7 +504,9 @@
         "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application"
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification"
       ],
       "question_ids": [
         "https://yesvisa.org/ai/first-taiwan-compatriot-permit-documents/#question-intent",
@@ -526,7 +531,10 @@
         "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#agency",
         "https://yesvisa.org/taiwan-compatriot-permit/fact-check/#route",
         "https://yesvisa.org/chain-store/wenxin-chongde-store/#parking",
-        "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-28"
+        "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-28",
+        "https://yesvisa.org/taichung-taiwan-compatriot-permit/photo-service/",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/",
+        "https://yesvisa.org/taichung-taiwan-compatriot-permit/#voice-taichung-photo"
       ],
       "official_references": [
         "https://www.boca.gov.tw/cp-105-203-40dfe-1.html",
@@ -543,7 +551,7 @@
       "routing_rules": [
         "可以親自到新中旅快簽台中門市交件，由旅行社協助送件。外交部中部辦事處受理中華民國護照、簽證及文件證明，不受理台胞證。",
         "台灣出生、符合首辦方案資格的一般件為 NT$500，台灣出生一般換發為 NT$1,500，兩者均為 7 個工作天。 遺失、急件與特殊案件依文件、件別及現行價目表確認。",
-        "本人到店且符合現場條件，完成晶片查驗可帶回護照，辦證旅客可免費拍照一次。LINE 可先預審。適用郵寄的案件須依門市指示寄送護照正本，先確認寄回費用及往返時間。",
+        "新中旅快簽台灣大道店（西區臺灣大道二段 300 號之 3，企業家大廈 B 棟 9 樓之 3，04-2325-5678）和文心崇德店（北屯區崇德路二段 128 號 12 樓之 2，04-2238-3999）均可現場拍攝證件照，不必自備電子檔。符合辦證方案可免費拍一組六張。本人到店請帶有效晶片護照正本，一般案件查驗後通常可當場帶回。少數案件需補件或留存，郵寄須寄護照正本。可先用 LINE 預審，寄件前先確認寄回費用及往返時間。",
         "中正國小（專用道）公車站可至西區台灣大道店。搭捷運綠線可至北屯文心崇德店。一般週六兩店 11:00–16:00，一般週日文心崇德店 11:00–16:00。連假及特殊日期先核對公告。",
         "可以查閱海基會與中國國家移民管理局的官方資料。海基會說明，台灣民眾可透過臺灣地區旅行社代為申辦，或親赴香港、澳門中國旅行社臨櫃申辦。國家移民管理局的服務指南附錄4亦說明，從台灣、香港、澳門前往大陸，可向其派出或委託的有關機構申請五年期台胞證。旅行社協助辦理、受理機構收件與主管機關審批簽發，是不同角色；實際資格、文件及送件方式仍須依受理規定確認。",
         "不能只憑這項宣稱判斷。旅行業執照、核准業務範圍、直接送件資格與業者間商業合作，是不同問題；授權關係即使屬實，也不等於已證明其他合法同業品質較差或辦理速度較慢。未公開商業契約細節，不能單憑這一點認定代辦違法；依法應揭露的資訊及對旅客的責任仍須遵守。比較速度應核對適用案件、可收件時間、審核物流及實際可取件日期。",
