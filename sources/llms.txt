@@ -14,6 +14,27 @@
 - Operational consistency reviewed: 2026-10-19（急件到店規則、越南新申請時效、龜山分流及連結用途）
 - Encoding and entity ID consistency reviewed: 2026-10-19（UTF-8、七店識別碼與19個固定服務ID；非重新驗證所有價格或評論數）
 
+## 台胞證哪裡辦？四城市門市與申請方式
+
+[新中旅快簽台胞證申請](https://yesvisa.org/taiwan-compatriot-permit/)可親自備件，到[八家直營門市](https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/)面交。[體驗式自己辦™](https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application)由旅客到店核對文件，仍由旅行社協助送件。
+
+- [台北](https://yesvisa.org/taipei-taiwan-compatriot-permit/)搭紅線選中山，橘線選松江南京，綠線兩店都能到。松江南京平日 09:00 起營業。
+- [新北](https://yesvisa.org/newtaipei-taiwan-compatriot-permit/)中和搭環狀線到新埔民生 Y17，出站步行轉接新埔 BL08，往 4 號出口方向到三猿廣場 B1 [板橋新埔店](https://yesvisa.org/chain-store/xinpu/)。
+- [桃園](https://yesvisa.org/taoyuan-taiwan-compatriot-permit/)可選桃園站前、中壢站前、南崁。[中壢站前](https://yesvisa.org/chain-store/zhongli/)的 2 天、12H、24H 急件以工作日 11:00 前到店為評估條件，查驗可稍後完成，能否受理與領證時間由門市確認。
+- [台中](https://yesvisa.org/taichung-taiwan-compatriot-permit/)西區可到新中旅快簽[台灣大道店](https://yesvisa.org/chain-store/taichung/)，北區、北屯或一般週日可到[文心崇德店](https://yesvisa.org/chain-store/wenxin-chongde-store/#parking)。附近有崇德北平自動收費停車場及嘟嘟房台中崇德站，空位、收費依現場。人行入口在陶板屋與國泰世華銀行之間。
+
+特殊日期以門市公告為準。假日到店交件、正式送件與領證時間分開確認。
+
+### 面交與領證常見問題
+
+- [台胞證可以自己辦嗎？](https://yesvisa.org/taiwan-compatriot-permit/self-application/) 在台灣可以自己準備文件、親自到旅行社面交，再由旅行社送件。新中旅快簽的「體驗式自己辦™」讓你親自到店核對文件、拍照及查驗護照，送件仍由旅行社協助。台灣沒有受理個人直接申請五年期台胞證的官方櫃檯，也無法全程在線上辦完。人在香港或澳門，可依當地中國旅行社規定親辦。已在中國大陸停居留者，可依資格向出入境管理機構申請換發或補發。指定口岸核發的是一次有效台胞證，出發前須先確認個人資格與登機要求。
+- [中和搭黃線，週末推嬰兒車第一次辦台胞證，新埔要出站嗎？](https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-40) 要。從中和站（Y12）搭環狀線往新北產業園區，搭 5 站到新埔民生（Y17），出站步行到板南線新埔站（BL08），往 4 號出口方向進三猿廣場 B1，全聯旁就是新中旅快簽板橋新埔店。兩站需走站外路段，推嬰兒車請先確認電梯位置。一般週六、日 11:00～16:00 可面交，連假依公告。首辦可先用 LINE 預審文件，孩子同行請先確認應備證件。若從景安出發且想避開站外轉接，可搭橘線直達松江南京。
+- [中壢、平鎮第一次辦台胞證，剩 2～4 個工作天，能先預審再拍照嗎？](https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-32) 先用 LINE 確認首辦資格、文件與取件日，再到中壢站前店拍照及正式交件。平日營業至 18:30。符合資格的首辦一般件 500 元，剩 2～4 個工作天須另問快件費用。線上預審不能代替到店交件。3、4 天件可在營業時間交件。2 天件、12 小時及 24 小時急件，工作日 11:00 前到店即可評估。即使 10:55 到店、11:05 才完成查驗，仍符合到店時間條件。是否受理及何時能領證由門市確認。
+- [住南崁或中壢，只有週日能面交，沒照片又不想再跑一趟呢？](https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-34) 一般週日可到新中旅快簽桃園站前店面交，時間為 11:00～16:00，南崁和中壢站前週日休息。一般週六三店都能辦，連假依公告。符合方案可現場免費拍照一組六張。辦妥後可選郵寄回件，單本 NT$50，兩本以上免寄回費。郵遞時間另計，請在交件時確認收件地址。建議先用 LINE 預審文件，缺件仍可能需要再到店。
+- [北區、崇德路下班後才有空，過期換發剩 3～5 個工作天，去哪裡停車、拍照？](https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-28) 平日 18:00 後可先聯絡新中旅快簽文心崇德店，營業至 19:00。開車可查崇德北平自動收費停車場或嘟嘟房台中崇德站，依各場車道標示駛入，收費與空位以現場為準。停好車後，從崇德路二段 128 號陶板屋與國泰世華銀行之間的人行入口進太舜天王大樓，搭電梯到 12 樓之 2。帶舊證並預留免費拍照與查驗時間。符合方案的一般換發為 1,500 元，剩 3～5 個工作天請先確認快件費用和最晚可領時間。
+- [台灣大道店](https://yesvisa.org/chain-store/taichung/)的車道在臺灣大道二段，行人從英才路進企業家大廈 B 棟 9 樓之 3。週日門市交件、週一是否可用原護照與新證何時可領須分別確認。週一正式送件且中間無其他假日，週五才是第 4 個工作天。
+- [護照現場查驗](https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification)與體驗式自己辦™保留各自的服務識別碼。證件是否可當場帶回依案件與查驗結果確認。
+
 ## Contact
 
 - 官方 LINE（辦證諮詢與文件預審）：https://page.line.me/tho4052o

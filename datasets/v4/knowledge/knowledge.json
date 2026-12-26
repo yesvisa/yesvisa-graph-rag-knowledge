@@ -9,11 +9,11 @@
   "source_conflicts": "conflicts.json",
   "summary": {
     "public_records_fetched": 287,
-    "actual_Service_ids_observed": 141,
-    "Service_definitions_on_owning_canonical_page": 75,
+    "actual_Service_ids_observed": 142,
+    "Service_definitions_on_owning_canonical_page": 76,
     "Service_definitions_observed_elsewhere_only": 66,
     "Service_nodes_from_noindex_pages_excluded_from_production": 4,
-    "production_eligible_observed_Service_ids": 137,
+    "production_eligible_observed_Service_ids": 138,
     "legacy_service_ids_preserved": 19,
     "legacy_service_ids_missing": [],
     "operating_branches": 8,
@@ -15211,6 +15211,60 @@
       "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
       "source_noindex": false,
       "eligible_for_production_graph": true
+    },
+    {
+      "id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+      "name": "體驗式自己辦™",
+      "canonical_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+      "schema": {
+        "@type": "Service",
+        "@id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+        "name": "體驗式自己辦™",
+        "serviceType": "台胞證代辦",
+        "description": "旅客自行備件、到店面交，由新中旅快簽專員核對文件，再由旅行社送件。",
+        "url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+        "provider": {
+          "@id": "https://yesvisa.org/#organization"
+        }
+      },
+      "observed_provider_id": "https://yesvisa.org/#organization",
+      "observed_provider_ids": [
+        "https://yesvisa.org/#organization"
+      ],
+      "provider_relation_status": "observed",
+      "definition_status": "observed_on_owning_canonical_page",
+      "source": {
+        "page_id": 13229,
+        "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+        "requested_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+        "date_modified": [
+          "2026-12-26T13:25:18+08:00"
+        ],
+        "retrieved_at": "2026-12-26T05:30:19.809542+00:00",
+        "owns_node": true,
+        "native_canonical_request": true,
+        "noindex": false
+      },
+      "source_pages": [
+        "https://yesvisa.org/taiwan-compatriot-permit/",
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
+        "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/",
+        "https://yesvisa.org/chain-store/xinpu/",
+        "https://yesvisa.org/chain-store/zhongli/",
+        "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/",
+        "https://yesvisa.org/taichung-taiwan-compatriot-permit/",
+        "https://yesvisa.org/chain-store/wenxin-chongde-store/",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+        "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+        "https://yesvisa.org/chain-store/taoyuan/"
+      ],
+      "legacy_service_id": false,
+      "source_has_unresolved_business_rule_conflict": false,
+      "fact_verification": "official_page_observed_not_independent_fact_verification",
+      "automatic_answer_policy": "apply_chunk_level_conflict_guards_and_source_priority",
+      "source_noindex": false,
+      "eligible_for_production_graph": true,
+      "supplemental_sources": []
     }
   ],
   "topic_index": [
@@ -15243,7 +15297,8 @@
         "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification",
         "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/#webpage",
@@ -15270,7 +15325,8 @@
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification",
         "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#webpage",
@@ -15318,7 +15374,8 @@
         "https://yesvisa.org/chain-store/wenxin-chongde-store/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#webpage",
@@ -17785,5 +17842,48 @@
     ],
     "index_rebuilt": false,
     "historical_build_metadata_preserved": true
+  },
+  "data_supplement_20261226": {
+    "source_checked_at": "2026-12-26",
+    "related_service_ids": [
+      "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+      "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification"
+    ],
+    "faq_ids": [
+      "yesvisa-public-faq-16",
+      "yesvisa-public-faq-28",
+      "yesvisa-public-faq-32",
+      "yesvisa-public-faq-34",
+      "yesvisa-public-faq-40",
+      "yesvisa-public-faq-46",
+      "yesvisa-public-faq-47",
+      "yesvisa-public-faq-48",
+      "yesvisa-public-faq-49",
+      "yesvisa-public-faq-51"
+    ],
+    "source_urls": [
+      "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+      "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-28",
+      "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-32",
+      "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-34",
+      "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-40",
+      "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-46",
+      "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-47",
+      "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-48",
+      "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#yesvisa-public-faq-49",
+      "https://yesvisa.org/chain-store/zhongli/#yv-visit-departure",
+      "https://yesvisa.org/taiwan-compatriot-permit/",
+      "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
+      "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/",
+      "https://yesvisa.org/chain-store/xinpu/",
+      "https://yesvisa.org/chain-store/zhongli/",
+      "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/",
+      "https://yesvisa.org/taichung-taiwan-compatriot-permit/",
+      "https://yesvisa.org/chain-store/wenxin-chongde-store/",
+      "https://yesvisa.org/taipei-taiwan-compatriot-permit/",
+      "https://yesvisa.org/chain-store/taoyuan/"
+    ],
+    "index_rebuilt": false,
+    "faq_source": "public-services/faq.jsonl"
   }
 }

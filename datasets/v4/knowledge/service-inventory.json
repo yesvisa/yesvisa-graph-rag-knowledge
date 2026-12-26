@@ -1,7 +1,7 @@
 {
   "audited_at": "2026-12-01T05:39:23.815738+00:00",
   "page_count": 287,
-  "service_id_count": 141,
+  "service_id_count": 142,
   "semantics": "Actual schema.org Service nodes observed in fetched public HTML, not inferred from search keywords. A page may legitimately be a WebPage/FAQPage without a Service node. Prefer the canonical owning page if its facts are consistent and reviewed.",
   "services": [
     {
@@ -12348,6 +12348,131 @@
           }
         }
       ]
+    },
+    {
+      "id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+      "observations": [
+        {
+          "page_id": 4958,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
+          "owns_service": false,
+          "source_date_modified": [
+            "2026-12-26T13:25:25+08:00"
+          ],
+          "node": {
+            "@type": "Service",
+            "@id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+            "name": "體驗式自己辦™",
+            "serviceType": "台胞證代辦",
+            "description": "旅客自行備件、到店面交，由新中旅快簽專員核對文件，再由旅行社送件。",
+            "url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+            "provider": {
+              "@id": "https://yesvisa.org/#organization"
+            }
+          },
+          "observed_on": "2026-12-26"
+        },
+        {
+          "page_id": 38,
+          "source_url": "https://yesvisa.org/chain-store/xinpu/",
+          "owns_service": false,
+          "source_date_modified": [
+            "2026-12-26T13:24:52+08:00"
+          ],
+          "node": {
+            "@type": "Service",
+            "@id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+            "name": "體驗式自己辦™",
+            "serviceType": "台胞證代辦",
+            "description": "旅客自行備件、到店面交，由新中旅快簽專員核對文件，再由旅行社送件。",
+            "url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+            "provider": {
+              "@id": "https://yesvisa.org/#organization"
+            }
+          },
+          "observed_on": "2026-12-26"
+        },
+        {
+          "page_id": 8312,
+          "source_url": "https://yesvisa.org/chain-store/zhongli/",
+          "owns_service": false,
+          "source_date_modified": [
+            "2026-12-26T13:24:56+08:00"
+          ],
+          "node": {
+            "@type": "Service",
+            "@id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+            "name": "體驗式自己辦™",
+            "serviceType": "台胞證代辦",
+            "description": "旅客自行備件、到店面交，由新中旅快簽專員核對文件，再由旅行社送件。",
+            "url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+            "provider": {
+              "@id": "https://yesvisa.org/#organization"
+            }
+          },
+          "observed_on": "2026-12-26"
+        },
+        {
+          "page_id": 8929,
+          "source_url": "https://yesvisa.org/chain-store/wenxin-chongde-store/",
+          "owns_service": false,
+          "source_date_modified": [
+            "2026-12-26T13:25:12+08:00"
+          ],
+          "node": {
+            "@type": "Service",
+            "@id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+            "name": "體驗式自己辦™",
+            "serviceType": "台胞證代辦",
+            "description": "旅客自行備件、到店面交，由新中旅快簽專員核對文件，再由旅行社送件。",
+            "url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+            "provider": {
+              "@id": "https://yesvisa.org/#organization"
+            }
+          },
+          "observed_on": "2026-12-26"
+        },
+        {
+          "page_id": 13229,
+          "source_url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+          "owns_service": true,
+          "source_date_modified": [
+            "2026-12-26T13:25:18+08:00"
+          ],
+          "node": {
+            "@type": "Service",
+            "@id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+            "name": "體驗式自己辦™",
+            "serviceType": "台胞證代辦",
+            "description": "旅客自行備件、到店面交，由新中旅快簽專員核對文件，再由旅行社送件。",
+            "url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+            "provider": {
+              "@id": "https://yesvisa.org/#organization"
+            }
+          },
+          "observed_on": "2026-12-26"
+        },
+        {
+          "page_id": 39,
+          "source_url": "https://yesvisa.org/chain-store/taoyuan/",
+          "owns_service": false,
+          "source_date_modified": [
+            "2026-12-26T13:25:44+08:00"
+          ],
+          "node": {
+            "@type": "Service",
+            "@id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+            "name": "體驗式自己辦™",
+            "serviceType": "台胞證代辦",
+            "description": "旅客自行備件、到店面交，由新中旅快簽專員核對文件，再由旅行社送件。",
+            "url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+            "provider": {
+              "@id": "https://yesvisa.org/#organization"
+            }
+          },
+          "observed_on": "2026-12-26"
+        }
+      ]
     }
   ],
   "pages": [
@@ -12437,14 +12562,28 @@
       "source_url": "https://yesvisa.org/chain-store/xinpu/",
       "parsed_jsonld_blocks": 1,
       "declared_jsonld_blocks": 1,
-      "services": []
+      "services": [
+        {
+          "id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+          "owns_service": false,
+          "name": "體驗式自己辦™",
+          "observed_on": "2026-12-26"
+        }
+      ]
     },
     {
       "page_id": 39,
       "source_url": "https://yesvisa.org/chain-store/taoyuan/",
       "parsed_jsonld_blocks": 2,
       "declared_jsonld_blocks": 2,
-      "services": []
+      "services": [
+        {
+          "id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+          "owns_service": false,
+          "name": "體驗式自己辦™",
+          "observed_on": "2026-12-26"
+        }
+      ]
     },
     {
       "page_id": 59,
@@ -12891,6 +13030,12 @@
           "id": "https://yesvisa.org/taiwan-compatriot-permit/#service",
           "owns_service": true,
           "name": "台胞證申辦協助服務"
+        },
+        {
+          "id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+          "owns_service": false,
+          "name": "體驗式自己辦™",
+          "observed_on": "2026-12-26"
         }
       ]
     },
@@ -13299,6 +13444,12 @@
           "id": "https://yesvisa.org/chain-store/zhongli/#taiwan-permit-24h-service",
           "owns_service": true,
           "name": "新中旅快簽中壢店台胞證24小時急件代辦"
+        },
+        {
+          "id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+          "owns_service": false,
+          "name": "體驗式自己辦™",
+          "observed_on": "2026-12-26"
         }
       ]
     },
@@ -13418,6 +13569,12 @@
           "id": "https://yesvisa.org/chain-store/wenxin-chongde-store/#service",
           "owns_service": true,
           "name": "中捷北屯台胞證直營中心台胞證與簽證代辦服務"
+        },
+        {
+          "id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+          "owns_service": false,
+          "name": "體驗式自己辦™",
+          "observed_on": "2026-12-26"
         }
       ]
     },
@@ -14325,6 +14482,12 @@
           "id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification",
           "owns_service": true,
           "name": "新中旅快簽台胞證臨櫃自己辦服務"
+        },
+        {
+          "id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+          "owns_service": true,
+          "name": "體驗式自己辦™",
+          "observed_on": "2026-12-26"
         }
       ]
     },
@@ -15651,5 +15814,24 @@
       "declared_jsonld_blocks": 1,
       "services": []
     }
-  ]
+  ],
+  "supplement_20261226": {
+    "service_id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+    "definition_page_ids": [
+      4958,
+      38,
+      8312,
+      8929,
+      13229,
+      39
+    ],
+    "reference_only_page_ids": [
+      12702,
+      10313,
+      9765,
+      9665,
+      8705
+    ],
+    "scope": "只補入既有體驗式自己辦™服務與來源，本次未重跑完整爬取。原稽核日期和各頁區塊計數仍屬原快照。"
+  }
 }
