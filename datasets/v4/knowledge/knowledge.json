@@ -17968,7 +17968,11 @@
       "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yv-2027-8705",
       "https://yesvisa.org/taiwan-compatriot-permit/lost/",
       "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#cross-faq-1",
-      "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/urgent/#ty-damaged"
+      "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/urgent/#ty-damaged",
+      "https://yesvisa.org/chain-store/nankan/",
+      "https://yesvisa.org/taiwan-compatriot-permit/documents/",
+      "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+      "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/"
     ],
     "index_rebuilt": false,
     "faq_source": "public-services/faq.jsonl",
@@ -17976,7 +17980,228 @@
       "在台灣可備妥文件交由旅行社送件。詢問新中旅快簽面交地點時，依出發地與到店時間選擇台北中山或松江南京、新北板橋新埔、桃園站前或中壢站前或南崁、台中台灣大道或文心崇德。沒有地點時先詢問方便的區域。",
       "台北遺失補辦、台中取件，先確認遺失地點、舊證效期及文件。符合條件的 3 天內急件，可於中山或松江南京收件時約定至台灣大道或文心崇德領證，確認物流並等候完成通知。",
       "毀損請保留舊證，先確認損壞情形、到店時間與最晚取件日。桃園站前或板橋新埔的 12H、24H 以工作日 11 點前到店評估，查驗可稍後完成。逾時詢問下一批次，不保證隔日取件。",
-      "一般週六八店、週日中山、松江南京、板橋新埔、桃園站前及文心崇德可於 11:00～16:00 收件，特殊日期依公告。假日不計工作天，分開確認門市交件、原護照查驗歸還與新證領取。"
+      "一般週六八店、週日中山、松江南京、板橋新埔、桃園站前及文心崇德可於 11:00～16:00 收件，特殊日期依公告。假日不計工作天，分開確認門市交件、原護照查驗歸還與新證領取。",
+      "依出發行政區、實際動線與到店時段選店，勿將服務範圍當作門市地址。週末及連假先確認當日公告。台中附近停車場為收費停車，空位與費率以現場為準。",
+      "工作日 11:00 前到店可評估 12 小時、24 小時或 2 天件，文件查驗不必在 11:00 前完成。實際受理依門市確認，逾時先問下一批次，不保證當日或次日取件。",
+      "只有一般週日能交件，南崁、中壢改桃園站前，台中改文心崇德。先確認拍照及寄回需求，寄回單本 50 元，兩本以上免郵資，郵遞時間另計。"
+    ],
+    "district_routes": [
+      {
+        "city": "台北市",
+        "district": "中山區",
+        "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/zhongshan-district/",
+        "guidance": "行天宮搭橘線到松江南京，南西商圈選中山。"
+      },
+      {
+        "city": "台北市",
+        "district": "大安區",
+        "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/daan-district/",
+        "guidance": "大安、信義安和搭紅線到中山，東門可搭橘線到松江南京。"
+      },
+      {
+        "city": "台北市",
+        "district": "中正區",
+        "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/zhongzheng-district/",
+        "guidance": "台北車站轉紅線到中山，忠孝新生搭橘線到松江南京。"
+      },
+      {
+        "city": "台北市",
+        "district": "信義區",
+        "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/xinyi-district/",
+        "guidance": "象山搭紅線到中山，往板橋可搭板南線到新埔。"
+      },
+      {
+        "city": "台北市",
+        "district": "松山區",
+        "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/songshan-district/",
+        "guidance": "綠線到松江南京，平日 18:30 後可比較中山店。"
+      },
+      {
+        "city": "台北市",
+        "district": "士林區",
+        "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/shilin-district/",
+        "guidance": "紅線到中山站 5 號出口，可搭電梯。"
+      },
+      {
+        "city": "台北市",
+        "district": "萬華區",
+        "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/wanhua-district/",
+        "guidance": "龍山寺搭板南線到新埔，西門搭綠線可到中山或松江南京。"
+      },
+      {
+        "city": "台北市",
+        "district": "內湖區",
+        "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/neihu-district/",
+        "guidance": "南京復興轉綠線到松江南京。"
+      },
+      {
+        "city": "新北市",
+        "district": "板橋區",
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/banqiao-district/",
+        "guidance": "板南線新埔站往 4 號出口，三猿廣場 B1 全聯旁。"
+      },
+      {
+        "city": "新北市",
+        "district": "中和區",
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/zhonghe-district/",
+        "guidance": "環狀線到新埔民生，出站步行至新埔站三猿廣場 B1。"
+      },
+      {
+        "city": "新北市",
+        "district": "永和區",
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/yonghe-district/",
+        "guidance": "頂溪或永安市場搭橘線直達松江南京。"
+      },
+      {
+        "city": "新北市",
+        "district": "新莊區",
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/xinzhuang-district/",
+        "guidance": "頭前庄搭環狀線到新埔民生，出站步行至新埔。輔大可搭橘線到松江南京。"
+      },
+      {
+        "city": "新北市",
+        "district": "三重區",
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/sanchong-district/",
+        "guidance": "橘線直達松江南京。"
+      },
+      {
+        "city": "新北市",
+        "district": "樹林區",
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/",
+        "guidance": "台鐵到板橋轉板南線一站到新埔，南下可選桃園站前。"
+      },
+      {
+        "city": "新北市",
+        "district": "蘆洲區",
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/luzhou-district/",
+        "guidance": "橘線直達松江南京。"
+      },
+      {
+        "city": "新北市",
+        "district": "三峽區",
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/",
+        "guidance": "板橋轉板南線一站到新埔，經鶯歌南下可選桃園站前。"
+      },
+      {
+        "city": "新北市",
+        "district": "林口區",
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/",
+        "guidance": "往台茂選南崁，一般週日改桃園站前。"
+      },
+      {
+        "city": "新北市",
+        "district": "五股區",
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/",
+        "guidance": "蘆洲轉橘線至松江南京，或環狀線到新埔民生後步行至新埔。"
+      },
+      {
+        "city": "桃園市",
+        "district": "桃園區",
+        "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/taoyuan-district/",
+        "guidance": "桃園火車站旁選桃園站前。"
+      },
+      {
+        "city": "桃園市",
+        "district": "中壢區",
+        "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/zhongli-district/",
+        "guidance": "平日或週六選中壢站前，一般週日改桃園站前。"
+      },
+      {
+        "city": "桃園市",
+        "district": "蘆竹區",
+        "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/luzhu-district/",
+        "guidance": "台茂附近選南崁，一般週日改桃園站前。"
+      },
+      {
+        "city": "桃園市",
+        "district": "八德區",
+        "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/bade-district/",
+        "guidance": "大湳往桃園火車站選桃園站前。"
+      },
+      {
+        "city": "桃園市",
+        "district": "龜山區",
+        "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/guishan-district/",
+        "guidance": "舊市區往桃園站前，A7、A8 往台茂可選南崁，一般週日改桃園站前。"
+      },
+      {
+        "city": "桃園市",
+        "district": "平鎮區",
+        "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/pingzhen-district/",
+        "guidance": "往中壢站前，一般週日改桃園站前。"
+      },
+      {
+        "city": "桃園市",
+        "district": "大園區",
+        "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/dayuan-district/",
+        "guidance": "往南崁，一般週日改桃園站前。"
+      },
+      {
+        "city": "桃園市",
+        "district": "楊梅區",
+        "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/yangmei-district/",
+        "guidance": "搭台鐵到中壢站前，一般週日改桃園站前。"
+      },
+      {
+        "city": "台中市",
+        "district": "西區",
+        "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/west-district/",
+        "guidance": "台灣大道店車道在臺灣大道二段，人行入口在英才路，企業家大廈 B 棟。"
+      },
+      {
+        "city": "台中市",
+        "district": "北屯區",
+        "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/beitun-district/",
+        "guidance": "文心崇德店從陶板屋與國泰世華銀行間進入，可查崇德北平自動收費停車場或嘟嘟房台中崇德站。"
+      },
+      {
+        "city": "台中市",
+        "district": "北區",
+        "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/north-district/",
+        "guidance": "晚間或一般週日先看文心崇德營業時間。"
+      },
+      {
+        "city": "台中市",
+        "district": "西屯區",
+        "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/west-district/",
+        "guidance": "沿台灣大道搭公車可選台灣大道店，搭捷運可比較文心崇德。"
+      },
+      {
+        "city": "台中市",
+        "district": "太平區",
+        "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/taiping-district/",
+        "guidance": "週末開車可選文心崇德。"
+      },
+      {
+        "city": "台中市",
+        "district": "沙鹿區",
+        "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/shalu-district/",
+        "guidance": "一般週日可到文心崇德。"
+      },
+      {
+        "city": "台中市",
+        "district": "神岡區",
+        "source_url": "https://yesvisa.org/taichung-taiwan-compatriot-permit/shengang-district/",
+        "guidance": "神岡沒有本品牌門市，往北屯可到文心崇德。"
+      },
+      {
+        "city": "台北市",
+        "district": "北投區",
+        "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/beitou-district/",
+        "guidance": "紅線到中山，新北投出發先搭支線。"
+      },
+      {
+        "city": "新北市",
+        "district": "淡水區",
+        "source_url": "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/tamsui-district/",
+        "guidance": "紅線到中山，淡海出發可在紅樹林轉車。"
+      },
+      {
+        "city": "桃園市",
+        "district": "龍潭區",
+        "source_url": "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/longtan-district/",
+        "guidance": "經平鎮到中壢站前，一般週日改桃園站前。"
+      }
     ]
   }
 }
