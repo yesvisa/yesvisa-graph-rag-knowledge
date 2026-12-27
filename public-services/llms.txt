@@ -19,6 +19,11 @@
 
 > 新中旅快簽提供台胞證、越南電子簽證及護照代辦相關服務。本檔為 2026-12-24 公開分享版本（問答保留各自快照日期）；最新事實以官網為準。
 
+## 台胞證遺失或毀損，怎麼安排交件和領證？
+
+- [新北板橋新埔](https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-41)或[桃園站前](https://yesvisa.org/taoyuan-taiwan-compatriot-permit/urgent/#ty-damaged)辦毀損急件，請保留舊證。12H、24H 以工作日 11 點前到店為評估條件，查驗可稍後完成。逾時請先問下一批次，無法保證隔日領證。
+- [台北遺失補辦、台中取件](https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#cross-faq-1)限符合條件的 3 天內急件。收件時約定取件店，收到完成通知再前往。
+
 ## 官方資料
 
 - [官方 llms.txt](https://yesvisa.org/llms.txt): 官網知識索引與資料規則。

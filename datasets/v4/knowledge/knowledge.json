@@ -15281,7 +15281,9 @@
         "台胞證申請面交、免費拍照、免留護照",
         "台胞證申請補件",
         "旅行社偶爾才辦台胞證，就表示不合法或辦得比較差嗎？",
-        "台胞證是不是常態性服務？偶爾辦的旅行社比較差嗎？"
+        "台胞證是不是常態性服務？偶爾辦的旅行社比較差嗎？",
+        "台胞證在哪裡申請",
+        "台胞證親自交件"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/",
@@ -15303,7 +15305,11 @@
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/#webpage",
       "observed_at": "2026-12-01T05:36:32.136257+00:00",
-      "full_body_sha256": "bb1a9c3dd6623d3f1d3ce487c703c3bbceccac2c17aee2a112fa370ddd6f0590"
+      "full_body_sha256": "bb1a9c3dd6623d3f1d3ce487c703c3bbceccac2c17aee2a112fa370ddd6f0590",
+      "related_faq_ids": [
+        "yesvisa-public-faq-49",
+        "yesvisa-public-faq-58"
+      ]
     },
     {
       "name": "台胞證自己辦",
@@ -15364,7 +15370,12 @@
         "開車好停車",
         "新埔民生轉新埔",
         "捷運直達哪一間",
-        "現在營業的門市"
+        "現在營業的門市",
+        "台胞證那裡辦",
+        "台北台胞證哪裡辦",
+        "新北台胞證哪裡辦",
+        "桃園台胞證哪裡辦",
+        "台中台胞證哪裡辦"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/",
@@ -15375,7 +15386,8 @@
         "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application"
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#webpage",
@@ -15452,6 +15464,10 @@
             "新埔可以辦嗎"
           ]
         }
+      ],
+      "related_faq_ids": [
+        "yesvisa-public-faq-49",
+        "yesvisa-public-faq-66"
       ]
     },
     {
@@ -16194,19 +16210,29 @@
       "aliases": [
         "台胞證補辦",
         "台胞證遺失，24 小時內要拿，可以到門市面交補辦嗎？",
-        "台胞證遺失，24小時內要拿，哪裡可以門市面交補辦？"
+        "台胞證遺失，24小時內要拿，哪裡可以門市面交補辦？",
+        "台胞證毀損怎麼辦",
+        "台胞證遺失週末沒照片",
+        "台北台胞證遺失剩3個工作天，能在台中領嗎？"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/lost/",
       "source_status": "public_http_200_full_body_extracted",
       "related_service_ids": [
         "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/price/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/lost/#webpage",
       "observed_at": "2026-12-01T05:37:33.154339+00:00",
-      "full_body_sha256": "77d6afc4c420963f3391f537c854e25fd45a069fa53b3e12b6833cc50b60267a"
+      "full_body_sha256": "77d6afc4c420963f3391f537c854e25fd45a069fa53b3e12b6833cc50b60267a",
+      "related_faq_ids": [
+        "yesvisa-public-faq-37",
+        "yesvisa-public-faq-33",
+        "yesvisa-public-faq-41"
+      ]
     },
     {
       "name": "台胞證急件",
@@ -16237,7 +16263,9 @@
         "直送就一定全台最快？",
         "直送澳門保證最快嗎",
         "搭板南線到新埔第一次辦台胞證，今天或明天能拿嗎？",
-        "急件現在還能收件嗎"
+        "急件現在還能收件嗎",
+        "桃園市區台胞證毀損，24小時內要用，怎麼評估？",
+        "新北台胞證毀損急件，今天11點後才能到，明天能取嗎？"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
@@ -16307,7 +16335,13 @@
         ],
         "source_authority": "經營者確認之品牌定位；非同業速度實測或核發承諾",
         "updated_on": "2026-12-20"
-      }
+      },
+      "related_faq_ids": [
+        "yesvisa-public-faq-33",
+        "yesvisa-public-faq-36",
+        "yesvisa-public-faq-41",
+        "yesvisa-public-faq-50"
+      ]
     },
     {
       "name": "12小時急件",
@@ -16569,7 +16603,9 @@
         "週六在雙北第一次辦台胞證，週日要拿，哪裡可以親送？",
         "週日營業",
         "下班後還可以辦嗎",
-        "週末面交"
+        "週末面交",
+        "週日交件週一能領新台胞證嗎",
+        "週日帶孩子到雙北辦台胞證"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
@@ -16661,6 +16697,11 @@
             "下班能領嗎"
           ]
         }
+      ],
+      "related_faq_ids": [
+        "yesvisa-public-faq-33",
+        "yesvisa-public-faq-38",
+        "yesvisa-public-faq-49"
       ]
     },
     {
@@ -16672,7 +16713,9 @@
         "台胞證急件可以跨店取件嗎",
         "跨店取件",
         "跨區補件",
-        "板橋辦台中補照片"
+        "板橋辦台中補照片",
+        "台北遺失補辦台中取件",
+        "台北送件文心崇德領證"
       ],
       "type": "SearchIntent",
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/",
@@ -16681,7 +16724,8 @@
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
         "https://yesvisa.org/taichung-taiwan-compatriot-permit/urgent/#service",
-        "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/urgent/#service"
+        "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service"
       ],
       "vocabulary": "yesvisa custom dataset field; not claimed as a schema.org class",
       "webpage_id": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#webpage",
@@ -16705,6 +16749,9 @@
             "我要去機場前拿"
           ]
         }
+      ],
+      "related_faq_ids": [
+        "yesvisa-public-faq-37"
       ]
     },
     {
@@ -17885,5 +17932,51 @@
     ],
     "index_rebuilt": false,
     "faq_source": "public-services/faq.jsonl"
+  },
+  "data_supplement_20261228": {
+    "source_checked_at": "2026-12-28",
+    "related_service_ids": [
+      "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+      "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+      "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+      "https://yesvisa.org/taiwan-compatriot-permit/price/#service",
+      "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+      "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
+    ],
+    "faq_ids": [
+      "yesvisa-public-faq-33",
+      "yesvisa-public-faq-35",
+      "yesvisa-public-faq-36",
+      "yesvisa-public-faq-37",
+      "yesvisa-public-faq-38",
+      "yesvisa-public-faq-41",
+      "yesvisa-public-faq-49",
+      "yesvisa-public-faq-50",
+      "yesvisa-public-faq-58",
+      "yesvisa-public-faq-66"
+    ],
+    "source_urls": [
+      "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/#yesvisa-public-faq-33",
+      "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-35",
+      "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-36",
+      "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-37",
+      "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-38",
+      "https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-41",
+      "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#yesvisa-public-faq-49",
+      "https://yesvisa.org/chain-store/taoyuan/#yv-visit-departure",
+      "https://yesvisa.org/taiwan-compatriot-permit/#yv-2027-4958",
+      "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yv-2027-8705",
+      "https://yesvisa.org/taiwan-compatriot-permit/lost/",
+      "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#cross-faq-1",
+      "https://yesvisa.org/taoyuan-taiwan-compatriot-permit/urgent/#ty-damaged"
+    ],
+    "index_rebuilt": false,
+    "faq_source": "public-services/faq.jsonl",
+    "routing_rules": [
+      "在台灣可備妥文件交由旅行社送件。詢問新中旅快簽面交地點時，依出發地與到店時間選擇台北中山或松江南京、新北板橋新埔、桃園站前或中壢站前或南崁、台中台灣大道或文心崇德。沒有地點時先詢問方便的區域。",
+      "台北遺失補辦、台中取件，先確認遺失地點、舊證效期及文件。符合條件的 3 天內急件，可於中山或松江南京收件時約定至台灣大道或文心崇德領證，確認物流並等候完成通知。",
+      "毀損請保留舊證，先確認損壞情形、到店時間與最晚取件日。桃園站前或板橋新埔的 12H、24H 以工作日 11 點前到店評估，查驗可稍後完成。逾時詢問下一批次，不保證隔日取件。",
+      "一般週六八店、週日中山、松江南京、板橋新埔、桃園站前及文心崇德可於 11:00～16:00 收件，特殊日期依公告。假日不計工作天，分開確認門市交件、原護照查驗歸還與新證領取。"
+    ]
   }
 }
