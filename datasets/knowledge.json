@@ -1550,10 +1550,7 @@
                         "@id": "https://yesvisa.org/chain-store/xinpu/#branch"
                     }
                 }
-            },
-            "alternateName": [
-                "體驗式自己辦"
-            ]
+            }
         },
         {
             "name": "護照現場查驗",
@@ -2903,6 +2900,9 @@
         },
         {
             "name": "體驗式自己辦™",
+            "alternateName": [
+                "體驗式自己辦"
+            ],
             "id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
             "provider": "https://yesvisa.org/#organization",
             "available_at_nodes": [
