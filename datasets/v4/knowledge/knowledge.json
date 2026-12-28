@@ -12661,9 +12661,6 @@
         "mainEntityOfPage": {
           "@id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#webpage"
         },
-        "alternateName": [
-          "體驗式自己辦"
-        ],
         "description": "新中旅快簽以全台八個直營據點提供親自到店確認文件、現場拍照、必要護照查驗與旅行社代送服務。大台北三店、大桃園三店、大台中雙店依生活圈分流；台胞證捷運式快簽™、體驗式自己辦™與急件體感最快™著重交通、等候及取件便利，實際時效與服務適用條件須另行確認。"
       },
       "observed_provider_id": "https://yesvisa.org/#organization",
@@ -15219,6 +15216,9 @@
       "schema": {
         "@type": "Service",
         "@id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+        "alternateName": [
+          "體驗式自己辦"
+        ],
         "name": "體驗式自己辦™",
         "serviceType": "台胞證代辦",
         "description": "旅客自行備件、到店面交，由新中旅快簽專員核對文件，再由旅行社送件。",
