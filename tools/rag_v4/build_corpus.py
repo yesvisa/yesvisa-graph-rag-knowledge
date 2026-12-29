@@ -16,6 +16,7 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 
+from branch_registry import BranchRegistry
 
 MODEL_ID = "BAAI/bge-m3"
 MODEL_REVISION = "5617a9f61b028005a4858fdac845db406aefb181"
@@ -82,9 +83,11 @@ def main():
     ap.add_argument("--tokenizer", required=True)
     ap.add_argument("--output", type=Path, required=True)
     ap.add_argument("--conflicts", type=Path)
+    ap.add_argument("--branch-registry", type=Path, help="Existing datasets/knowledge.json; defaults to the repository copy")
     ap.add_argument("--max-tokens", type=int, default=480)
     ap.add_argument("--overlap-tokens", type=int, default=48)
     args = ap.parse_args()
+    branch_registry = BranchRegistry(args.branch_registry)
     from transformers import AutoTokenizer
     tokenizer = AutoTokenizer.from_pretrained(args.tokenizer, local_files_only=True)
     args.output.mkdir(parents=True, exist_ok=True)
@@ -171,19 +174,24 @@ def main():
         if reasons:
             excluded.append({"post_id":row["id"], "source_url":src, "canonical_url":canonical, "reasons":reasons})
             continue
-        seen_url[normurl(canonical)] = row["id"]
         path = urlsplit(canonical).path
         is_post = row["id"] in post_ids
-        planned = path in {"/chain-store/xinpu/", "/en/chain-store/xinpu/", "/2026new-node-new-taipei/"}
+        branch_policy = branch_registry.page_policy(row, is_post)
+        if branch_policy and branch_policy["exclude_reasons"]:
+            excluded.append({"post_id":row["id"], "source_url":src, "canonical_url":canonical, "reasons":branch_policy["exclude_reasons"]})
+            continue
+        seen_url[normurl(canonical)] = row["id"]
+        historical = bool(branch_policy and branch_policy["historical_reference"])
+        planned = bool(branch_policy and not branch_policy["eligible_for_routing"] and not historical)
         # Articles are retained for research, but never default customer-answer evidence.
-        eligible = not is_post and path not in REFERENCE_PATHS and not planned
+        eligible = not is_post and path not in REFERENCE_PATHS and not planned and not historical
         title = html.unescape(row.get("page_title") or row.get("title", {}).get("rendered", ""))
         priority = 35 if is_post else 70
         if path in CORE_PATHS or (path.startswith("/taiwan-compatriot-permit/") and path.count("/") <= 4):
             priority = 100
         elif path.startswith("/chain-store/"):
             priority = 95
-        if planned:
+        if planned or historical:
             priority = 20
         doc = {
             "id": f"wp-{row['id']}", "wp_post_id":row["id"],
@@ -194,11 +202,13 @@ def main():
             "fetched_at":row.get("requested_at"), "http_status":200,
             "content_sha256":digest(text), "html_sha256":row.get("html_sha256"),
             "source_method":row.get("source_method"), "body_complete":True,
-            "answer_eligible":eligible, "eligible_for_routing":not planned,
-            "lifecycle_status":"planned" if planned else "published",
+            "answer_eligible":eligible, "eligible_for_routing":not planned and not historical,
+            "lifecycle_status":"historical_reference" if historical else (branch_policy["operating_status"] if planned else "published"),
             "fact_verification":"source_observed_not_independently_verified",
             "retrieval_priority":priority, "text":text,
         }
+        if branch_policy:
+            doc.update({"branch_id":branch_policy["branch_id"], "operating_status":branch_policy["operating_status"], "branch_status_source":branch_registry.provenance()})
         documents.append(doc)
         for node in walk_nodes(row.get("jsonld", [])):
             typ = node.get("@type")
@@ -221,12 +231,13 @@ def main():
             if conflicting: flags.append("friday_saturday_processing_conflict")
             if old_address: flags.append("taichung_address_missing_subnumber")
             if planned: flags.append("branch_not_open")
+            if historical: flags.append("historical_branch_announcement")
             chunk = {k:v for k,v in doc.items() if k != "text"}
             chunk.update({"id":"yesvisa-v4-"+key[:24], "document_id":doc["id"],
                 "heading_path":heading_path, "text":body, "embedding_text":emb,
                 "content_sha256":digest(body), "source_content_sha256":doc["content_sha256"],
                 "token_count":count(emb), "answer_eligible":eligible and not conflicting and not old_address,
-                "requires_human":conflicting or planned or old_address,
+                "requires_human":conflicting or planned or historical or old_address,
                 "review_flags":flags,
                 "provider":ORG})
             assert chunk["token_count"] <= args.max_tokens
@@ -234,11 +245,16 @@ def main():
     # Stable order is critical: each vector row maps to the same metadata row.
     chunks.sort(key=lambda x:(x["source_url"], x["id"]))
     documents.sort(key=lambda x:x["source_url"])
+    covered_branches = {d["branch_id"] for d in documents if d.get("operating_status") == "operating" and d["eligible_for_routing"]}
+    missing_branches = branch_registry.operating_ids - covered_branches
+    if missing_branches:
+        raise ValueError("Fresh canonical branch sources missing: " + ", ".join(sorted(missing_branches)))
+    core_urls = {"https://yesvisa.org"+p for p in ["/taiwan-compatriot-permit/", "/taiwan-compatriot-permit/self-application/", "/taiwan-compatriot-permit/where-to-apply/", "/taiwan-compatriot-permit/recommendation/"]}
+    counts = collections.Counter(c["source_url"] for c in chunks)
+    assert all(counts[u] for u in core_urls), "Required core topic is missing"
     for name, data in [("documents.jsonl",documents),("chunks.jsonl",chunks),("observed-service-schema.jsonl",schemas)]:
         (args.output/name).write_text("".join(json.dumps(r,ensure_ascii=False,separators=(",",":"))+"\n" for r in data))
     (args.output/"excluded-pages.json").write_text(json.dumps(excluded,ensure_ascii=False,indent=2))
-    core_urls = {"https://yesvisa.org"+p for p in ["/taiwan-compatriot-permit/", "/taiwan-compatriot-permit/self-application/", "/taiwan-compatriot-permit/where-to-apply/", "/taiwan-compatriot-permit/recommendation/"]}
-    counts = collections.Counter(c["source_url"] for c in chunks)
     manifest = {
         "schema_version":"4.0", "built_at":fetched, "organization_id":ORG,
         "corpus_source":"public HTTPS official website full main/article body",
@@ -250,6 +266,8 @@ def main():
         "tokenizer":{"model":MODEL_ID,"revision":MODEL_REVISION,"max_tokens":args.max_tokens},
         "chunking":{"strategy":"heading_and_faq_aware","overlap_tokens":args.overlap_tokens,"strip":"scripts/styles/navigation/forms/share controls","tables":"row-preserving text","silent_truncation":False},
         "core_topic_coverage":{u:counts[u] for u in sorted(core_urls)},
+        "branch_status_source":branch_registry.provenance(),
+        "operating_branch_ids":sorted(covered_branches),
         "source_observed_service_nodes":len(schemas),
         "unresolved_conflicts":conflicts,
         "verification_scope":"Fetch integrity, canonical URLs, source dates, tokenizer bounds and retrieval tests. No claim of independent review of every official-site assertion.",
@@ -258,7 +276,6 @@ def main():
         "documents_sha256":hashlib.sha256((args.output/"documents.jsonl").read_bytes()).hexdigest(),
     }
     (args.output/"corpus-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
-    assert all(counts[u] for u in core_urls), "Required core topic is missing"
     print(json.dumps({k:v for k,v in manifest.items() if k not in {"unresolved_conflicts"}},ensure_ascii=False,indent=2))
 
 
