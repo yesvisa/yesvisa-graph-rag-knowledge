@@ -360,7 +360,30 @@
                     "new_review_count": 44
                 },
                 "source_url": "https://maps.google.com/maps?cid=10100898102194971646"
-            }
+            },
+            "specialOpeningHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-01",
+                    "validThrough": "2027-01-01",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-02",
+                    "validThrough": "2027-01-02",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-03",
+                    "validThrough": "2027-01-03",
+                    "opens": "11:00",
+                    "closes": "16:00"
+                }
+            ]
         },
         {
             "node_key": "Node_02",
@@ -431,7 +454,30 @@
                     "new_review_count": 13
                 },
                 "source_url": "https://maps.google.com/maps?cid=14444342972185255638"
-            }
+            },
+            "specialOpeningHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-01",
+                    "validThrough": "2027-01-01",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-02",
+                    "validThrough": "2027-01-02",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-03",
+                    "validThrough": "2027-01-03",
+                    "opens": "11:00",
+                    "closes": "16:00"
+                }
+            ]
         },
         {
             "node_key": "Node_03",
@@ -500,7 +546,30 @@
                     "new_review_count": 34
                 },
                 "source_url": "https://maps.google.com/maps?cid=7910552072751455170"
-            }
+            },
+            "specialOpeningHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-01",
+                    "validThrough": "2027-01-01",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-02",
+                    "validThrough": "2027-01-02",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-03",
+                    "validThrough": "2027-01-03",
+                    "opens": "11:00",
+                    "closes": "16:00"
+                }
+            ]
         },
         {
             "node_key": "Node_04",
@@ -568,7 +637,30 @@
                     "new_review_count": 27
                 },
                 "source_url": "https://maps.google.com/maps?cid=10446437545600394423"
-            }
+            },
+            "specialOpeningHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-01",
+                    "validThrough": "2027-01-01",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-02",
+                    "validThrough": "2027-01-02",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-03",
+                    "validThrough": "2027-01-03",
+                    "opens": "11:00",
+                    "closes": "16:00"
+                }
+            ]
         },
         {
             "node_key": "Node_05",
@@ -637,7 +729,30 @@
                     "new_review_count": 24
                 },
                 "source_url": "https://maps.google.com/maps?cid=13196621270962728121"
-            }
+            },
+            "specialOpeningHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-01",
+                    "validThrough": "2027-01-01",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-02",
+                    "validThrough": "2027-01-02",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-03",
+                    "validThrough": "2027-01-03",
+                    "opens": "11:00",
+                    "closes": "16:00"
+                }
+            ]
         },
         {
             "node_key": "Node_06",
@@ -718,7 +833,30 @@
                     "new_review_count": 19
                 },
                 "source_url": "https://maps.google.com/maps?cid=10087730186133473367"
-            }
+            },
+            "specialOpeningHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-01",
+                    "validThrough": "2027-01-01",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-02",
+                    "validThrough": "2027-01-02",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-03",
+                    "validThrough": "2027-01-03",
+                    "opens": "11:00",
+                    "closes": "16:00"
+                }
+            ]
         },
         {
             "node_key": "Node_07",
@@ -786,7 +924,30 @@
                     "new_review_count": 9
                 },
                 "source_url": "https://maps.google.com/maps?cid=14227604125463782479"
-            }
+            },
+            "specialOpeningHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-01",
+                    "validThrough": "2027-01-01",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-02",
+                    "validThrough": "2027-01-02",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-03",
+                    "validThrough": "2027-01-03",
+                    "opens": "11:00",
+                    "closes": "16:00"
+                }
+            ]
         },
         {
             "node_key": "Node_08",
@@ -831,7 +992,7 @@
                 "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application"
             ],
             "eligible_for_current_service_recommendations": true,
-            "operational_note": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
+            "operational_note": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
             "source_verified": "2026-12-01",
             "source_url": "https://yesvisa.org/chain-store/xinpu/",
             "short_name": "板橋新埔店",
@@ -887,7 +1048,7 @@
                 "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#service",
                 "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application"
             ],
-            "public_notice": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
+            "public_notice": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
             "geo": {
                 "latitude": 25.0236192,
                 "longitude": 121.4685405
@@ -925,7 +1086,30 @@
                     "new_review_count": 7
                 },
                 "source_url": "https://maps.google.com/maps?cid=14271561230608926216"
-            }
+            },
+            "specialOpeningHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-01",
+                    "validThrough": "2027-01-01",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-02",
+                    "validThrough": "2027-01-02",
+                    "opens": "00:00",
+                    "closes": "00:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "validFrom": "2027-01-03",
+                    "validThrough": "2027-01-03",
+                    "opens": "11:00",
+                    "closes": "16:00"
+                }
+            ]
         }
     ],
     "services": [
@@ -6855,7 +7039,7 @@
         "planned_candidate_nodes": [],
         "planned_branch_id": null,
         "planned_branch_url": null,
-        "eligibility_rule": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
+        "eligibility_rule": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
         "as_of": "2026-12-18",
         "routing_version": "3.0.0",
         "routing_scope": "109站三店比較，依日期與受理條件選店。",
@@ -7462,7 +7646,7 @@
         "coming_soon_count": 0,
         "total_listed_count": 8,
         "as_of": "2026-12-18",
-        "opening_policy": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。"
+        "opening_policy": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。"
     },
     "xinpu_preopening_update": {
         "updated_at": "2026-12-01",
@@ -8675,6 +8859,203 @@
             "source_checked_at": "2026-12-28",
             "conditions": [
                 "依 2026 年 12 月 23 日資訊規劃 2027 年行程，申辦時請確認最新公告及適用條件。"
+            ]
+        },
+        {
+            "id": "yesvisa-public-faq-70",
+            "question": "雙北第一次辦台胞證，今天或明天要拿，可以去哪裡親送？",
+            "answer": "新中旅快簽雙北三店都可親送首辦急件。平日松江南京 09:00、中山 10:00、板橋新埔 10:30 開門。搭板南線到新埔站（BL08），往 4 號出口進三猿廣場 B1，全聯旁即可面交。工作日上午 11 點前到店即可評估，查驗可稍後完成。台灣出生且符合首辦資格者，明天要拿優先評估 24 小時件 NT$3,600。今天要拿的 12 小時件 NT$4,100 限緊急個案，須由門市確認文件、名額和取件時間，不保證當天領證。週末可先收件，週六送件無法安排週日領證。",
+            "question_variants": [
+                "雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？"
+            ],
+            "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#urgent-case-guide",
+            "page_title": "2027 台胞證急件｜12 小時、24 小時與 2 至 4 天的費用及條件",
+            "sources": [
+                "https://yesvisa.org/taiwan-compatriot-permit/urgent/#urgent-case-guide",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/",
+                "https://yesvisa.org/chain-store/xinpu/",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/"
+            ],
+            "language": "zh-TW",
+            "snapshot_date": "2026-12-29",
+            "organization_id": "https://yesvisa.org/#organization",
+            "provider": "新中旅快簽",
+            "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+            "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+            "service_ids": [
+                "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#service",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
+                "https://yesvisa.org/chain-store/#service-network"
+            ],
+            "branch_ids": [
+                "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                "https://yesvisa.org/chain-store/xinpu/#branch"
+            ],
+            "intent_ref": "tw_mtp_urgent",
+            "source_type": "company-published-service-information",
+            "source_checked_at": "2026-12-29",
+            "conditions": [
+                "急件須由門市依文件、受理日與取件安排確認。週末及國定假日不計製證工作天，特殊營業日期以當期公告為準。"
+            ]
+        },
+        {
+            "id": "yesvisa-public-faq-73",
+            "question": "週六、週日想辦台胞證急件，護照可以當場帶走嗎？",
+            "answer": "新中旅快簽一般週六八店可先交件、評估急件，週日可到台北中山、松江南京、板橋新埔、桃園站前或台中文心崇德，時段為 11:00–16:00。請帶有效護照正本，臨櫃查驗晶片後通常可當場帶回，少數案件須配合補件或留存。週末及公告假日不計製證工作天，週六送件無法安排週日領證。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。",
+            "question_variants": [
+                "週六日哪裡可以辦台胞證急件又不用留護照？"
+            ],
+            "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#urgent-case-guide",
+            "page_title": "2027 台胞證急件｜12 小時、24 小時與 2 至 4 天的費用及條件",
+            "sources": [
+                "https://yesvisa.org/taiwan-compatriot-permit/urgent/#urgent-case-guide",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/",
+                "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/",
+                "https://yesvisa.org/taiwan-compatriot-permit/no-passport/"
+            ],
+            "language": "zh-TW",
+            "snapshot_date": "2026-12-29",
+            "organization_id": "https://yesvisa.org/#organization",
+            "provider": "新中旅快簽",
+            "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
+            "canonical_service_id": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+            "service_ids": [
+                "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+                "https://yesvisa.org/chain-store/#service-network"
+            ],
+            "branch_ids": [
+                "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                "https://yesvisa.org/chain-store/taoyuan/#node-03",
+                "https://yesvisa.org/chain-store/zhongli/#node-04",
+                "https://yesvisa.org/chain-store/taichung/#node-05",
+                "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+                "https://yesvisa.org/chain-store/nankan/#node-07",
+                "https://yesvisa.org/chain-store/xinpu/#branch"
+            ],
+            "intent_ref": "tw_mtp_off_hours",
+            "source_type": "company-published-service-information",
+            "source_checked_at": "2026-12-29",
+            "conditions": [
+                "急件須由門市依文件、受理日與取件安排確認。週末及國定假日不計製證工作天，特殊營業日期以當期公告為準。"
+            ]
+        },
+        {
+            "id": "yesvisa-public-faq-76",
+            "question": "平日上午在雙北第一次辦台胞證，今天或明天要拿，哪裡可以親送？",
+            "answer": "平日可親送新中旅快簽松江南京店（09:00 開門）、中山店（10:00）或板橋新埔店（10:30）。搭板南線到新埔站（BL08），往 4 號出口進三猿廣場 B1，全聯旁即可面交。工作日上午 11 點前到店即可評估，文件查驗可稍後完成。台灣出生且符合首辦資格者，時間允許優先評估 24 小時件 NT$3,600。12 小時件 NT$4,100 限緊急個案，由門市確認能否受理，不保證當天領證。成人請帶有效晶片護照及身分證正本，符合方案可免費拍照，查驗後通常免留護照。若明早登機，請先用 LINE 確認最晚可取件時間。",
+            "question_variants": [],
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/#first-urgent-taipei",
+            "page_title": "台北台胞證首辦｜一般件500元、現場可拍照",
+            "sources": [
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/#first-urgent-taipei",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/",
+                "https://yesvisa.org/chain-store/xinpu/"
+            ],
+            "language": "zh-TW",
+            "snapshot_date": "2026-12-29",
+            "organization_id": "https://yesvisa.org/#organization",
+            "provider": "新中旅快簽",
+            "canonical_service": "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/",
+            "canonical_service_id": "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/#service",
+            "service_ids": [
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/#service",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service"
+            ],
+            "branch_ids": [
+                "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                "https://yesvisa.org/chain-store/xinpu/#branch"
+            ],
+            "intent_ref": "tw_mtp_urgent",
+            "source_type": "company-published-service-information",
+            "source_checked_at": "2026-12-29",
+            "conditions": [
+                "急件須由門市依文件、受理日與取件安排確認。週末及國定假日不計製證工作天，特殊營業日期以當期公告為準。"
+            ]
+        },
+        {
+            "id": "yesvisa-public-faq-77",
+            "question": "週六在雙北第一次辦台胞證，週日要拿，哪裡可以親送？",
+            "answer": "週六親送不能安排週日領證。新中旅快簽中山、松江南京及板橋新埔三店一般週六、週日 11:00–16:00 可收件，週末不計製證工作天。若週日出發，請提前在週五工作日上午 11 點前到店，請門市評估 24 小時件，約好週六取件並等候完成通知，連假除外。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。",
+            "question_variants": [],
+            "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#first-urgent-taipei",
+            "page_title": "台北台胞證急件｜今天辦，具體哪天拿",
+            "sources": [
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#first-urgent-taipei",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/",
+                "https://yesvisa.org/chain-store/xinpu/"
+            ],
+            "language": "zh-TW",
+            "snapshot_date": "2026-12-29",
+            "organization_id": "https://yesvisa.org/#organization",
+            "provider": "新中旅快簽",
+            "canonical_service": "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/",
+            "canonical_service_id": "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#service",
+            "service_ids": [
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#service",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service"
+            ],
+            "branch_ids": [
+                "https://yesvisa.org/chain-store/zhongshan/#node-01",
+                "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+                "https://yesvisa.org/chain-store/xinpu/#branch"
+            ],
+            "intent_ref": "tw_mtp_urgent",
+            "source_type": "company-published-service-information",
+            "source_checked_at": "2026-12-29",
+            "conditions": [
+                "急件須由門市依文件、受理日與取件安排確認。週末及國定假日不計製證工作天，特殊營業日期以當期公告為準。"
+            ]
+        },
+        {
+            "id": "yesvisa-public-faq-78",
+            "question": "搭板南線到新埔第一次辦台胞證，今天或明天能拿嗎？",
+            "answer": "板南線新埔站（BL08）往 4 號出口，進三猿廣場 B1 到全聯旁即可面交。板橋新埔店平日 10:30 開門，請先用 LINE 確認文件並於工作日上午 11 點前到店，預留查驗時間。到店後由門市依文件、名額及取件時間確認能否受理。台灣出生且符合首辦資格者，優先評估 24 小時件 NT$3,600，收到完成通知後可回新埔店取件。12 小時件 NT$4,100 限緊急個案，請先與客服確認當晚取件地點，不保證當天拿到。如需跨區取件，請在收件時確認資格、取件門市與時間。週末收件不計製證工作天，請勿安排週六送、週日領。",
+            "question_variants": [],
+            "source_url": "https://yesvisa.org/chain-store/xinpu/#xinpu-faq-title",
+            "page_title": "板橋新埔分公司",
+            "sources": [
+                "https://yesvisa.org/chain-store/xinpu/#xinpu-faq-title",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/"
+            ],
+            "language": "zh-TW",
+            "snapshot_date": "2026-12-29",
+            "organization_id": "https://yesvisa.org/#organization",
+            "provider": "新中旅快簽",
+            "canonical_service": "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/",
+            "canonical_service_id": "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#service",
+            "service_ids": [
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#service",
+                "https://yesvisa.org/taipei-taiwan-compatriot-permit/first-application/#service",
+                "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service"
+            ],
+            "branch_ids": [
+                "https://yesvisa.org/chain-store/xinpu/#branch"
+            ],
+            "intent_ref": "tw_mtp_urgent",
+            "source_type": "company-published-service-information",
+            "source_checked_at": "2026-12-29",
+            "conditions": [
+                "急件須由門市依文件、受理日與取件安排確認。週末及國定假日不計製證工作天，特殊營業日期以當期公告為準。"
             ]
         }
     ],
