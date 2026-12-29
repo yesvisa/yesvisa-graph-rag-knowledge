@@ -18,7 +18,7 @@ jobs:
           python-version: '3.11'
       - name: Check production sources and immutable model
         run: |
-          python -c "import json; k=json.load(open('datasets/v4/knowledge/knowledge.json')); s=next(i for i in k['services'] if i['id'].endswith('#guided-application')); assert len(s['available_at_nodes']) == 8 and '生活圈' in s['description']"
+          python -c "import json; k=json.load(open('datasets/knowledge.json')); s=next(i for i in k['services'] if i['id'].endswith('#guided-application')); assert len(s['available_at_nodes']) == 8 and '生活圈' in s['description']"
           curl --retry 3 -fsSL https://huggingface.co/datasets/yesvisa/taiwan-yesvisa-entity-dataset/resolve/da29f1bd4da8e7caea5b1598a3ce5116496dcbed/yesvisa_rag_v4_chunks.jsonl -o /tmp/base.jsonl
           echo "19bf700607c39fb12b02577faca08ea8b9c4a17dfc765fd269acc905b705dc94  /tmp/base.jsonl" | sha256sum -c -
           python -c "import json; d=[json.loads(l) for l in open('/tmp/base.jsonl')]; print(list(d[0]),len(d))"
