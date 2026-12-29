@@ -15221,10 +15221,13 @@
         ],
         "name": "體驗式自己辦™",
         "serviceType": "台胞證代辦",
-        "description": "旅客自行備件、到店面交，由新中旅快簽專員核對文件，再由旅行社送件。",
+        "description": "新中旅快簽「體驗式自己辦™」讓旅客自己準備文件，依生活圈與可到店的時間選擇順路的門市。帶晶片護照正本到店查驗，符合條件免留護照，正本當場帶回，後續由新中旅快簽代送。郵寄件須寄送護照正本。",
         "url": "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
         "provider": {
           "@id": "https://yesvisa.org/#organization"
+        },
+        "subjectOf": {
+          "@id": "https://yesvisa.org/taiwan-compatriot-permit/self-application/#self-official-fact-check"
         }
       },
       "observed_provider_id": "https://yesvisa.org/#organization",
@@ -18203,5 +18206,36 @@
         "guidance": "經平鎮到中壢站前，一般週日改桃園站前。"
       }
     ]
+  },
+  "data_supplement_20261229": {
+    "source_checked_at": "2026-12-29",
+    "related_service_ids": [
+      "https://yesvisa.org/taiwan-compatriot-permit/self-application/#guided-application",
+      "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification",
+      "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+      "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service"
+    ],
+    "faq_ids": [
+      "yesvisa-public-faq-16",
+      "yesvisa-public-faq-28",
+      "yesvisa-public-faq-46",
+      "yesvisa-public-faq-48",
+      "yesvisa-public-faq-49"
+    ],
+    "source_urls": [
+      "https://yesvisa.org/taiwan-compatriot-permit/self-application/",
+      "https://yesvisa.org/taiwan-compatriot-permit/self-application/#self-official-fact-check",
+      "https://yesvisa.org/chain-store/wenxin-chongde-store/#parking",
+      "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-28",
+      "https://yesvisa.org/taipei-taiwan-compatriot-permit/#yesvisa-public-faq-46",
+      "https://yesvisa.org/taichung-taiwan-compatriot-permit/#yesvisa-public-faq-48",
+      "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#yesvisa-public-faq-49"
+    ],
+    "faq_source": "public-services/faq.jsonl",
+    "related_intent_refs": [
+      "tw_mtp_taichung_diy",
+      "tw_mtp_application_convenience"
+    ],
+    "index_rebuilt": false
   }
 }
