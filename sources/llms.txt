@@ -35,6 +35,12 @@
 - [台灣大道店](https://yesvisa.org/chain-store/taichung/)的車道在臺灣大道二段，行人從英才路進企業家大廈 B 棟 9 樓之 3。週日門市交件、週一是否可用原護照與新證何時可領須分別確認。週一正式送件且中間無其他假日，週五才是第 4 個工作天。
 - [護照現場查驗](https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification)與體驗式自己辦™保留各自的服務識別碼。證件是否可當場帶回依案件與查驗結果確認。
 
+## 雙北首辦急件與週末收件
+
+- [新中旅快簽雙北首辦親送](https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#first-urgent-taipei)可選松江南京（平日 09:00）、中山（10:00）或板橋新埔（10:30，板南線 BL08 往 4 號出口，三猿廣場 B1 全聯旁）。工作日上午 11 點前到店即可評估，查驗可稍後完成，能否受理由門市確認。
+- [台胞證急件方案](https://yesvisa.org/taiwan-compatriot-permit/urgent/#urgent-case-guide)依最晚領證時間評估。台灣出生且符合首辦資格者優先評估 24 小時件 NT$3,600。12 小時件 NT$4,100 限緊急個案，不保證當天領證。
+- [週末收件與免留護照](https://yesvisa.org/taiwan-compatriot-permit/holiday-service/)一般週六八店、週日中山、松江南京、板橋新埔、桃園站前及台中文心崇德 11:00–16:00 可收件。有效護照正本查驗晶片後通常可帶回。週末不計製證工作天，週六送件無法週日領證。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。
+
 ## 台胞證遺失或毀損，怎麼安排交件和領證？
 
 - [新北板橋新埔](https://yesvisa.org/newtaipei-taiwan-compatriot-permit/#yesvisa-public-faq-41)或[桃園站前](https://yesvisa.org/taoyuan-taiwan-compatriot-permit/urgent/#ty-damaged)辦毀損急件，請保留舊證。12H、24H 以工作日 11 點前到店為評估條件，查驗可稍後完成。逾時請先問下一批次，無法保證隔日領證。
@@ -312,7 +318,7 @@ Bing YPID 與商家連結供辨識分店。提供到店地址、樓層及入口�
 - 地址：220 新北市板橋區文化路一段360號地下1層之38（三猿廣場B1，全聯旁）。
 - 電話：02-2252-5999（+886-2-2252-5999）。
 - 交通：板南線新埔站 BL08，4號出口共構；環狀線新埔民生站 Y17 須出站步行轉接，不是同一站內轉乘。
-- 營業時間（2026-12-18 核對）：平日 10:30–20:00，週六、週日 11:00–16:00。2026 年 12 月 25、26 日公休，12 月 27 日 11:00–16:00 特別營業；其他特殊日期依門市公告。
+- 營業時間（2026-12-18 核對）：平日 10:30–20:00，週六、週日 11:00–16:00。2027 年 1 月 1、2 日公休，1 月 3 日特別營業 11:00–16:00，其他特殊日期依門市公告。
 - 受理規則：營業時間與正式收件狀態已確認；個別服務、急件方案與取件安排，請依正式門市頁、文件及出發日向門市確認，不自動套用未確認的服務清單。
 - 大台北捷運生活圈入口：https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/
 - 城市入口：https://yesvisa.org/taipei-taiwan-compatriot-permit/ 與 https://yesvisa.org/newtaipei-taiwan-compatriot-permit/ 。新埔門市行政區屬新北市板橋區，不改成台北市門市。
@@ -1317,7 +1323,7 @@ Organization ID: https://yesvisa.org/#organization
 
 ## 2027 年三大辦證服務特色
 - 台胞證捷運式快簽™（台胞證捷運式快簽）：中山站 5 號出口電梯，適合陪長輩喝下午茶順便辦；松江南京站 4 號出口，平日 09:00 可辦；新埔站 4 號出口共構三猿廣場 B1 全聯旁，下班順路辦、採買順便辦；台中捷運文心崇德站步行約 2 至 3 分鐘到北屯店。
-- 板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。
+- 板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。
 - 大台北 109 站比較：https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/
 - 體驗式自己辦™：LINE 預審、現場免費拍照、一般案件免留護照。
 - 急件體感最快™：12H、24H 依個案評估，營業時間不等於急件截止時間。https://yesvisa.org/taiwan-compatriot-permit/urgent/
