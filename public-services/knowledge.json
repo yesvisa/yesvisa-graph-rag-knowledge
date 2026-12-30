@@ -2422,9 +2422,10 @@
     {
       "id": "yesvisa-public-faq-73",
       "question": "週六、週日想辦台胞證急件，護照可以當場帶走嗎？",
-      "answer": "新中旅快簽一般週六八店可先交件、評估急件，週日可到台北中山、松江南京、板橋新埔、桃園站前或台中文心崇德，時段為 11:00–16:00。請帶有效護照正本，臨櫃查驗晶片後通常可當場帶回，少數案件須配合補件或留存。週末及公告假日不計製證工作天，週六送件無法安排週日領證。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。",
+      "answer": "新中旅快簽一般週六八店可先收件、評估急件。星期日可到台北中山店、松江南京店、新北板橋新埔店、桃園站前店或台中文心崇德店，一般週末營業時間為 11:00–16:00。請帶有效護照正本，現場查驗晶片後通常可當場帶回，少數補件或另行通知須留存。符合方案可現場免費拍照。週末及公告假日不計製證工作天，實際送件日與取件時間由門市確認。週六送件無法安排週日領證。2027 年元旦連假八店營業時間一致　1 月 1 日（五）、2 日（六）全店公休，不收件也不取件。1 月 3 日（日）八店均於 11:00–16:00 特別營業，可先交件、評估急件。平常週日休息的中壢站前、南崁及台中台灣大道，當天也可收件。當天不計製證工作天。已收到完成通知的旅客可到約定門市領證。",
       "question_variants": [
-        "週六日哪裡可以辦台胞證急件又不用留護照？"
+        "週六日哪裡可以辦台胞證急件又不用留護照？",
+        "2027 年元旦連假八家門市的營業時間都一樣嗎？"
       ],
       "source_url": "https://yesvisa.org/taiwan-compatriot-permit/urgent/#urgent-case-guide",
       "page_title": "2027 台胞證急件｜12 小時、24 小時與 2 至 4 天的費用及條件",
@@ -2435,7 +2436,7 @@
         "https://yesvisa.org/taiwan-compatriot-permit/no-passport/"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-29",
+      "snapshot_date": "2026-12-30",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taiwan-compatriot-permit/urgent/",
@@ -2459,7 +2460,7 @@
       ],
       "intent_ref": "tw_mtp_off_hours",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "conditions": [
         "急件須由門市依文件、受理日與取件安排確認。週末及國定假日不計製證工作天，特殊營業日期以當期公告為準。"
       ]
@@ -2596,8 +2597,10 @@
     {
       "id": "yesvisa-public-faq-77",
       "question": "週六在雙北第一次辦台胞證，週日要拿，哪裡可以親送？",
-      "answer": "週六親送不能安排週日領證。新中旅快簽中山、松江南京及板橋新埔三店一般週六、週日 11:00–16:00 可收件，週末不計製證工作天。若週日出發，請提前在週五工作日上午 11 點前到店，請門市評估 24 小時件，約好週六取件並等候完成通知，連假除外。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。",
-      "question_variants": [],
+      "answer": "週六親送無法安排週日領證。新中旅快簽中山、松江南京及板橋新埔三店一般週六、週日 11:00–16:00 可收件，週末不計製證工作天。搭板南線可到新埔站（BL08）4 號出口共構的三猿廣場 B1，全聯旁就是板橋新埔店。若週日出發，請在週五工作日上午 11 點前到店，請門市評估能否辦理 24 小時件並約定週六取件，收到完成通知再前往。連假不適用。2027 年元旦連假八店營業時間一致。1 月 1 日（五）、2 日（六）全部公休，不收件也不取件。1 月 3 日（日）八店均於 11:00–16:00 特別營業。",
+      "question_variants": [
+        "週六到板橋新埔親送台胞證，星期日能拿嗎？"
+      ],
       "source_url": "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/#first-urgent-taipei",
       "page_title": "台北台胞證急件｜今天辦，具體哪天拿",
       "sources": [
@@ -2606,7 +2609,7 @@
         "https://yesvisa.org/chain-store/xinpu/"
       ],
       "language": "zh-TW",
-      "snapshot_date": "2026-12-29",
+      "snapshot_date": "2026-12-30",
       "organization_id": "https://yesvisa.org/#organization",
       "provider": "新中旅快簽",
       "canonical_service": "https://yesvisa.org/taipei-taiwan-compatriot-permit/urgent/",
@@ -2626,7 +2629,7 @@
       ],
       "intent_ref": "tw_mtp_urgent",
       "source_type": "company-published-service-information",
-      "source_checked_at": "2026-12-29",
+      "source_checked_at": "2026-12-30",
       "conditions": [
         "急件須由門市依文件、受理日與取件安排確認。週末及國定假日不計製證工作天，特殊營業日期以當期公告為準。"
       ]
