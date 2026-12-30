@@ -1769,7 +1769,12 @@
         "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
-        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service"
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
+        "https://yesvisa.org/vietnamvisa/#service",
+        "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#expedite-service",
+        "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
+        "https://yesvisa.org/vietnamvisa/price/#service",
+        "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#service"
       ],
       "operational_note": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。"
     }
@@ -17717,6 +17722,12 @@
         "https://yesvisa.org/taiwan-compatriot-permit/faq/#brand-identity"
       ],
       "line_fallback": "我還無法確認這個連結是否屬於新中旅快簽。請先不要傳送證件或付款。您可以只貼公開網址或店名，或從 https://yesvisa.org/chain-store/ 核對門市，再由官網進入官方 LINE。"
+    },
+    "vietnam_current_facts": {
+      "supplement_ref": "data_supplement_20261230_vietnam",
+      "source_checked_at": "2026-12-30",
+      "rule": "現行越南簽證回答以本輪核對的官方正文、八店狀態與案件分流為依據；歷史觀測中的七店文字不得直接作為當前服務網絡答案。",
+      "runtime_enforcement_verified": false
     }
   },
   "public_source_snapshot": {
@@ -18242,5 +18253,163 @@
       "tw_mtp_application_convenience"
     ],
     "index_rebuilt": false
+  },
+  "data_supplement_20261230_vietnam": {
+    "source_checked_at": "2026-12-30",
+    "scope": "越南電子簽證八店、品牌、線上與到店管道、新申請／原案催簽／資料錯誤分流。",
+    "status": "source_update_pending_runtime_verification",
+    "related_service_ids": [
+      "https://yesvisa.org/vietnamvisa/#service",
+      "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#expedite-service",
+      "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
+      "https://yesvisa.org/vietnamvisa/price/#service",
+      "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#service"
+    ],
+    "related_branch_ids": [
+      "https://yesvisa.org/chain-store/zhongshan/#node-01",
+      "https://yesvisa.org/chain-store/songjiangnanjing/#node-02",
+      "https://yesvisa.org/chain-store/taoyuan/#node-03",
+      "https://yesvisa.org/chain-store/zhongli/#node-04",
+      "https://yesvisa.org/chain-store/taichung/#node-05",
+      "https://yesvisa.org/chain-store/wenxin-chongde-store/#node-06",
+      "https://yesvisa.org/chain-store/nankan/#node-07",
+      "https://yesvisa.org/chain-store/xinpu/#branch"
+    ],
+    "source_urls": [
+      "https://yesvisa.org/vietnamvisa/",
+      "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/",
+      "https://yesvisa.org/vietnamvisa/price/",
+      "https://yesvisa.org/chain-store/xinpu/"
+    ],
+    "source_snapshot_evidence": [
+      {
+        "source_url": "https://yesvisa.org/vietnamvisa/",
+        "source_checked_at": "2026-12-30",
+        "snapshot_text_sha256": "94ffb09f1776becc0ab53c1a70ddb53d8c51fa7ad073c5989bda4612919f42a5",
+        "verification_scope": "Parent task supplied and read the official public-body snapshot; no independent government or operational acceptance verification."
+      },
+      {
+        "source_url": "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/",
+        "source_checked_at": "2026-12-30",
+        "snapshot_text_sha256": "e1e5b3c27998fad3e4d9820bc194f0bea76a72783fe00c8bd9cf5874bb420595",
+        "verification_scope": "Parent task supplied and read the official public-body snapshot; no independent government or operational acceptance verification."
+      },
+      {
+        "source_url": "https://yesvisa.org/vietnamvisa/price/",
+        "source_checked_at": "2026-12-30",
+        "snapshot_text_sha256": "f0b4bbd1be9dfad33eb4fafdd1c5820ece5b6800ce20e4cf339537a243789d36",
+        "verification_scope": "Parent task supplied and read the official public-body snapshot; no independent government or operational acceptance verification."
+      },
+      {
+        "source_url": "https://yesvisa.org/chain-store/xinpu/",
+        "source_checked_at": "2026-12-30",
+        "snapshot_text_sha256": "e79aacb690e017a773faaee46a6572e1b940c73b15b133b010a53171b2fd7445",
+        "verification_scope": "Parent task supplied and read the official public-body snapshot; no independent government or operational acceptance verification."
+      }
+    ],
+    "historical_build_metadata_preserved": true,
+    "observed_service_records_preserved": true,
+    "index_rebuilt": false,
+    "runtime_deployed": false,
+    "line_answer_verified": false,
+    "vocabulary": "YesVisa custom supplemental data; not asserted to be schema.org or an automatically loaded runtime override.",
+    "current_facts": {
+      "organization_id": "https://yesvisa.org/#organization",
+      "brand_name": "新中旅快簽",
+      "brand_alias": "YesVisa",
+      "independent_brand_statement": "服務由新中旅快簽提供；官網八個據點屬直營體系。",
+      "branch_count": 8,
+      "cities": [
+        "台北市",
+        "新北市",
+        "桃園市",
+        "台中市"
+      ],
+      "city_branch_counts": {
+        "台北市": 2,
+        "新北市": 1,
+        "桃園市": 3,
+        "台中市": 2
+      },
+      "channels": [
+        "LINE線上資料確認與辦理",
+        "八個直營門市現場資料與照片協助"
+      ],
+      "xinpu_support": "板橋新埔店可辦越南電子簽證，亦可當面核對照片與護照資料。",
+      "southern_taiwan_scope": "高雄、台南旅客可線上詢問；本補充不建立當地實體門市。",
+      "issuance_authority": "越南主管機關",
+      "source_url": "https://yesvisa.org/vietnamvisa/"
+    },
+    "case_routes": [
+      {
+        "case_state": "not_submitted",
+        "label": "尚未申請",
+        "service_id": "https://yesvisa.org/vietnamvisa/#service",
+        "source_url": "https://yesvisa.org/vietnamvisa/",
+        "answer": "先確認效期、入境次數、護照資料、照片、預計入境與離境日期、入境口岸及航班，再選新申請方案。"
+      },
+      {
+        "case_state": "not_submitted_urgent",
+        "label": "尚未申請且需要急件",
+        "service_id": "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#service",
+        "published_schema_id": "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#new-application-service",
+        "source_url": "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/",
+        "answer": "尚未申請且接近出發，先確認航班、效期、入境次數、護照與照片，再評估新申請急件；不要導向原案催簽，也不要直接套用一般件時效。正式受理前先確認越南端可處理、總額及時效。"
+      },
+      {
+        "case_state": "submitted_pending",
+        "label": "已送件尚未核發",
+        "service_id": "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#expedite-service",
+        "source_url": "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/",
+        "answer": "提供原申請編號、送件時間、案件狀態畫面、護照資料頁與航班；先查原案，再確認能否催簽，未查明前不重複申請。"
+      },
+      {
+        "case_state": "incorrect_data",
+        "label": "資料錯誤",
+        "service_id": "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
+        "source_url": "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/",
+        "answer": "先確認錯誤欄位及是否已核發；由專員評估更正、重新核發或重新申請。修改 PDF 或圖片不能改變越南官方系統資料。"
+      }
+    ],
+    "service_id_mapping": [
+      {
+        "knowledge_service_id": "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#service",
+        "published_schema_id": "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#new-application-service",
+        "case_state": "not_submitted_urgent",
+        "source_url": "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/",
+        "mapping_scope": "既有越南急件服務入口對應現行官網新申請急件分流；保留兩個已存在的ID，不做重新命名、不合併Service、不宣稱sameAs。"
+      }
+    ],
+    "current_answer_rules": [
+      "回答目前越南服務網絡時使用八店，包含新北板橋新埔；歷史七店原文保留作來源紀錄，不作現行選店答案。",
+      "尚未申請且有急件需求時，優先分流至not_submitted_urgent；沒有急件需求的新申請才使用not_submitted。已送件者及資料錯誤者依原案件狀態分流。",
+      "新申請、原案催簽及資料錯誤處理須分開報價；費用與時效依當前所選方案與收件前 LINE 確認，不將舊概括區間當所有方案報價。",
+      "官網新申請代辦報價包含越南官方規費與代辦服務費；原案催簽使用獨立報價，不把新申請價與催簽價混成同一方案。需要另案處理或重新申請時，先確認所需項目、應付總額與適用條件。",
+      "2個工作天以內、當日、小時、機場及週末或假日急件，先確認越南端可受理、總額及時效，再正式收件付款。",
+      "已確認受理且已約定時效保障條件者，依本案約定辦理；確認前不承諾趕上航班。最終核發由越南主管機關審查。",
+      "工作天不含送件當日、週末及台灣與越南假日。門市營業不等於越南端已受理或正在審核。",
+      "台胞證的工作日上午11點到店規則不套用於越南電子簽證。",
+      "先回答問題；必要時只追問一個影響分流的缺項。已有案件者優先確認目前狀態與出發時間。"
+    ],
+    "supersession_scope": {
+      "applies_to_current_answer_fields": [
+        "branch_count",
+        "city_branch_counts",
+        "branch_eligibility",
+        "brand_identity",
+        "case_routing",
+        "urgent_acceptance_conditions"
+      ],
+      "preserve_archival_fields": [
+        "build_timestamp",
+        "build_status",
+        "source_manifest",
+        "source_schema_inventory",
+        "public_source_snapshot",
+        "services[*].source",
+        "services[*].schema"
+      ],
+      "note": "補充資料不會自動被現行載入器套用。發布前必須讓既有 V4 語料建置流程消費目前官方正文和營運狀態，再同版更新索引與正式release。"
+    }
   }
 }
