@@ -1,0 +1,24 @@
+name: Verify YesVisa V4 dataset and live Space
+on:
+  push:
+    branches: ['rebuild/rag-v4-20270102']
+    paths: ['tools/rag_v4/check-20270102/**', '.github/workflows/check-20270102.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    timeout-minutes: 17
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify both the candidate and rollback by SHA-256
+        run: python -u tools/rag_v4/check-20270102/check.py check
+      - name: Wait for release and check live Gradio results
+        run: python -u tools/rag_v4/check-20270102/check.py test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yesvisa-live-v4-20270102
+          path: live.json
+          retention-days: 30
