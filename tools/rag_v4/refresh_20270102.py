@@ -62,9 +62,9 @@ for q in lines('public-services/faq.jsonl'):
     u=q['source_url'].split('#')[0]
     ref=next(r for r in fresh if r['source_url']==u and r['answer_eligible'])
     body=q['answer']
-    # Encode FAQ questions, their approved aliases and the opening answer sentence.
+    # Encode FAQ questions, their approved aliases independently from the full answer.
     # Always return the complete source text with its original ID.
-    emb='\n'.join(dict.fromkeys([q['question'],*q.get('question_variants',[]),body.split('。')[0][:100]]))
+    emb='\n'.join(dict.fromkeys([q['question'],*q.get('question_variants',[])[:1]]))
     rec={k:ref[k] for k in ['wp_post_id','source_url','title','language','provider','retrieval_priority','eligible_for_routing','lifecycle_status','answer_eligible','requires_human','review_flags','fact_verification']}
     for key in ('branch_id','operating_status','branch_status_source','branch_status'):
         if key in ref: rec[key]=ref[key]
@@ -92,9 +92,18 @@ rows=retained+fresh
 assert len(rows)==len({r['id'] for r in rows})
 print('V4 rows retained, re-encoded, total:',len(keep),len(fresh),len(rows),flush=True)
 assert all(x.get('operating_status')=='operating' and x.get('eligible_for_routing') for x in rows if '/chain-store/xinpu/' in x['source_url'])
-save('refresh.jsonl',fresh)
+for x in rows:
+    if any(h in ('分享此頁','好服務，分享給朋友') for h in x['heading_path']):
+        x.update(answer_eligible=False,eligible_for_routing=False,review_flags=x.get('review_flags',[])+['share_controls'])
+prior=Path('first-pass')
+assert digest(prior/'chunks.jsonl')=='e0b1bf552f7f4952ecefa46f8a7524fcf5db19b848da23c8acd52fe2347bceb1' and digest(prior/'embeddings.npy')=='f83f49d8958abcb81c311d16c6978e99bdd6552305722084f17c5ff0cb917a7d'
+previous=lines(prior/'chunks.jsonl')
+assert [x['id'] for x in rows]==[x['id'] for x in previous]
+assert all(a['embedding_text']==b['embedding_text'] for a,b in zip(rows[:-14],previous[:-14]))
+assert {x['id'] for x in rows[-14:]}==set(faq_ids)
+save('refresh.jsonl',fresh[-14:])
 run(sys.executable,B/'embedding_build/build_index.py','--corpus','refresh.jsonl','--output','delta','--threads','4','--batch-size','8')
-v=np.concatenate([base_vectors[keep],np.load('delta/embeddings.npy',allow_pickle=False)])
+v=np.concatenate([np.load(prior/'embeddings.npy',allow_pickle=False)[:-14],np.load('delta/embeddings.npy',allow_pickle=False)])
 assert v.shape==(len(rows),1024) and v.dtype==np.float32 and np.isfinite(v).all() and np.allclose(np.linalg.norm(v,axis=1),1,atol=1e-5)
 out=Path('candidate')
 out.mkdir()
@@ -111,12 +120,15 @@ intents=lines('datasets/v4/intent-retrieval.draft.jsonl')
 route=next(i for i in intents if i['id']=='v4-intent-2')
 assert svc['id'] in route['related_service_ids']
 route['text']+='；自己準備到店查驗；自己準備免留護照；依生活圈自己辦；自己辦免留護照'
+urgent=next(i for i in intents if i['id']=='v4-intent-8')
+assert urgent['source_url'].endswith('/urgent/')
+urgent['text']+='；遺失24小時；遺失補辦24小時；遺失一天內要拿；遺失急件面交'
 save(out/'intents.jsonl',intents)
 m=json.loads(Path('delta/index_manifest.json').read_text())
 m.update(chunks=len(rows),corpus_sha256=digest(out/'chunks.jsonl'),max_actual_tokens=max(x['token_count'] for x in rows),
          base_dataset_revision=base,retained_embeddings=len(keep),reencoded_embeddings=len(fresh),
          refreshed_pages=sorted(urls),refreshed_faq_ids=faq_ids,source_snapshot_sha256=digest(snapshot),
-         batch_scheduling='unchanged base rows, then new embeddings in corpus order',device='cpu',base_device='cuda')
+         batch_scheduling='unchanged base rows, then new embeddings in corpus order',device='cpu',base_device='cuda',page_embedding_run='53236627695',faq_embedding_count=14)
 m['validation'].update(index_count=len(rows),self_match_samples=32,readback_all_rows=True)
 m['artifacts']={p.name:dict(bytes=p.stat().st_size,sha256=digest(p)) for p in out.iterdir()}
 (out/'index_manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')

@@ -5,6 +5,7 @@ on:
     paths: ['tools/rag_v4/refresh_20270102.py', '.github/workflows/rebuild-v4-20270102.yml']
 permissions:
   contents: read
+  actions: read
 jobs:
   rebuild:
     runs-on: ubuntu-24.04
@@ -23,6 +24,12 @@ jobs:
           echo "19bf700607c39fb12b02577faca08ea8b9c4a17dfc765fd269acc905b705dc94  /tmp/base.jsonl" | sha256sum -c -
           python -c "import json; d=[json.loads(l) for l in open('/tmp/base.jsonl')]; print(list(d[0]),len(d))"
           python tools/rag_v4/embedding_build/download_model.py
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 53236627695
+          github-token: ${{ github.token }}
+          name: yesvisa-rag-v4-20270102
+          path: first-pass
       - name: Rebuild V4 and validate the public index
         if: hashFiles('tools/rag_v4/refresh_20270102.py') != ''
         run: |
