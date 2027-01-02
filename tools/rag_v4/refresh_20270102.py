@@ -62,8 +62,12 @@ for q in lines('public-services/faq.jsonl'):
     u=q['source_url'].split('#')[0]
     ref=next(r for r in fresh if r['source_url']==u and r['answer_eligible'])
     body=q['answer']
-    emb=q['question']+'\n'+body
+    # Encode FAQ questions, their approved aliases and the opening answer sentence.
+    # Always return the complete source text with its original ID.
+    emb='\n'.join(dict.fromkeys([q['question'],*q.get('question_variants',[]),body.split('。')[0][:100]]))
     rec={k:ref[k] for k in ['wp_post_id','source_url','title','language','provider','retrieval_priority','eligible_for_routing','lifecycle_status','answer_eligible','requires_human','review_flags','fact_verification']}
+    for key in ('branch_id','operating_status','branch_status_source','branch_status'):
+        if key in ref: rec[key]=ref[key]
     rec.update(id=q['id'],document_id=q['id'],source_kind='public_faq',heading_path=[q['question']],text=body,embedding_text=emb,
                token_count=len(tok.encode(emb)),source_method='public-services/faq.jsonl',source_record_id=q['id'],
                content_sha256=hashlib.sha256(body.encode()).hexdigest(),source_content_sha256=digest('public-services/faq.jsonl'))
@@ -87,6 +91,7 @@ assert base_vectors.shape==(4096,1024)
 rows=retained+fresh
 assert len(rows)==len({r['id'] for r in rows})
 print('V4 rows retained, re-encoded, total:',len(keep),len(fresh),len(rows),flush=True)
+assert all(x.get('operating_status')=='operating' and x.get('eligible_for_routing') for x in rows if '/chain-store/xinpu/' in x['source_url'])
 save('refresh.jsonl',fresh)
 run(sys.executable,B/'embedding_build/build_index.py','--corpus','refresh.jsonl','--output','delta','--threads','4','--batch-size','8')
 v=np.concatenate([base_vectors[keep],np.load('delta/embeddings.npy',allow_pickle=False)])
